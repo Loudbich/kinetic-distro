@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:05:46.212Z",
+  "generatedAt": "2026-11-29T14:08:15.682Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
   "trackCount": 719,
@@ -123,7 +123,7 @@
           "date": "2026-11-07",
           "durationSec": 231,
           "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
-          "plays": 2073
+          "plays": 2097
         },
         {
           "id": "2402962785",
@@ -132,7 +132,7 @@
           "date": "2026-09-18",
           "durationSec": 278,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1650
+          "plays": 1651
         },
         {
           "id": "2402962797",
@@ -141,7 +141,7 @@
           "date": "2026-09-18",
           "durationSec": 315,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1513
+          "plays": 1515
         },
         {
           "id": "2402962791",
@@ -159,7 +159,7 @@
           "date": "2025-09-03",
           "durationSec": 353,
           "artwork": "https://i1.sndcdn.com/artworks-RXUrV4UajAOboePZ-sIl4mA-t1080x1080.jpg",
-          "plays": 40464
+          "plays": 40476
         },
         {
           "id": "2433850764",
@@ -168,7 +168,7 @@
           "date": "2026-11-07",
           "durationSec": 204,
           "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
-          "plays": 1214
+          "plays": 1218
         },
         {
           "id": "2404109157",
@@ -177,7 +177,7 @@
           "date": "2026-09-20",
           "durationSec": 273,
           "artwork": "https://i1.sndcdn.com/artworks-71b4KDAWnIcWd7pr-JusIAA-t1080x1080.jpg",
-          "plays": 1021
+          "plays": 1024
         },
         {
           "id": "2411552355",
@@ -195,7 +195,7 @@
           "date": "2026-07-14",
           "durationSec": 329,
           "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 3114
+          "plays": 3116
         },
         {
           "id": "2393008854",
@@ -205,15 +205,6 @@
           "durationSec": 262,
           "artwork": "https://i1.sndcdn.com/artworks-st4wyqXqSNlAIaIv-k3SIwQ-t1080x1080.jpg",
           "plays": 333
-        },
-        {
-          "id": "2360372888",
-          "title": "The Weight of the Unspoken",
-          "url": "https://soundcloud.com/grafenbergmusik/the-weight-of-the-unspoken-8",
-          "date": "2026-07-14",
-          "durationSec": 272,
-          "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 2841
         },
         {
           "id": "2393008863",
@@ -231,7 +222,16 @@
           "date": "2026-06-25",
           "durationSec": 350,
           "artwork": "https://i1.sndcdn.com/artworks-ax80VKoopVRkcail-PC3p2w-large.png",
-          "plays": 3236
+          "plays": 3237
+        },
+        {
+          "id": "2360372888",
+          "title": "The Weight of the Unspoken",
+          "url": "https://soundcloud.com/grafenbergmusik/the-weight-of-the-unspoken-8",
+          "date": "2026-07-14",
+          "durationSec": 272,
+          "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
+          "plays": 2843
         },
         {
           "id": "2360407937",
@@ -240,7 +240,7 @@
           "date": "2026-07-14",
           "durationSec": 387,
           "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
-          "plays": 2967
+          "plays": 2968
         },
         {
           "id": "2393008869",
@@ -315,15 +315,6 @@
           "plays": 238
         },
         {
-          "id": "2390756733",
-          "title": "The city watches her leave (Chromabone Neon Exit Remix)",
-          "url": "https://soundcloud.com/grafenbergmusik/the-city-watches-her-leave-chromabone-neon-exit-remix-1",
-          "date": "2026-08-29",
-          "durationSec": 230,
-          "artwork": "https://i1.sndcdn.com/artworks-UhmnPvHxcYIfdiUH-qrMhGw-t1080x1080.jpg",
-          "plays": 237
-        },
-        {
           "id": "2393008860",
           "title": "The garden after midnight",
           "url": "https://soundcloud.com/grafenbergmusik/the-garden-after-midnight-6",
@@ -331,15 +322,6 @@
           "durationSec": 338,
           "artwork": "https://i1.sndcdn.com/artworks-st4wyqXqSNlAIaIv-k3SIwQ-t1080x1080.jpg",
           "plays": 226
-        },
-        {
-          "id": "2390756736",
-          "title": "The city watches her leave (Chromabone & Grafenberg After the Lights Remix)",
-          "url": "https://soundcloud.com/grafenbergmusik/the-city-watches-her-leave-chromabone-grafenberg-after-the-lights-remix-2",
-          "date": "2026-08-29",
-          "durationSec": 230,
-          "artwork": "https://i1.sndcdn.com/artworks-UhmnPvHxcYIfdiUH-qrMhGw-t1080x1080.jpg",
-          "plays": 218
         },
         {
           "id": "2402962788",
@@ -385,6 +367,24 @@
           "durationSec": 280,
           "artwork": "https://i1.sndcdn.com/artworks-st4wyqXqSNlAIaIv-k3SIwQ-t1080x1080.jpg",
           "plays": 207
+        },
+        {
+          "id": "2393008857",
+          "title": "Where the light used to live",
+          "url": "https://soundcloud.com/grafenbergmusik/where-the-light-used-to-live-3",
+          "date": "2026-09-02",
+          "durationSec": 265,
+          "artwork": "https://i1.sndcdn.com/artworks-st4wyqXqSNlAIaIv-k3SIwQ-t1080x1080.jpg",
+          "plays": 200
+        },
+        {
+          "id": "2411552352",
+          "title": "The weight of open doors",
+          "url": "https://soundcloud.com/grafenbergmusik/the-weight-of-open-doors-6",
+          "date": "2026-10-01",
+          "durationSec": 317,
+          "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
+          "plays": 197
         }
       ],
       "playlists": [
@@ -1751,7 +1751,7 @@
           "date": "2026-10-07",
           "durationSec": 196,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 2698
+          "plays": 2699
         },
         {
           "id": "2394037353",
@@ -1760,7 +1760,7 @@
           "date": "2026-09-03",
           "durationSec": 244,
           "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 2630
+          "plays": 2633
         },
         {
           "id": "2414936652",
@@ -1778,7 +1778,7 @@
           "date": "2026-10-07",
           "durationSec": 315,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 1359
+          "plays": 1367
         },
         {
           "id": "2394037335",
@@ -1787,7 +1787,7 @@
           "date": "2026-09-03",
           "durationSec": 204,
           "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 1314
+          "plays": 1315
         },
         {
           "id": "2388231858",
@@ -1823,7 +1823,7 @@
           "date": "2026-03-05",
           "durationSec": 263,
           "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3858
+          "plays": 3859
         },
         {
           "id": "2274189833",
@@ -1832,7 +1832,7 @@
           "date": "2026-02-26",
           "durationSec": 186,
           "artwork": "https://i1.sndcdn.com/artworks-cjxz7IYxr6opaXc9-D6wvHw-large.png",
-          "plays": 3592
+          "plays": 3593
         },
         {
           "id": "2355716948",
@@ -1841,7 +1841,7 @@
           "date": "2026-07-08",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-LdRY8CtFyEDx9sQO-sRqFIg-large.png",
-          "plays": 463
+          "plays": 468
         },
         {
           "id": "2394037350",
@@ -1859,7 +1859,7 @@
           "date": "2026-07-16",
           "durationSec": 319,
           "artwork": "https://i1.sndcdn.com/artworks-3fkGMNKA1JC7UD3W-oz7oOg-t1080x1080.jpg",
-          "plays": 2759
+          "plays": 2761
         },
         {
           "id": "2388231864",
@@ -1985,7 +1985,7 @@
           "date": "2026-03-05",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3335
+          "plays": 3336
         },
         {
           "id": "2394037344",
@@ -2003,16 +2003,16 @@
           "date": "2026-04-01",
           "durationSec": 277,
           "artwork": "https://i1.sndcdn.com/artworks-EQ3ygBWTzm7E9qzv-vvdTCw-large.png",
-          "plays": 3785
+          "plays": 3786
         },
         {
-          "id": "2361904940",
-          "title": "Gravity doesn't own me",
-          "url": "https://soundcloud.com/broken_shaman/gravity-doesnt-own-me-6",
-          "date": "2026-07-16",
-          "durationSec": 318,
-          "artwork": "https://i1.sndcdn.com/artworks-3fkGMNKA1JC7UD3W-oz7oOg-t1080x1080.jpg",
-          "plays": 430
+          "id": "2394037332",
+          "title": "Ashes of the Signal",
+          "url": "https://soundcloud.com/broken_shaman/ashes-of-the-signal-5",
+          "date": "2026-09-03",
+          "durationSec": 229,
+          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
+          "plays": 141
         }
       ],
       "playlists": [
@@ -2777,7 +2777,7 @@
           "date": "2026-03-05",
           "durationSec": 303,
           "artwork": "https://i1.sndcdn.com/artworks-OkyvE4OrP8RGOC4D-leK2fQ-large.png",
-          "plays": 2257
+          "plays": 2258
         },
         {
           "id": "2299293830",
@@ -3511,6 +3511,15 @@
           "plays": 1218
         },
         {
+          "id": "2299826693",
+          "title": "The Glow That Learns Your Silence",
+          "url": "https://soundcloud.com/vein-mirror/the-glow-that-learns-your-silence-5",
+          "date": "2026-04-09",
+          "durationSec": 370,
+          "artwork": "https://i1.sndcdn.com/artworks-dSrAWdi5jqWkcqMY-RJctKw-large.png",
+          "plays": 275
+        },
+        {
           "id": "2285999483",
           "title": "The Horizon Made of Broken Steel",
           "url": "https://soundcloud.com/vein-mirror/the-horizon-made-of-broken-steel-9",
@@ -3518,15 +3527,6 @@
           "durationSec": 414,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
           "plays": 1204
-        },
-        {
-          "id": "2299826693",
-          "title": "The Glow That Learns Your Silence",
-          "url": "https://soundcloud.com/vein-mirror/the-glow-that-learns-your-silence-5",
-          "date": "2026-04-09",
-          "durationSec": 370,
-          "artwork": "https://i1.sndcdn.com/artworks-dSrAWdi5jqWkcqMY-RJctKw-large.png",
-          "plays": 274
         },
         {
           "id": "2285999486",
