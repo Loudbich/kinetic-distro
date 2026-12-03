@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:43:50.400Z",
+  "generatedAt": "2026-12-03T04:50:37.611Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
   "trackCount": 719,
@@ -123,7 +123,7 @@
           "date": "2026-11-07",
           "durationSec": 231,
           "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
-          "plays": 2117
+          "plays": 2120
         },
         {
           "id": "2402962785",
@@ -141,7 +141,7 @@
           "date": "2026-09-18",
           "durationSec": 315,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1519
+          "plays": 1521
         },
         {
           "id": "2402962791",
@@ -159,7 +159,7 @@
           "date": "2025-09-03",
           "durationSec": 353,
           "artwork": "https://i1.sndcdn.com/artworks-RXUrV4UajAOboePZ-sIl4mA-t1080x1080.jpg",
-          "plays": 40501
+          "plays": 40510
         },
         {
           "id": "2433850764",
@@ -186,7 +186,7 @@
           "date": "2026-10-01",
           "durationSec": 314,
           "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
-          "plays": 554
+          "plays": 581
         },
         {
           "id": "2360372876",
@@ -195,34 +195,7 @@
           "date": "2026-07-14",
           "durationSec": 329,
           "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 3132
-        },
-        {
-          "id": "2393008854",
-          "title": "The house beyond the water",
-          "url": "https://soundcloud.com/grafenbergmusik/the-house-beyond-the-water-1",
-          "date": "2026-09-02",
-          "durationSec": 262,
-          "artwork": "https://i1.sndcdn.com/artworks-st4wyqXqSNlAIaIv-k3SIwQ-t1080x1080.jpg",
-          "plays": 333
-        },
-        {
-          "id": "2393008863",
-          "title": "Before the river forgot us",
-          "url": "https://soundcloud.com/grafenbergmusik/before-the-river-forgot-us-10",
-          "date": "2026-09-02",
-          "durationSec": 325,
-          "artwork": "https://i1.sndcdn.com/artworks-st4wyqXqSNlAIaIv-k3SIwQ-t1080x1080.jpg",
-          "plays": 275
-        },
-        {
-          "id": "2393008869",
-          "title": "Your name beneath the waves",
-          "url": "https://soundcloud.com/grafenbergmusik/your-name-beneath-the-waves-7",
-          "date": "2026-09-02",
-          "durationSec": 301,
-          "artwork": "https://i1.sndcdn.com/artworks-st4wyqXqSNlAIaIv-k3SIwQ-t1080x1080.jpg",
-          "plays": 263
+          "plays": 3136
         },
         {
           "id": "2411552334",
@@ -234,24 +207,6 @@
           "plays": 262
         },
         {
-          "id": "2360372888",
-          "title": "The Weight of the Unspoken",
-          "url": "https://soundcloud.com/grafenbergmusik/the-weight-of-the-unspoken-8",
-          "date": "2026-07-14",
-          "durationSec": 272,
-          "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 2848
-        },
-        {
-          "id": "2360407937",
-          "title": "VEIN//MIRROR - Through the Veins of the Dying Sky [Chromabone\"s Terminal Aurora Transmission]",
-          "url": "https://soundcloud.com/grafenbergmusik/vein-mirror-through-the-veins",
-          "date": "2026-07-14",
-          "durationSec": 387,
-          "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
-          "plays": 2969
-        },
-        {
           "id": "2402962812",
           "title": "I didnt lose the world, I outgrew its timing",
           "url": "https://soundcloud.com/grafenbergmusik/i-didnt-lose-the-world-i-outgrew-its-timing-7",
@@ -259,6 +214,15 @@
           "durationSec": 294,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
           "plays": 259
+        },
+        {
+          "id": "2360372888",
+          "title": "The Weight of the Unspoken",
+          "url": "https://soundcloud.com/grafenbergmusik/the-weight-of-the-unspoken-8",
+          "date": "2026-07-14",
+          "durationSec": 272,
+          "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
+          "plays": 2850
         },
         {
           "id": "2402962803",
@@ -294,16 +258,16 @@
           "date": "2026-09-18",
           "durationSec": 329,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 239
+          "plays": 240
         },
         {
-          "id": "2393008845",
-          "title": "I remember a door",
-          "url": "https://soundcloud.com/grafenbergmusik/i-remember-a-door-9",
-          "date": "2026-09-02",
-          "durationSec": 252,
-          "artwork": "https://i1.sndcdn.com/artworks-st4wyqXqSNlAIaIv-k3SIwQ-t1080x1080.jpg",
-          "plays": 239
+          "id": "2360407937",
+          "title": "VEIN//MIRROR - Through the Veins of the Dying Sky [Chromabone\"s Terminal Aurora Transmission]",
+          "url": "https://soundcloud.com/grafenbergmusik/vein-mirror-through-the-veins",
+          "date": "2026-07-14",
+          "durationSec": 387,
+          "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
+          "plays": 2971
         },
         {
           "id": "2411552337",
@@ -315,33 +279,6 @@
           "plays": 238
         },
         {
-          "id": "2393008860",
-          "title": "The garden after midnight",
-          "url": "https://soundcloud.com/grafenbergmusik/the-garden-after-midnight-6",
-          "date": "2026-09-02",
-          "durationSec": 338,
-          "artwork": "https://i1.sndcdn.com/artworks-st4wyqXqSNlAIaIv-k3SIwQ-t1080x1080.jpg",
-          "plays": 226
-        },
-        {
-          "id": "2402962788",
-          "title": "And nothing needed to be added after that",
-          "url": "https://soundcloud.com/grafenbergmusik/and-nothing-needed-to-be-added-after-that-10",
-          "date": "2026-09-18",
-          "durationSec": 279,
-          "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 215
-        },
-        {
-          "id": "2393008866",
-          "title": "Nothing ever leaves the sea",
-          "url": "https://soundcloud.com/grafenbergmusik/nothing-ever-leaves-the-sea-8",
-          "date": "2026-09-02",
-          "durationSec": 297,
-          "artwork": "https://i1.sndcdn.com/artworks-st4wyqXqSNlAIaIv-k3SIwQ-t1080x1080.jpg",
-          "plays": 215
-        },
-        {
           "id": "2433850746",
           "title": "Everything we never lived",
           "url": "https://soundcloud.com/grafenbergmusik/everything-we-never-lived-9",
@@ -351,22 +288,13 @@
           "plays": 215
         },
         {
-          "id": "2393008848",
-          "title": "A language made of rain",
-          "url": "https://soundcloud.com/grafenbergmusik/a-language-made-of-rain-5",
-          "date": "2026-09-02",
-          "durationSec": 280,
-          "artwork": "https://i1.sndcdn.com/artworks-st4wyqXqSNlAIaIv-k3SIwQ-t1080x1080.jpg",
-          "plays": 207
-        },
-        {
-          "id": "2393008857",
-          "title": "Where the light used to live",
-          "url": "https://soundcloud.com/grafenbergmusik/where-the-light-used-to-live-3",
-          "date": "2026-09-02",
-          "durationSec": 265,
-          "artwork": "https://i1.sndcdn.com/artworks-st4wyqXqSNlAIaIv-k3SIwQ-t1080x1080.jpg",
-          "plays": 200
+          "id": "2402962788",
+          "title": "And nothing needed to be added after that",
+          "url": "https://soundcloud.com/grafenbergmusik/and-nothing-needed-to-be-added-after-that-10",
+          "date": "2026-09-18",
+          "durationSec": 279,
+          "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
+          "plays": 215
         },
         {
           "id": "2411552352",
@@ -385,6 +313,78 @@
           "durationSec": 235,
           "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
           "plays": 195
+        },
+        {
+          "id": "2411552346",
+          "title": "Leave one burning",
+          "url": "https://soundcloud.com/grafenbergmusik/leave-one-burning-10",
+          "date": "2026-10-01",
+          "durationSec": 340,
+          "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
+          "plays": 191
+        },
+        {
+          "id": "2402962782",
+          "title": "The light didnt arrive, it was always there",
+          "url": "https://soundcloud.com/grafenbergmusik/the-light-didnt-arrive-it-was-always-there-8",
+          "date": "2026-09-18",
+          "durationSec": 328,
+          "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
+          "plays": 189
+        },
+        {
+          "id": "2411552340",
+          "title": "The house keeps score",
+          "url": "https://soundcloud.com/grafenbergmusik/the-house-keeps-score-2",
+          "date": "2026-10-01",
+          "durationSec": 298,
+          "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
+          "plays": 188
+        },
+        {
+          "id": "2411552349",
+          "title": "Nothing here was an accident",
+          "url": "https://soundcloud.com/grafenbergmusik/nothing-here-was-an-accident-9",
+          "date": "2026-10-01",
+          "durationSec": 382,
+          "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
+          "plays": 186
+        },
+        {
+          "id": "2433850752",
+          "title": "Your name was never there",
+          "url": "https://soundcloud.com/grafenbergmusik/your-name-was-never-there-8",
+          "date": "2026-11-07",
+          "durationSec": 148,
+          "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
+          "plays": 183
+        },
+        {
+          "id": "2437336989",
+          "title": "Hollow saints",
+          "url": "https://soundcloud.com/grafenbergmusik/hollow-saints-11",
+          "date": "2026-11-13",
+          "durationSec": 263,
+          "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t1080x1080.jpg",
+          "plays": 182
+        },
+        {
+          "id": "2411552343",
+          "title": "I was here before the fire",
+          "url": "https://soundcloud.com/grafenbergmusik/i-was-here-before-the-fire-8",
+          "date": "2026-10-01",
+          "durationSec": 260,
+          "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
+          "plays": 180
+        },
+        {
+          "id": "2369060990",
+          "title": "Last human FM",
+          "url": "https://soundcloud.com/grafenbergmusik/last-human-fm-1",
+          "date": "2026-07-27",
+          "durationSec": 261,
+          "artwork": "https://i1.sndcdn.com/artworks-6QiEz7l1SqznhzQL-RDNSPQ-t1080x1080.jpg",
+          "plays": 609
         }
       ],
       "playlists": [
@@ -1751,7 +1751,7 @@
           "date": "2026-10-07",
           "durationSec": 196,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 2703
+          "plays": 2705
         },
         {
           "id": "2394037353",
@@ -1778,7 +1778,7 @@
           "date": "2026-10-07",
           "durationSec": 315,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 1371
+          "plays": 1377
         },
         {
           "id": "2394037335",
@@ -1787,7 +1787,7 @@
           "date": "2026-09-03",
           "durationSec": 204,
           "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 1316
+          "plays": 1318
         },
         {
           "id": "2388231858",
@@ -1814,16 +1814,7 @@
           "date": "2026-09-03",
           "durationSec": 197,
           "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 360
-        },
-        {
-          "id": "2278322270",
-          "title": "Funeral suit",
-          "url": "https://soundcloud.com/broken_shaman/funeral-suit-7",
-          "date": "2026-03-05",
-          "durationSec": 263,
-          "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3863
+          "plays": 361
         },
         {
           "id": "2355716948",
@@ -1832,7 +1823,16 @@
           "date": "2026-07-08",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-LdRY8CtFyEDx9sQO-sRqFIg-large.png",
-          "plays": 474
+          "plays": 477
+        },
+        {
+          "id": "2278322270",
+          "title": "Funeral suit",
+          "url": "https://soundcloud.com/broken_shaman/funeral-suit-7",
+          "date": "2026-03-05",
+          "durationSec": 263,
+          "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
+          "plays": 3865
         },
         {
           "id": "2394037350",
@@ -1850,7 +1850,7 @@
           "date": "2026-02-26",
           "durationSec": 186,
           "artwork": "https://i1.sndcdn.com/artworks-cjxz7IYxr6opaXc9-D6wvHw-large.png",
-          "plays": 3598
+          "plays": 3601
         },
         {
           "id": "2361904949",
@@ -1868,7 +1868,7 @@
           "date": "2026-08-25",
           "durationSec": 222,
           "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
-          "plays": 366
+          "plays": 369
         },
         {
           "id": "2414936676",
@@ -1898,6 +1898,15 @@
           "plays": 197
         },
         {
+          "id": "2294824532",
+          "title": "Afterimage",
+          "url": "https://soundcloud.com/broken_shaman/afterimage-6",
+          "date": "2026-04-01",
+          "durationSec": 226,
+          "artwork": "https://i1.sndcdn.com/artworks-EQ3ygBWTzm7E9qzv-vvdTCw-large.png",
+          "plays": 4337
+        },
+        {
           "id": "2388231867",
           "title": "HUMAN SLOP",
           "url": "https://soundcloud.com/broken_shaman/human-slop-8",
@@ -1905,15 +1914,6 @@
           "durationSec": 299,
           "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
           "plays": 357
-        },
-        {
-          "id": "2294824532",
-          "title": "Afterimage",
-          "url": "https://soundcloud.com/broken_shaman/afterimage-6",
-          "date": "2026-04-01",
-          "durationSec": 226,
-          "artwork": "https://i1.sndcdn.com/artworks-EQ3ygBWTzm7E9qzv-vvdTCw-large.png",
-          "plays": 4334
         },
         {
           "id": "2414936646",
@@ -1958,7 +1958,7 @@
           "date": "2026-08-25",
           "durationSec": 281,
           "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
-          "plays": 326
+          "plays": 329
         },
         {
           "id": "2414936658",
@@ -1985,7 +1985,7 @@
           "date": "2026-03-05",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3338
+          "plays": 3340
         },
         {
           "id": "2394037344",
@@ -1997,13 +1997,13 @@
           "plays": 147
         },
         {
-          "id": "2294824544",
-          "title": "Midnight upload",
-          "url": "https://soundcloud.com/broken_shaman/midnight-upload-3",
-          "date": "2026-04-01",
-          "durationSec": 277,
-          "artwork": "https://i1.sndcdn.com/artworks-EQ3ygBWTzm7E9qzv-vvdTCw-large.png",
-          "plays": 3787
+          "id": "2414936673",
+          "title": "Nineties never die",
+          "url": "https://soundcloud.com/broken_shaman/nineties-never-die-5",
+          "date": "2026-10-07",
+          "durationSec": 315,
+          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
+          "plays": 141
         },
         {
           "id": "2394037332",
@@ -2786,7 +2786,7 @@
           "date": "2026-04-09",
           "durationSec": 325,
           "artwork": "https://i1.sndcdn.com/artworks-TgzNnDt3eLWgDXsi-xH0V3A-large.png",
-          "plays": 221
+          "plays": 226
         },
         {
           "id": "2299293830",
@@ -2795,7 +2795,7 @@
           "date": "2026-04-09",
           "durationSec": 255,
           "artwork": "https://i1.sndcdn.com/artworks-TgzNnDt3eLWgDXsi-xH0V3A-large.png",
-          "plays": 609
+          "plays": 610
         },
         {
           "id": "2277808448",
@@ -2813,7 +2813,7 @@
           "date": "2026-04-09",
           "durationSec": 283,
           "artwork": "https://i1.sndcdn.com/artworks-TgzNnDt3eLWgDXsi-xH0V3A-large.png",
-          "plays": 312
+          "plays": 313
         },
         {
           "id": "2277808418",
@@ -2841,15 +2841,6 @@
           "durationSec": 311,
           "artwork": "https://i1.sndcdn.com/artworks-OkyvE4OrP8RGOC4D-leK2fQ-large.png",
           "plays": 239
-        },
-        {
-          "id": "2299293842",
-          "title": "Mirage Amplifier",
-          "url": "https://soundcloud.com/anatolian_mirage/mirage-amplifier-3",
-          "date": "2026-04-09",
-          "durationSec": 267,
-          "artwork": "https://i1.sndcdn.com/artworks-TgzNnDt3eLWgDXsi-xH0V3A-large.png",
-          "plays": 266
         },
         {
           "id": "2277808445",
@@ -2886,6 +2877,15 @@
           "durationSec": 302,
           "artwork": "https://i1.sndcdn.com/artworks-TgzNnDt3eLWgDXsi-xH0V3A-large.png",
           "plays": 254
+        },
+        {
+          "id": "2299293842",
+          "title": "Mirage Amplifier",
+          "url": "https://soundcloud.com/anatolian_mirage/mirage-amplifier-3",
+          "date": "2026-04-09",
+          "durationSec": 267,
+          "artwork": "https://i1.sndcdn.com/artworks-TgzNnDt3eLWgDXsi-xH0V3A-large.png",
+          "plays": 266
         },
         {
           "id": "2299293824",
@@ -3445,7 +3445,7 @@
           "date": "2026-03-18",
           "durationSec": 328,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 1568
+          "plays": 1569
         },
         {
           "id": "2285999492",
@@ -3490,7 +3490,7 @@
           "date": "2026-04-09",
           "durationSec": 335,
           "artwork": "https://i1.sndcdn.com/artworks-dSrAWdi5jqWkcqMY-RJctKw-large.png",
-          "plays": 1512
+          "plays": 1513
         },
         {
           "id": "2285999477",
@@ -3770,7 +3770,7 @@
           "date": "2026-01-30",
           "durationSec": 243,
           "artwork": "https://i1.sndcdn.com/artworks-EWdfztFfmRIOB5p6-N4T9zg-large.png",
-          "plays": 257
+          "plays": 258
         },
         {
           "id": "2256974597",
@@ -3779,7 +3779,7 @@
           "date": "2026-01-30",
           "durationSec": 237,
           "artwork": "https://i1.sndcdn.com/artworks-EWdfztFfmRIOB5p6-N4T9zg-large.png",
-          "plays": 154
+          "plays": 155
         },
         {
           "id": "2256974600",
@@ -4037,7 +4037,7 @@
           "date": "2026-02-15",
           "durationSec": 209,
           "artwork": "https://i1.sndcdn.com/artworks-EHyXsUtVBuxPva9B-ZK6fFw-large.png",
-          "plays": 56
+          "plays": 57
         },
         {
           "id": "2268429089",
