@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T04:50:37.611Z",
+  "generatedAt": "2026-12-04T05:51:52.775Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
-  "trackCount": 719,
-  "playlistCount": 78,
+  "trackCount": 729,
+  "playlistCount": 79,
   "failures": [],
   "artists": {
     "grafenberg": {
@@ -123,7 +123,7 @@
           "date": "2026-11-07",
           "durationSec": 231,
           "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
-          "plays": 2120
+          "plays": 2124
         },
         {
           "id": "2402962785",
@@ -159,7 +159,7 @@
           "date": "2025-09-03",
           "durationSec": 353,
           "artwork": "https://i1.sndcdn.com/artworks-RXUrV4UajAOboePZ-sIl4mA-t1080x1080.jpg",
-          "plays": 40510
+          "plays": 40521
         },
         {
           "id": "2433850764",
@@ -177,7 +177,7 @@
           "date": "2026-09-20",
           "durationSec": 273,
           "artwork": "https://i1.sndcdn.com/artworks-71b4KDAWnIcWd7pr-JusIAA-t1080x1080.jpg",
-          "plays": 1024
+          "plays": 1026
         },
         {
           "id": "2411552355",
@@ -186,7 +186,7 @@
           "date": "2026-10-01",
           "durationSec": 314,
           "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
-          "plays": 581
+          "plays": 586
         },
         {
           "id": "2360372876",
@@ -195,7 +195,7 @@
           "date": "2026-07-14",
           "durationSec": 329,
           "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 3136
+          "plays": 3137
         },
         {
           "id": "2411552334",
@@ -216,15 +216,6 @@
           "plays": 259
         },
         {
-          "id": "2360372888",
-          "title": "The Weight of the Unspoken",
-          "url": "https://soundcloud.com/grafenbergmusik/the-weight-of-the-unspoken-8",
-          "date": "2026-07-14",
-          "durationSec": 272,
-          "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 2850
-        },
-        {
           "id": "2402962803",
           "title": "What feels natural to me no longer matches the world",
           "url": "https://soundcloud.com/grafenbergmusik/what-feels-natural-to-me-no-longer-matches-the-world-6",
@@ -232,6 +223,15 @@
           "durationSec": 304,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
           "plays": 256
+        },
+        {
+          "id": "2360372888",
+          "title": "The Weight of the Unspoken",
+          "url": "https://soundcloud.com/grafenbergmusik/the-weight-of-the-unspoken-8",
+          "date": "2026-07-14",
+          "durationSec": 272,
+          "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
+          "plays": 2852
         },
         {
           "id": "2347189916",
@@ -243,15 +243,6 @@
           "plays": 3238
         },
         {
-          "id": "2402962794",
-          "title": "What emerged when everything fell silent",
-          "url": "https://soundcloud.com/grafenbergmusik/what-emerged-when-everything-fell-silent-1",
-          "date": "2026-09-18",
-          "durationSec": 348,
-          "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 240
-        },
-        {
           "id": "2402962806",
           "title": "The world didnt change, my access did",
           "url": "https://soundcloud.com/grafenbergmusik/the-world-didnt-change-my-access-did-2",
@@ -261,13 +252,13 @@
           "plays": 240
         },
         {
-          "id": "2360407937",
-          "title": "VEIN//MIRROR - Through the Veins of the Dying Sky [Chromabone\"s Terminal Aurora Transmission]",
-          "url": "https://soundcloud.com/grafenbergmusik/vein-mirror-through-the-veins",
-          "date": "2026-07-14",
-          "durationSec": 387,
-          "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
-          "plays": 2971
+          "id": "2402962794",
+          "title": "What emerged when everything fell silent",
+          "url": "https://soundcloud.com/grafenbergmusik/what-emerged-when-everything-fell-silent-1",
+          "date": "2026-09-18",
+          "durationSec": 348,
+          "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
+          "plays": 240
         },
         {
           "id": "2411552337",
@@ -277,6 +268,15 @@
           "durationSec": 301,
           "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
           "plays": 238
+        },
+        {
+          "id": "2360407937",
+          "title": "VEIN//MIRROR - Through the Veins of the Dying Sky [Chromabone\"s Terminal Aurora Transmission]",
+          "url": "https://soundcloud.com/grafenbergmusik/vein-mirror-through-the-veins",
+          "date": "2026-07-14",
+          "durationSec": 387,
+          "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
+          "plays": 2974
         },
         {
           "id": "2433850746",
@@ -366,7 +366,7 @@
           "date": "2026-11-13",
           "durationSec": 263,
           "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t1080x1080.jpg",
-          "plays": 182
+          "plays": 183
         },
         {
           "id": "2411552343",
@@ -378,13 +378,13 @@
           "plays": 180
         },
         {
-          "id": "2369060990",
-          "title": "Last human FM",
-          "url": "https://soundcloud.com/grafenbergmusik/last-human-fm-1",
-          "date": "2026-07-27",
-          "durationSec": 261,
-          "artwork": "https://i1.sndcdn.com/artworks-6QiEz7l1SqznhzQL-RDNSPQ-t1080x1080.jpg",
-          "plays": 609
+          "id": "2402962809",
+          "title": "I learned to move without disturbing the order",
+          "url": "https://soundcloud.com/grafenbergmusik/i-learned-to-move-without-disturbing-the-order-9",
+          "date": "2026-09-18",
+          "durationSec": 285,
+          "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
+          "plays": 177
         }
       ],
       "playlists": [
@@ -1641,11 +1641,91 @@
       "profileUrl": "https://soundcloud.com/broken_shaman",
       "rssUrl": "https://feeds.soundcloud.com/users/soundcloud:users:1663724420/sounds.rss",
       "displayName": "Broken Shaman",
-      "avatar": "https://i1.sndcdn.com/avatars-DyFbO2fSlQUNyeR5-4LlFcQ-t500x500.jpg",
+      "avatar": "https://i1.sndcdn.com/avatars-MRMN8intJxMj7FxM-WfgdmQ-t500x500.jpg",
       "alsoCredits": [],
-      "trackCount": 220,
-      "latestDate": "2026-10-07",
+      "trackCount": 230,
+      "latestDate": "2026-12-04",
       "tracks": [
+        {
+          "id": "2449777281",
+          "title": "SEDUCE THE MACHINE",
+          "url": "https://soundcloud.com/broken_shaman/seduce-the-machine-7",
+          "date": "2026-12-04",
+          "durationSec": 187,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t500x500.jpg"
+        },
+        {
+          "id": "2449777278",
+          "title": "MIDNIGHT MASS BOUNCE",
+          "url": "https://soundcloud.com/broken_shaman/midnight-mass-bounce-8",
+          "date": "2026-12-04",
+          "durationSec": 161,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t500x500.jpg"
+        },
+        {
+          "id": "2449777275",
+          "title": "VELVET HEARSE",
+          "url": "https://soundcloud.com/broken_shaman/velvet-hearse-6",
+          "date": "2026-12-04",
+          "durationSec": 197,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t500x500.jpg"
+        },
+        {
+          "id": "2449777272",
+          "title": "NEON VOODOO",
+          "url": "https://soundcloud.com/broken_shaman/neon-voodoo-9",
+          "date": "2026-12-04",
+          "durationSec": 180,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t500x500.jpg"
+        },
+        {
+          "id": "2449777269",
+          "title": "LAST DANCE AT THE CROSSROADS",
+          "url": "https://soundcloud.com/broken_shaman/last-dance-at-the-crossroads-10",
+          "date": "2026-12-04",
+          "durationSec": 219,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t500x500.jpg"
+        },
+        {
+          "id": "2449777266",
+          "title": "HIPS OF THE DEAD",
+          "url": "https://soundcloud.com/broken_shaman/hips-of-the-dead-3",
+          "date": "2026-12-04",
+          "durationSec": 152,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t500x500.jpg"
+        },
+        {
+          "id": "2449777263",
+          "title": "SHAKE THE SPIRIT LOOSE",
+          "url": "https://soundcloud.com/broken_shaman/shake-the-spirit-loose-2",
+          "date": "2026-12-04",
+          "durationSec": 192,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t500x500.jpg"
+        },
+        {
+          "id": "2449777260",
+          "title": "SKELETON KEY",
+          "url": "https://soundcloud.com/broken_shaman/skeleton-key-5",
+          "date": "2026-12-04",
+          "durationSec": 140,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t500x500.jpg"
+        },
+        {
+          "id": "2449777257",
+          "title": "I-80 EXODUS",
+          "url": "https://soundcloud.com/broken_shaman/i-80-exodus-1",
+          "date": "2026-12-04",
+          "durationSec": 214,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t500x500.jpg"
+        },
+        {
+          "id": "2449777254",
+          "title": "BURN THE BOULEVARD",
+          "url": "https://soundcloud.com/broken_shaman/burn-the-boulevard-4",
+          "date": "2026-12-04",
+          "durationSec": 214,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t500x500.jpg"
+        },
         {
           "id": "2414936676",
           "title": "Sunday soul food",
@@ -1661,86 +1741,6 @@
           "date": "2026-10-07",
           "durationSec": 314,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t500x500.jpg"
-        },
-        {
-          "id": "2414936670",
-          "title": "Cassette tape saints",
-          "url": "https://soundcloud.com/broken_shaman/cassette-tape-saints-4",
-          "date": "2026-10-07",
-          "durationSec": 315,
-          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t500x500.jpg"
-        },
-        {
-          "id": "2414936667",
-          "title": "Like a soldier",
-          "url": "https://soundcloud.com/broken_shaman/like-a-soldier-11",
-          "date": "2026-10-07",
-          "durationSec": 243,
-          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t500x500.jpg"
-        },
-        {
-          "id": "2414936664",
-          "title": "Black velvet funeral radio",
-          "url": "https://soundcloud.com/broken_shaman/black-velvet-funeral-radio-12",
-          "date": "2026-10-07",
-          "durationSec": 269,
-          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t500x500.jpg"
-        },
-        {
-          "id": "2414936661",
-          "title": "Sunlight on the asphalt",
-          "url": "https://soundcloud.com/broken_shaman/sunlight-on-the-asphalt-1",
-          "date": "2026-10-07",
-          "durationSec": 291,
-          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t500x500.jpg"
-        },
-        {
-          "id": "2414936658",
-          "title": "Golden hour broadcast",
-          "url": "https://soundcloud.com/broken_shaman/golden-hour-broadcast-8",
-          "date": "2026-10-07",
-          "durationSec": 277,
-          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t500x500.jpg"
-        },
-        {
-          "id": "2414936652",
-          "title": "Chrome rims, corner stores",
-          "url": "https://soundcloud.com/broken_shaman/chrome-rims-corner-stores-3",
-          "date": "2026-10-07",
-          "durationSec": 280,
-          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t500x500.jpg"
-        },
-        {
-          "id": "2414936649",
-          "title": "More reasons to love Broken Shaman",
-          "url": "https://soundcloud.com/broken_shaman/more-reasons-to-love-broken-shaman-10",
-          "date": "2026-10-07",
-          "durationSec": 277,
-          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t500x500.jpg"
-        },
-        {
-          "id": "2414936646",
-          "title": "Backyard symphony",
-          "url": "https://soundcloud.com/broken_shaman/backyard-symphony-2",
-          "date": "2026-10-07",
-          "durationSec": 306,
-          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t500x500.jpg"
-        },
-        {
-          "id": "2414936643",
-          "title": "Late night basketball",
-          "url": "https://soundcloud.com/broken_shaman/late-night-basketball-9",
-          "date": "2026-10-07",
-          "durationSec": 196,
-          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t500x500.jpg"
-        },
-        {
-          "id": "2414936640",
-          "title": "Low rider daydreams",
-          "url": "https://soundcloud.com/broken_shaman/low-rider-daydreams-6",
-          "date": "2026-10-07",
-          "durationSec": 251,
-          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t500x500.jpg"
         }
       ],
       "topTracks": [
@@ -1751,7 +1751,7 @@
           "date": "2026-10-07",
           "durationSec": 196,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 2705
+          "plays": 2708
         },
         {
           "id": "2394037353",
@@ -1760,7 +1760,7 @@
           "date": "2026-09-03",
           "durationSec": 244,
           "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 2637
+          "plays": 2642
         },
         {
           "id": "2414936652",
@@ -1778,7 +1778,7 @@
           "date": "2026-10-07",
           "durationSec": 315,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 1377
+          "plays": 1378
         },
         {
           "id": "2394037335",
@@ -1796,16 +1796,7 @@
           "date": "2026-08-25",
           "durationSec": 378,
           "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
-          "plays": 1932
-        },
-        {
-          "id": "2394037341",
-          "title": "Shadow Returns",
-          "url": "https://soundcloud.com/broken_shaman/shadow-returns-1",
-          "date": "2026-09-03",
-          "durationSec": 253,
-          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 364
+          "plays": 1933
         },
         {
           "id": "2394037347",
@@ -1817,13 +1808,22 @@
           "plays": 361
         },
         {
+          "id": "2394037341",
+          "title": "Shadow Returns",
+          "url": "https://soundcloud.com/broken_shaman/shadow-returns-1",
+          "date": "2026-09-03",
+          "durationSec": 253,
+          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
+          "plays": 365
+        },
+        {
           "id": "2355716948",
           "title": "Requiem for a shaman who couldnt cry",
           "url": "https://soundcloud.com/broken_shaman/requiem-for-a-shaman-who-couldnt-cry-9",
           "date": "2026-07-08",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-LdRY8CtFyEDx9sQO-sRqFIg-large.png",
-          "plays": 477
+          "plays": 478
         },
         {
           "id": "2278322270",
@@ -1833,15 +1833,6 @@
           "durationSec": 263,
           "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
           "plays": 3865
-        },
-        {
-          "id": "2394037350",
-          "title": "Neon Rebirth Protocol",
-          "url": "https://soundcloud.com/broken_shaman/neon-rebirth-protocol-6",
-          "date": "2026-09-03",
-          "durationSec": 203,
-          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 233
         },
         {
           "id": "2274189833",
@@ -1859,7 +1850,7 @@
           "date": "2026-07-16",
           "durationSec": 319,
           "artwork": "https://i1.sndcdn.com/artworks-3fkGMNKA1JC7UD3W-oz7oOg-t1080x1080.jpg",
-          "plays": 2765
+          "plays": 2766
         },
         {
           "id": "2388231864",
@@ -1868,7 +1859,7 @@
           "date": "2026-08-25",
           "durationSec": 222,
           "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
-          "plays": 369
+          "plays": 370
         },
         {
           "id": "2414936676",
@@ -1898,13 +1889,22 @@
           "plays": 197
         },
         {
+          "id": "2394037350",
+          "title": "Neon Rebirth Protocol",
+          "url": "https://soundcloud.com/broken_shaman/neon-rebirth-protocol-6",
+          "date": "2026-09-03",
+          "durationSec": 203,
+          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
+          "plays": 233
+        },
+        {
           "id": "2294824532",
           "title": "Afterimage",
           "url": "https://soundcloud.com/broken_shaman/afterimage-6",
           "date": "2026-04-01",
           "durationSec": 226,
           "artwork": "https://i1.sndcdn.com/artworks-EQ3ygBWTzm7E9qzv-vvdTCw-large.png",
-          "plays": 4337
+          "plays": 4346
         },
         {
           "id": "2388231867",
@@ -1943,15 +1943,6 @@
           "plays": 170
         },
         {
-          "id": "2394037326",
-          "title": "Ritual Overdrive",
-          "url": "https://soundcloud.com/broken_shaman/ritual-overdrive-3",
-          "date": "2026-09-03",
-          "durationSec": 202,
-          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 169
-        },
-        {
           "id": "2388231879",
           "title": "AI SLOP V Domination",
           "url": "https://soundcloud.com/broken_shaman/ai-slop-v-domination-5",
@@ -1970,31 +1961,22 @@
           "plays": 164
         },
         {
-          "id": "2394037338",
-          "title": "Devil on credit",
-          "url": "https://soundcloud.com/broken_shaman/devil-on-credit-4",
-          "date": "2026-09-03",
-          "durationSec": 303,
-          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 156
-        },
-        {
           "id": "2278322267",
           "title": "Sunday again",
           "url": "https://soundcloud.com/broken_shaman/sunday-again-10",
           "date": "2026-03-05",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3340
+          "plays": 3341
         },
         {
-          "id": "2394037344",
-          "title": "Dominion of the Void",
-          "url": "https://soundcloud.com/broken_shaman/dominion-of-the-void-8",
+          "id": "2394037326",
+          "title": "Ritual Overdrive",
+          "url": "https://soundcloud.com/broken_shaman/ritual-overdrive-3",
           "date": "2026-09-03",
-          "durationSec": 256,
+          "durationSec": 202,
           "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 147
+          "plays": 169
         },
         {
           "id": "2414936673",
@@ -2006,16 +1988,63 @@
           "plays": 141
         },
         {
-          "id": "2394037332",
-          "title": "Ashes of the Signal",
-          "url": "https://soundcloud.com/broken_shaman/ashes-of-the-signal-5",
+          "id": "2294824544",
+          "title": "Midnight upload",
+          "url": "https://soundcloud.com/broken_shaman/midnight-upload-3",
+          "date": "2026-04-01",
+          "durationSec": 277,
+          "artwork": "https://i1.sndcdn.com/artworks-EQ3ygBWTzm7E9qzv-vvdTCw-large.png",
+          "plays": 3789
+        },
+        {
+          "id": "2394037329",
+          "title": "Final Transmission",
+          "url": "https://soundcloud.com/broken_shaman/final-transmission-10",
           "date": "2026-09-03",
-          "durationSec": 229,
+          "durationSec": 157,
           "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 141
+          "plays": 136
+        },
+        {
+          "id": "2338389275",
+          "title": "Stay loud",
+          "url": "https://soundcloud.com/broken_shaman/stay-loud-6",
+          "date": "2026-06-12",
+          "durationSec": 247,
+          "artwork": "https://i1.sndcdn.com/artworks-TLBd4lGEjxXlejUU-1reeWw-large.png",
+          "plays": 1640
         }
       ],
       "playlists": [
+        {
+          "id": "2339413446",
+          "title": "NEON VOODOO",
+          "url": "https://soundcloud.com/broken_shaman/sets/neon-voodoo",
+          "date": "2026-12-04",
+          "artwork": "https://i1.sndcdn.com/artworks-BzOVZUIIgsRicEb2-6OS7rg-t1080x1080.jpg",
+          "trackCount": 10,
+          "isAlbum": true,
+          "setType": "album",
+          "description": "NEON VOODOO — Broken Shaman feat. Nyxara Vandreaux\n\nFuturistic hip-hop, hypnotic grooves and West Coast bounce, played in a Louisiana cemetery lit in pink neon. Broken Shaman leads the ritual, Nyxara answers from the other side. Ten tracks, ten videos, one last dance at the crossroads.\n\nOut now on Kinetic Distro. Full album on Bandcamp, videos on YouTube.\n\nTags : hip-hop, west coast, g-funk, voodoo, new orleans, neon, dark hip-hop, futuristic, Kinetic Distro, Broken Shaman, Nyxara",
+          "tracklist": [
+            "I-80 EXODUS",
+            "SHAKE THE SPIRIT LOOSE",
+            "HIPS OF THE DEAD",
+            "BURN THE BOULEVARD",
+            "SKELETON KEY",
+            "VELVET HEARSE",
+            "SEDUCE THE MACHINE",
+            "MIDNIGHT MASS BOUNCE",
+            "NEON VOODOO",
+            "LAST DANCE AT THE CROSSROADS"
+          ],
+          "freeDownload": false,
+          "credit": [
+            "broken-shaman"
+          ],
+          "creditSource": "profile",
+          "isMirror": false
+        },
         {
           "id": "2310734589",
           "title": "Golden hour broadcast",
@@ -2777,7 +2806,7 @@
           "date": "2026-03-05",
           "durationSec": 303,
           "artwork": "https://i1.sndcdn.com/artworks-OkyvE4OrP8RGOC4D-leK2fQ-large.png",
-          "plays": 2260
+          "plays": 2262
         },
         {
           "id": "2299293827",
@@ -2786,7 +2815,7 @@
           "date": "2026-04-09",
           "durationSec": 325,
           "artwork": "https://i1.sndcdn.com/artworks-TgzNnDt3eLWgDXsi-xH0V3A-large.png",
-          "plays": 226
+          "plays": 232
         },
         {
           "id": "2299293830",
@@ -2795,7 +2824,7 @@
           "date": "2026-04-09",
           "durationSec": 255,
           "artwork": "https://i1.sndcdn.com/artworks-TgzNnDt3eLWgDXsi-xH0V3A-large.png",
-          "plays": 610
+          "plays": 612
         },
         {
           "id": "2277808448",
@@ -3093,15 +3122,6 @@
           "plays": 2775
         },
         {
-          "id": "2244072179",
-          "title": "Nocturnal charm",
-          "url": "https://soundcloud.com/nosfera_disco_club/nocturnal-charm-6",
-          "date": "2026-01-08",
-          "durationSec": 252,
-          "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
-          "plays": 2211
-        },
-        {
           "id": "2244072161",
           "title": "Chrome incantation",
           "url": "https://soundcloud.com/nosfera_disco_club/chrome-incantation-3",
@@ -3109,6 +3129,15 @@
           "durationSec": 259,
           "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
           "plays": 868
+        },
+        {
+          "id": "2244072179",
+          "title": "Nocturnal charm",
+          "url": "https://soundcloud.com/nosfera_disco_club/nocturnal-charm-6",
+          "date": "2026-01-08",
+          "durationSec": 252,
+          "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
+          "plays": 2211
         },
         {
           "id": "2244072176",
@@ -3208,15 +3237,6 @@
           "durationSec": 262,
           "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
           "plays": 271
-        },
-        {
-          "id": "2261397653",
-          "title": "Ghouls of midnight",
-          "url": "https://soundcloud.com/nosfera_disco_club/ghouls-of-midnight-2",
-          "date": "2026-02-06",
-          "durationSec": 126,
-          "artwork": "https://i1.sndcdn.com/artworks-AgZeZN5PDwHcoCvL-vNyk5Q-t1080x1080.jpg",
-          "plays": 380
         },
         {
           "id": "2261397632",
@@ -3445,7 +3465,7 @@
           "date": "2026-03-18",
           "durationSec": 328,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 1569
+          "plays": 1570
         },
         {
           "id": "2285999492",
@@ -3466,15 +3486,6 @@
           "plays": 1494
         },
         {
-          "id": "2285999498",
-          "title": "The Rust That Learns Your Skin",
-          "url": "https://soundcloud.com/vein-mirror/the-rust-that-learns-your-skin-3",
-          "date": "2026-03-18",
-          "durationSec": 329,
-          "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 539
-        },
-        {
           "id": "2285999495",
           "title": "All the Sparks Beneath Your Bones",
           "url": "https://soundcloud.com/vein-mirror/all-the-sparks-beneath-your-bones-7",
@@ -3482,6 +3493,15 @@
           "durationSec": 307,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
           "plays": 395
+        },
+        {
+          "id": "2285999498",
+          "title": "The Rust That Learns Your Skin",
+          "url": "https://soundcloud.com/vein-mirror/the-rust-that-learns-your-skin-3",
+          "date": "2026-03-18",
+          "durationSec": 329,
+          "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
+          "plays": 539
         },
         {
           "id": "2299826675",
@@ -3789,15 +3809,6 @@
           "durationSec": 233,
           "artwork": "https://i1.sndcdn.com/artworks-EWdfztFfmRIOB5p6-N4T9zg-large.png",
           "plays": 78
-        },
-        {
-          "id": "2256974585",
-          "title": "After The Glow",
-          "url": "https://soundcloud.com/lykke-657587232/after-the-glow-8",
-          "date": "2026-01-30",
-          "durationSec": 234,
-          "artwork": "https://i1.sndcdn.com/artworks-EWdfztFfmRIOB5p6-N4T9zg-large.png",
-          "plays": 93
         }
       ],
       "playlists": [
@@ -4001,7 +4012,7 @@
           "date": "2026-02-15",
           "durationSec": 245,
           "artwork": "https://i1.sndcdn.com/artworks-EHyXsUtVBuxPva9B-ZK6fFw-large.png",
-          "plays": 323
+          "plays": 324
         },
         {
           "id": "2266921862",
@@ -4010,7 +4021,16 @@
           "date": "2026-02-15",
           "durationSec": 234,
           "artwork": "https://i1.sndcdn.com/artworks-EHyXsUtVBuxPva9B-ZK6fFw-large.png",
-          "plays": 258
+          "plays": 259
+        },
+        {
+          "id": "2266921844",
+          "title": "Last Corner - Light If I Fall Tonight",
+          "url": "https://soundcloud.com/unmade_scores/last-corner-light-if-i-fall-tonight-9",
+          "date": "2026-02-15",
+          "durationSec": 234,
+          "artwork": "https://i1.sndcdn.com/artworks-EHyXsUtVBuxPva9B-ZK6fFw-large.png",
+          "plays": 279
         },
         {
           "id": "2266921853",
@@ -4020,15 +4040,6 @@
           "durationSec": 269,
           "artwork": "https://i1.sndcdn.com/artworks-EHyXsUtVBuxPva9B-ZK6fFw-large.png",
           "plays": 239
-        },
-        {
-          "id": "2266921844",
-          "title": "Last Corner - Light If I Fall Tonight",
-          "url": "https://soundcloud.com/unmade_scores/last-corner-light-if-i-fall-tonight-9",
-          "date": "2026-02-15",
-          "durationSec": 234,
-          "artwork": "https://i1.sndcdn.com/artworks-EHyXsUtVBuxPva9B-ZK6fFw-large.png",
-          "plays": 278
         },
         {
           "id": "2266921856",
