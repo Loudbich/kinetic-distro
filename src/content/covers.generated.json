@@ -88,6 +88,10 @@
       "url": "/covers/golden-hour-broadcast-1500.webp",
       "srcset": "/covers/golden-hour-broadcast-700.webp 700w, /covers/golden-hour-broadcast-1000.webp 1000w, /covers/golden-hour-broadcast-1500.webp 1500w"
     },
+    "neonvoodoo": {
+      "url": "/covers/neon-voodoo-1500.webp",
+      "srcset": "/covers/neon-voodoo-700.webp 700w, /covers/neon-voodoo-1000.webp 1000w, /covers/neon-voodoo-1500.webp 1500w"
+    },
     "blackchromereanimations": {
       "url": "/covers/black-chrome-reanimations-1000.webp",
       "srcset": "/covers/black-chrome-reanimations-700.webp 700w, /covers/black-chrome-reanimations-1000.webp 1000w"

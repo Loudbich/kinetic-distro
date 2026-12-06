@@ -955,6 +955,9 @@ export const withheldArtwork = new Set<string>([]);
  * only — an album's playlist belongs in `streaming` as a link out instead.
  */
 export const video: Record<string, { title: string; href: string }[]> = {
+  'neon-voodoo': [
+    { title: 'Hips of the Dead', href: 'https://www.youtube.com/watch?v=sybIF4G3ku4' },
+  ],
   'the-scale-of-everything': [
     { title: 'The Future Has No Chorus', href: 'https://www.youtube.com/watch?v=e1Fpzptf47w' },
     {
@@ -965,6 +968,7 @@ export const video: Record<string, { title: string; href: string }[]> = {
 };
 
 export const bandcamp: Record<string, string> = {
+  'neon-voodoo': 'https://kineticdistro.bandcamp.com/album/neon-voodoo',
   'everything-we-never-lived':
     'https://kineticdistro.bandcamp.com/album/everything-we-never-lived',
   'the-scale-of-everything': 'https://kineticdistro.bandcamp.com/album/the-scale-of-everything',
