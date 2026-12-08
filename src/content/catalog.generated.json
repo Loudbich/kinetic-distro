@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:52:54.444Z",
+  "generatedAt": "2026-12-08T16:34:49.045Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
   "trackCount": 729,
@@ -123,7 +123,7 @@
           "date": "2026-11-07",
           "durationSec": 231,
           "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
-          "plays": 2129
+          "plays": 2130
         },
         {
           "id": "2402962785",
@@ -168,7 +168,7 @@
           "date": "2025-09-03",
           "durationSec": 353,
           "artwork": "https://i1.sndcdn.com/artworks-RXUrV4UajAOboePZ-sIl4mA-t1080x1080.jpg",
-          "plays": 40548
+          "plays": 40561
         },
         {
           "id": "2404109157",
@@ -195,7 +195,7 @@
           "date": "2026-07-14",
           "durationSec": 329,
           "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 3143
+          "plays": 3154
         },
         {
           "id": "2411552334",
@@ -231,7 +231,7 @@
           "date": "2026-07-14",
           "durationSec": 272,
           "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 2859
+          "plays": 2861
         },
         {
           "id": "2402962806",
@@ -267,7 +267,7 @@
           "date": "2026-06-25",
           "durationSec": 350,
           "artwork": "https://i1.sndcdn.com/artworks-ax80VKoopVRkcail-PC3p2w-large.png",
-          "plays": 3240
+          "plays": 3241
         },
         {
           "id": "2360407937",
@@ -276,7 +276,7 @@
           "date": "2026-07-14",
           "durationSec": 387,
           "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
-          "plays": 2981
+          "plays": 2982
         },
         {
           "id": "2433850746",
@@ -1751,7 +1751,7 @@
           "date": "2026-10-07",
           "durationSec": 196,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 2711
+          "plays": 2713
         },
         {
           "id": "2414936652",
@@ -1760,7 +1760,7 @@
           "date": "2026-10-07",
           "durationSec": 280,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 2492
+          "plays": 2497
         },
         {
           "id": "2394037353",
@@ -1769,7 +1769,7 @@
           "date": "2026-09-03",
           "durationSec": 244,
           "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 2652
+          "plays": 2658
         },
         {
           "id": "2414936670",
@@ -1778,7 +1778,7 @@
           "date": "2026-10-07",
           "durationSec": 315,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 1388
+          "plays": 1396
         },
         {
           "id": "2394037335",
@@ -1787,16 +1787,7 @@
           "date": "2026-09-03",
           "durationSec": 204,
           "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 1324
-        },
-        {
-          "id": "2388231858",
-          "title": "AI SLOP VI The cure",
-          "url": "https://soundcloud.com/broken_shaman/ai-slop-vi-the-cure-6",
-          "date": "2026-08-25",
-          "durationSec": 378,
-          "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
-          "plays": 1941
+          "plays": 1326
         },
         {
           "id": "2449777281",
@@ -1805,7 +1796,25 @@
           "date": "2026-12-04",
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 655
+          "plays": 989
+        },
+        {
+          "id": "2388231858",
+          "title": "AI SLOP VI The cure",
+          "url": "https://soundcloud.com/broken_shaman/ai-slop-vi-the-cure-6",
+          "date": "2026-08-25",
+          "durationSec": 378,
+          "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
+          "plays": 1947
+        },
+        {
+          "id": "2449777275",
+          "title": "VELVET HEARSE",
+          "url": "https://soundcloud.com/broken_shaman/velvet-hearse-6",
+          "date": "2026-12-04",
+          "durationSec": 197,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
+          "plays": 870
         },
         {
           "id": "2355716948",
@@ -1814,7 +1823,7 @@
           "date": "2026-07-08",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-LdRY8CtFyEDx9sQO-sRqFIg-large.png",
-          "plays": 492
+          "plays": 497
         },
         {
           "id": "2278322270",
@@ -1823,16 +1832,7 @@
           "date": "2026-03-05",
           "durationSec": 263,
           "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3868
-        },
-        {
-          "id": "2274189833",
-          "title": "In the same body",
-          "url": "https://soundcloud.com/broken_shaman/in-the-same-body-9",
-          "date": "2026-02-26",
-          "durationSec": 186,
-          "artwork": "https://i1.sndcdn.com/artworks-cjxz7IYxr6opaXc9-D6wvHw-large.png",
-          "plays": 3611
+          "plays": 3871
         },
         {
           "id": "2361904949",
@@ -1841,7 +1841,16 @@
           "date": "2026-07-16",
           "durationSec": 319,
           "artwork": "https://i1.sndcdn.com/artworks-3fkGMNKA1JC7UD3W-oz7oOg-t1080x1080.jpg",
-          "plays": 2774
+          "plays": 2778
+        },
+        {
+          "id": "2274189833",
+          "title": "In the same body",
+          "url": "https://soundcloud.com/broken_shaman/in-the-same-body-9",
+          "date": "2026-02-26",
+          "durationSec": 186,
+          "artwork": "https://i1.sndcdn.com/artworks-cjxz7IYxr6opaXc9-D6wvHw-large.png",
+          "plays": 3615
         },
         {
           "id": "2394037341",
@@ -1853,22 +1862,22 @@
           "plays": 369
         },
         {
-          "id": "2394037347",
-          "title": "Fracture Protocol",
-          "url": "https://soundcloud.com/broken_shaman/fracture-protocol-7",
-          "date": "2026-09-03",
-          "durationSec": 197,
-          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 365
-        },
-        {
           "id": "2388231864",
           "title": "AI SLOP I Kiss the ring",
           "url": "https://soundcloud.com/broken_shaman/ai-slop-i-kiss-the-ring-1",
           "date": "2026-08-25",
           "durationSec": 222,
           "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
-          "plays": 375
+          "plays": 376
+        },
+        {
+          "id": "2394037347",
+          "title": "Fracture Protocol",
+          "url": "https://soundcloud.com/broken_shaman/fracture-protocol-7",
+          "date": "2026-09-03",
+          "durationSec": 197,
+          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
+          "plays": 367
         },
         {
           "id": "2414936640",
@@ -1904,7 +1913,7 @@
           "date": "2026-04-01",
           "durationSec": 226,
           "artwork": "https://i1.sndcdn.com/artworks-EQ3ygBWTzm7E9qzv-vvdTCw-large.png",
-          "plays": 4354
+          "plays": 4356
         },
         {
           "id": "2414936646",
@@ -1934,22 +1943,13 @@
           "plays": 170
         },
         {
-          "id": "2449777275",
-          "title": "VELVET HEARSE",
-          "url": "https://soundcloud.com/broken_shaman/velvet-hearse-6",
-          "date": "2026-12-04",
-          "durationSec": 197,
-          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 415
-        },
-        {
           "id": "2388231867",
           "title": "HUMAN SLOP",
           "url": "https://soundcloud.com/broken_shaman/human-slop-8",
           "date": "2026-08-25",
           "durationSec": 299,
           "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
-          "plays": 361
+          "plays": 362
         },
         {
           "id": "2414936658",
@@ -1976,7 +1976,7 @@
           "date": "2026-12-04",
           "durationSec": 162,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 159
+          "plays": 160
         },
         {
           "id": "2449777272",
@@ -1988,15 +1988,6 @@
           "plays": 152
         },
         {
-          "id": "2278322267",
-          "title": "Sunday again",
-          "url": "https://soundcloud.com/broken_shaman/sunday-again-10",
-          "date": "2026-03-05",
-          "durationSec": 267,
-          "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3346
-        },
-        {
           "id": "2449777263",
           "title": "SHAKE THE SPIRIT LOOSE",
           "url": "https://soundcloud.com/broken_shaman/shake-the-spirit-loose-2",
@@ -2006,13 +1997,22 @@
           "plays": 147
         },
         {
-          "id": "2414936673",
-          "title": "Nineties never die",
-          "url": "https://soundcloud.com/broken_shaman/nineties-never-die-5",
-          "date": "2026-10-07",
-          "durationSec": 315,
-          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 142
+          "id": "2278322267",
+          "title": "Sunday again",
+          "url": "https://soundcloud.com/broken_shaman/sunday-again-10",
+          "date": "2026-03-05",
+          "durationSec": 267,
+          "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
+          "plays": 3349
+        },
+        {
+          "id": "2449777257",
+          "title": "I-80 EXODUS",
+          "url": "https://soundcloud.com/broken_shaman/i-80-exodus-1",
+          "date": "2026-12-04",
+          "durationSec": 214,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
+          "plays": 143
         }
       ],
       "playlists": [
@@ -2824,7 +2824,7 @@
           "date": "2026-04-09",
           "durationSec": 255,
           "artwork": "https://i1.sndcdn.com/artworks-TgzNnDt3eLWgDXsi-xH0V3A-large.png",
-          "plays": 613
+          "plays": 614
         },
         {
           "id": "2277808448",
@@ -2863,15 +2863,6 @@
           "plays": 239
         },
         {
-          "id": "2277808418",
-          "title": "Ash Honey Republic",
-          "url": "https://soundcloud.com/anatolian_mirage/ash-honey-republic-5",
-          "date": "2026-03-05",
-          "durationSec": 314,
-          "artwork": "https://i1.sndcdn.com/artworks-OkyvE4OrP8RGOC4D-leK2fQ-large.png",
-          "plays": 644
-        },
-        {
           "id": "2299293842",
           "title": "Mirage Amplifier",
           "url": "https://soundcloud.com/anatolian_mirage/mirage-amplifier-3",
@@ -2908,6 +2899,15 @@
           "plays": 321
         },
         {
+          "id": "2277808418",
+          "title": "Ash Honey Republic",
+          "url": "https://soundcloud.com/anatolian_mirage/ash-honey-republic-5",
+          "date": "2026-03-05",
+          "durationSec": 314,
+          "artwork": "https://i1.sndcdn.com/artworks-OkyvE4OrP8RGOC4D-leK2fQ-large.png",
+          "plays": 644
+        },
+        {
           "id": "2299293848",
           "title": "The Caravan Beyond Zero",
           "url": "https://soundcloud.com/anatolian_mirage/the-caravan-beyond-zero-10",
@@ -2915,15 +2915,6 @@
           "durationSec": 302,
           "artwork": "https://i1.sndcdn.com/artworks-TgzNnDt3eLWgDXsi-xH0V3A-large.png",
           "plays": 254
-        },
-        {
-          "id": "2299293824",
-          "title": "Desert Polymath",
-          "url": "https://soundcloud.com/anatolian_mirage/desert-polymath-5",
-          "date": "2026-04-09",
-          "durationSec": 210,
-          "artwork": "https://i1.sndcdn.com/artworks-TgzNnDt3eLWgDXsi-xH0V3A-large.png",
-          "plays": 165
         },
         {
           "id": "2277808451",
@@ -3146,7 +3137,7 @@
           "date": "2026-01-08",
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
-          "plays": 2227
+          "plays": 2229
         },
         {
           "id": "2244072158",
@@ -3218,7 +3209,7 @@
           "date": "2026-01-08",
           "durationSec": 237,
           "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
-          "plays": 344
+          "plays": 345
         },
         {
           "id": "2261397650",
@@ -3447,7 +3438,7 @@
           "date": "2026-03-18",
           "durationSec": 298,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 836
+          "plays": 841
         },
         {
           "id": "2285999504",
@@ -3456,7 +3447,7 @@
           "date": "2026-03-18",
           "durationSec": 312,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 1128
+          "plays": 1133
         },
         {
           "id": "2285999480",
@@ -3465,7 +3456,7 @@
           "date": "2026-03-18",
           "durationSec": 328,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 1577
+          "plays": 1581
         },
         {
           "id": "2285999492",
@@ -3474,7 +3465,7 @@
           "date": "2026-03-18",
           "durationSec": 354,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 1082
+          "plays": 1083
         },
         {
           "id": "2299826672",
@@ -3483,7 +3474,7 @@
           "date": "2026-04-09",
           "durationSec": 409,
           "artwork": "https://i1.sndcdn.com/artworks-dSrAWdi5jqWkcqMY-RJctKw-large.png",
-          "plays": 1497
+          "plays": 1498
         },
         {
           "id": "2285999495",
@@ -3492,7 +3483,7 @@
           "date": "2026-03-18",
           "durationSec": 307,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 397
+          "plays": 398
         },
         {
           "id": "2285999498",
@@ -3528,7 +3519,7 @@
           "date": "2026-03-18",
           "durationSec": 409,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 1219
+          "plays": 1220
         },
         {
           "id": "2285999483",
@@ -3537,7 +3528,7 @@
           "date": "2026-03-18",
           "durationSec": 414,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 1204
+          "plays": 1205
         },
         {
           "id": "2285999486",
@@ -4048,7 +4039,7 @@
           "date": "2026-02-15",
           "durationSec": 269,
           "artwork": "https://i1.sndcdn.com/artworks-EHyXsUtVBuxPva9B-ZK6fFw-large.png",
-          "plays": 240
+          "plays": 241
         },
         {
           "id": "2266921844",
