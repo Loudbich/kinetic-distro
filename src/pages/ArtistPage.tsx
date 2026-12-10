@@ -1,11 +1,18 @@
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { artists, getArtist } from '../content/site';
-import { keyVisualFor, releasesForArtist, syncedFor, tracksForArtist } from '../content/catalog';
+import {
+  clipsForArtist,
+  keyVisualFor,
+  releasesForArtist,
+  syncedFor,
+  tracksForArtist,
+} from '../content/catalog';
 import { ArtistTrackFeed } from '../components/TrackFeed';
 import Cover from '../components/Cover';
 import Marquee from '../components/Marquee';
 import Reveal from '../components/Reveal';
+import VideoPlayer from '../components/VideoPlayer';
 import Seo from '../components/Seo';
 import { artistSeo } from '../lib/seo';
 import NotFound from './NotFound';
@@ -28,6 +35,7 @@ export default function ArtistPage() {
   if (!artist) return <NotFound />;
 
   const discography = releasesForArtist(artist.slug);
+  const clips = clipsForArtist(artist.slug);
   const synced = syncedFor(artist.slug);
   const tracks = tracksForArtist(artist.slug, 10);
   const visual = keyVisualFor(artist.slug);
@@ -226,6 +234,48 @@ export default function ArtistPage() {
           </Reveal>
         </div>
       </section>
+
+      {/* FILMS — before the discography: a video says more about an artist in
+          ten seconds than a grid of sleeves does, and it costs nothing until
+          someone presses play. */}
+      {clips.length > 0 && (
+        <section className="border-b border-white/10">
+          <div className="shell py-20 lg:py-28">
+            <Reveal>
+              <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
+                <p className="label">{clips.length === 1 ? 'Film' : 'Films'}</p>
+                <Link to="/videos/" className="label link-underline hover:!text-paper">
+                  All videos →
+                </Link>
+              </div>
+            </Reveal>
+
+            <ul className="grid grid-cols-1 gap-10 md:grid-cols-2">
+              {clips.map((clip, i) => (
+                <Reveal as="li" key={clip.href} delay={(i % 2) * 70}>
+                  <VideoPlayer
+                    url={clip.href}
+                    title={clip.title}
+                    accent={artist.accent}
+                    poster={clip.release.image}
+                    posterSrcset={clip.release.imageSrcset}
+                    seed={clip.release.slug}
+                  />
+                  <p className="mt-4 text-sm text-chrome">
+                    From{' '}
+                    <Link
+                      to={`/releases/${clip.release.slug}/`}
+                      className="link-underline text-paper"
+                    >
+                      {clip.release.title}
+                    </Link>
+                  </p>
+                </Reveal>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* DISCOGRAPHY */}
       {discography.length > 0 && (

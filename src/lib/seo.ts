@@ -560,6 +560,51 @@ export function aboutSeo(): RouteSeo {
  * in its description is derived rather than written down — it cannot drift from
  * what the page actually shows.
  */
+/**
+ * The films. Each clip is published as a VideoObject pointing at YouTube, which
+ * is what lets a search engine show the label's videos as videos rather than as
+ * a page that happens to mention some.
+ */
+export function videosSeo(): RouteSeo {
+  const clips = allReleases.flatMap((r) => (r.videos ?? []).map((v) => ({ ...v, release: r })));
+
+  return {
+    path: '/videos',
+    title: 'Videos — official films from the Kinetic Distro roster',
+    description: `${clips.length} official videos from the Kinetic Distro roster, played on the site and hosted on the label's channel.`,
+    ogType: 'website',
+    lastmod: allReleases[0]?.date,
+    graph: [
+      organizationEntity(),
+      websiteEntity(),
+      {
+        ...webPage('/videos', 'Videos', "Official films from the label's roster."),
+        '@type': 'CollectionPage',
+      },
+      breadcrumb([HOME, { name: 'Videos', path: '/videos' }]),
+      {
+        '@type': 'ItemList',
+        '@id': `${abs('/videos')}#list`,
+        numberOfItems: clips.length,
+        itemListElement: clips.map((c, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          item: {
+            '@type': 'VideoObject',
+            name: `${c.release.artistDisplay} — ${c.title}`,
+            description: `Official video for ${c.title}, from ${c.release.title}.`,
+            uploadDate: c.release.date,
+            thumbnailUrl: c.release.image ? assetUrl(c.release.image) : undefined,
+            embedUrl: c.href,
+            contentUrl: c.href,
+            inAlbum: { '@id': ID.album(c.release.slug) },
+          },
+        })),
+      },
+    ],
+  };
+}
+
 export function shopSeo(): RouteSeo {
   const forSale = allReleases.filter((r) => r.vinylUrl || r.bandcampUrl);
   const pressings = allReleases.filter((r) => r.vinylUrl);
@@ -640,6 +685,7 @@ export function allRoutes(): RouteSeo[] {
     rosterSeo(),
     releasesSeo(),
     shopSeo(),
+    videosSeo(),
     aboutSeo(),
     contactSeo(),
     ...artists.map(artistSeo),

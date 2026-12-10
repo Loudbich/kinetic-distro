@@ -957,14 +957,23 @@ export const withheldArtwork = new Set<string>([]);
  */
 export const video: Record<string, { title: string; href: string }[]> = {
   'neon-voodoo': [
+    { title: 'Shake the Spirit Loose', href: 'https://www.youtube.com/watch?v=HYM1Z6aesHo' },
+    { title: 'Neon Voodoo', href: 'https://www.youtube.com/watch?v=8nL0s51XZGY' },
     { title: 'Hips of the Dead', href: 'https://www.youtube.com/watch?v=sybIF4G3ku4' },
   ],
   'the-scale-of-everything': [
+    { title: 'Hollow Saints', href: 'https://www.youtube.com/watch?v=7llzB1KTUoM' },
+    { title: 'Red Dust Where It Fell', href: 'https://www.youtube.com/watch?v=eRC6QNNEyXo' },
+    { title: 'Mercy Engine', href: 'https://www.youtube.com/watch?v=im9B3MGjAfI' },
     { title: 'The Future Has No Chorus', href: 'https://www.youtube.com/watch?v=e1Fpzptf47w' },
-    {
-      title: 'Every Restless Road Comes Back to You',
-      href: 'https://www.youtube.com/watch?v=MfngCo1Xbsg',
-    },
+    { title: 'Every Restless Road Comes Back to You', href: 'https://www.youtube.com/watch?v=MfngCo1Xbsg' },
+  ],
+  'everything-we-never-lived': [
+    { title: 'You Knew', href: 'https://www.youtube.com/watch?v=RJE_z2QA_mk' },
+    { title: 'Borrowed Weather', href: 'https://www.youtube.com/watch?v=slJbbvrGeuM' },
+  ],
+  'golden-hour-broadcast': [
+    { title: 'Chrome Rims, Corner Stores', href: 'https://www.youtube.com/watch?v=PuxPwWlJG3s' },
   ],
 };
 
@@ -1096,6 +1105,7 @@ export const releasesByArtist = (slug: string) =>
 export const nav = [
   { label: 'Roster', to: '/roster/' },
   { label: 'Releases', to: '/releases/' },
+  { label: 'Videos', to: '/videos/' },
   { label: 'Shop', to: '/shop/' },
   { label: 'About', to: '/about/' },
   { label: 'Contact', to: '/contact/' },

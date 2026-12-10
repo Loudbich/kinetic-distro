@@ -397,6 +397,27 @@ export const findRelease = (slug: string) => allReleases.find((r) => r.slug === 
 export const releasesForArtist = (slug: string) =>
   allReleases.filter((r) => r.artistSlugs.includes(slug));
 
+/** A clip, carrying the record it belongs to so it can be shown in context. */
+export type Clip = {
+  title: string;
+  href: string;
+  release: Release;
+};
+
+/**
+ * Every clip the label has, newest record first.
+ *
+ * Videos are declared per record, which is where they belong — a clip is for a
+ * song, and a song is on a record. Flattening them here lets a page show the
+ * label's films without each page re-deriving that relationship.
+ */
+export const allClips: Clip[] = allReleases.flatMap(
+  (release) => release.videos?.map((v) => ({ ...v, release })) ?? [],
+);
+
+export const clipsForArtist = (slug: string) =>
+  allClips.filter((c) => c.release.artistSlugs.includes(slug));
+
 /* -------------------------------------------------------------------------- */
 /* Latest tracks                                                               */
 /* -------------------------------------------------------------------------- */
