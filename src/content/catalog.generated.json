@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:02:52.381Z",
+  "generatedAt": "2026-12-10T20:46:22.086Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
   "trackCount": 729,
@@ -141,7 +141,7 @@
           "date": "2026-09-18",
           "durationSec": 315,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1523
+          "plays": 1524
         },
         {
           "id": "2402962791",
@@ -168,7 +168,7 @@
           "date": "2025-09-03",
           "durationSec": 353,
           "artwork": "https://i1.sndcdn.com/artworks-RXUrV4UajAOboePZ-sIl4mA-t1080x1080.jpg",
-          "plays": 40574
+          "plays": 40576
         },
         {
           "id": "2404109157",
@@ -186,7 +186,7 @@
           "date": "2026-10-01",
           "durationSec": 314,
           "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
-          "plays": 593
+          "plays": 594
         },
         {
           "id": "2360372876",
@@ -195,7 +195,7 @@
           "date": "2026-07-14",
           "durationSec": 329,
           "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 3164
+          "plays": 3165
         },
         {
           "id": "2411552334",
@@ -267,7 +267,7 @@
           "date": "2026-06-25",
           "durationSec": 350,
           "artwork": "https://i1.sndcdn.com/artworks-ax80VKoopVRkcail-PC3p2w-large.png",
-          "plays": 3242
+          "plays": 3243
         },
         {
           "id": "2360407937",
@@ -1751,7 +1751,7 @@
           "date": "2026-10-07",
           "durationSec": 196,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 2714
+          "plays": 2715
         },
         {
           "id": "2414936652",
@@ -1796,7 +1796,7 @@
           "date": "2026-12-04",
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 1175
+          "plays": 1180
         },
         {
           "id": "2449777275",
@@ -1805,7 +1805,7 @@
           "date": "2026-12-04",
           "durationSec": 197,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 1104
+          "plays": 1107
         },
         {
           "id": "2388231858",
@@ -1832,7 +1832,7 @@
           "date": "2026-03-05",
           "durationSec": 263,
           "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3876
+          "plays": 3879
         },
         {
           "id": "2274189833",
@@ -1841,7 +1841,7 @@
           "date": "2026-02-26",
           "durationSec": 186,
           "artwork": "https://i1.sndcdn.com/artworks-cjxz7IYxr6opaXc9-D6wvHw-large.png",
-          "plays": 3623
+          "plays": 3624
         },
         {
           "id": "2361904949",
@@ -1976,7 +1976,7 @@
           "date": "2026-12-04",
           "durationSec": 181,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 153
+          "plays": 154
         },
         {
           "id": "2278322267",
@@ -1985,7 +1985,7 @@
           "date": "2026-03-05",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3357
+          "plays": 3359
         },
         {
           "id": "2449777263",
@@ -1994,7 +1994,7 @@
           "date": "2026-12-04",
           "durationSec": 193,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 147
+          "plays": 148
         },
         {
           "id": "2388231867",
@@ -2012,7 +2012,7 @@
           "date": "2026-12-04",
           "durationSec": 220,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 143
+          "plays": 144
         }
       ],
       "playlists": [
@@ -3128,7 +3128,7 @@
           "date": "2026-01-08",
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
-          "plays": 2231
+          "plays": 2233
         },
         {
           "id": "2244072179",
@@ -3438,7 +3438,7 @@
           "date": "2026-03-18",
           "durationSec": 298,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 849
+          "plays": 851
         },
         {
           "id": "2285999504",
@@ -3447,7 +3447,7 @@
           "date": "2026-03-18",
           "durationSec": 312,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 1141
+          "plays": 1142
         },
         {
           "id": "2285999480",
@@ -3456,7 +3456,7 @@
           "date": "2026-03-18",
           "durationSec": 328,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 1584
+          "plays": 1585
         },
         {
           "id": "2285999492",
@@ -3537,7 +3537,7 @@
           "date": "2026-03-18",
           "durationSec": 348,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 420
+          "plays": 421
         },
         {
           "id": "2299826690",
@@ -4048,7 +4048,7 @@
           "date": "2026-02-15",
           "durationSec": 234,
           "artwork": "https://i1.sndcdn.com/artworks-EHyXsUtVBuxPva9B-ZK6fFw-large.png",
-          "plays": 279
+          "plays": 281
         },
         {
           "id": "2266921856",
