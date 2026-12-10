@@ -968,6 +968,21 @@ export const video: Record<string, { title: string; href: string }[]> = {
 };
 
 export const bandcamp: Record<string, string> = {
+  'afterimage': 'https://kineticdistro.bandcamp.com/album/afterimage',
+  'chrome-syndicate-dreams': 'https://kineticdistro.bandcamp.com/album/chrome-syndicate-dreams',
+  'electric-lotus-dreams': 'https://kineticdistro.bandcamp.com/album/electric-lotus-dreams',
+  'ghost-frequencies-for-lost-machines':
+    'https://kineticdistro.bandcamp.com/album/ghost-frequencies-for-lost-machines',
+  'gilded-rituals': 'https://kineticdistro.bandcamp.com/album/gilded-rituals',
+  'memory-flowers': 'https://kineticdistro.bandcamp.com/album/memory-flowers',
+  'necropolis-nocturna': 'https://kineticdistro.bandcamp.com/album/necropolis-nocturna',
+  'no-saints-no-proof': 'https://kineticdistro.bandcamp.com/album/no-saints-no-proof',
+  'parallel-sin-theory': 'https://kineticdistro.bandcamp.com/album/parallel-sin-theory',
+  'signals-from-a-burning-planet':
+    'https://kineticdistro.bandcamp.com/album/signals-from-a-burning-planet',
+  'the-error-gospel': 'https://kineticdistro.bandcamp.com/album/the-error-gospel',
+  'the-wounds-of-tomorrow': 'https://kineticdistro.bandcamp.com/album/the-wounds-of-tomorrow',
+  'what-the-system-missed': 'https://kineticdistro.bandcamp.com/album/what-the-system-missed',
   'neon-voodoo': 'https://kineticdistro.bandcamp.com/album/neon-voodoo',
   'everything-we-never-lived':
     'https://kineticdistro.bandcamp.com/album/everything-we-never-lived',
@@ -1080,6 +1095,7 @@ export const releasesByArtist = (slug: string) =>
 export const nav = [
   { label: 'Roster', to: '/roster/' },
   { label: 'Releases', to: '/releases/' },
+  { label: 'Shop', to: '/shop/' },
   { label: 'About', to: '/about/' },
   { label: 'Contact', to: '/contact/' },
 ] as const;

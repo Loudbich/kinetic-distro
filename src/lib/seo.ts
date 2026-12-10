@@ -555,6 +555,43 @@ export function aboutSeo(): RouteSeo {
   };
 }
 
+/**
+ * The shop lists only records with a verified page of their own, so the count
+ * in its description is derived rather than written down — it cannot drift from
+ * what the page actually shows.
+ */
+export function shopSeo(): RouteSeo {
+  const forSale = allReleases.filter((r) => r.vinylUrl || r.bandcampUrl);
+  const pressings = allReleases.filter((r) => r.vinylUrl);
+
+  return {
+    path: '/shop',
+    title: 'Shop — buy Kinetic Distro on vinyl and download',
+    description: `Buy ${forSale.length} Kinetic Distro records: ${pressings.length} pressed to vinyl by elasticstage, the rest as lossless downloads on Bandcamp. Buying supports the artist directly.`,
+    ogType: 'website',
+    lastmod: allReleases[0]?.date,
+    graph: [
+      organizationEntity(),
+      websiteEntity(),
+      {
+        ...webPage('/shop', 'Shop', 'Kinetic Distro records on vinyl and as lossless downloads.'),
+        '@type': 'CollectionPage',
+      },
+      breadcrumb([HOME, { name: 'Shop', path: '/shop' }]),
+      {
+        '@type': 'ItemList',
+        '@id': `${abs('/shop')}#list`,
+        numberOfItems: forSale.length,
+        itemListElement: forSale.map((r, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          item: albumEntity(r),
+        })),
+      },
+    ],
+  };
+}
+
 export function contactSeo(): RouteSeo {
   return {
     path: '/contact',
@@ -602,6 +639,7 @@ export function allRoutes(): RouteSeo[] {
     homeSeo(),
     rosterSeo(),
     releasesSeo(),
+    shopSeo(),
     aboutSeo(),
     contactSeo(),
     ...artists.map(artistSeo),

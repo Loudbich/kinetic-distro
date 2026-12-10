@@ -6,6 +6,7 @@ import Roster from './pages/Roster';
 import ArtistPage from './pages/ArtistPage';
 import Releases from './pages/Releases';
 import ReleasePage from './pages/ReleasePage';
+import Shop from './pages/Shop';
 import About from './pages/About';
 import Contact from './pages/Contact';
 import NotFound from './pages/NotFound';
@@ -19,6 +20,7 @@ export default function App() {
         <Route path="/roster/:slug" element={<ArtistPage />} />
         <Route path="/releases" element={<Releases />} />
         <Route path="/releases/:slug" element={<ReleasePage />} />
+        <Route path="/shop" element={<Shop />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="*" element={<NotFound />} />
