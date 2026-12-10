@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:51:38.393Z",
+  "generatedAt": "2026-12-10T12:34:58.027Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
   "trackCount": 729,
@@ -123,7 +123,7 @@
           "date": "2026-11-07",
           "durationSec": 231,
           "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
-          "plays": 2132
+          "plays": 2134
         },
         {
           "id": "2402962785",
@@ -132,7 +132,7 @@
           "date": "2026-09-18",
           "durationSec": 278,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1664
+          "plays": 1665
         },
         {
           "id": "2402962797",
@@ -159,7 +159,7 @@
           "date": "2026-11-07",
           "durationSec": 204,
           "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
-          "plays": 1223
+          "plays": 1224
         },
         {
           "id": "2164031784",
@@ -168,7 +168,7 @@
           "date": "2025-09-03",
           "durationSec": 353,
           "artwork": "https://i1.sndcdn.com/artworks-RXUrV4UajAOboePZ-sIl4mA-t1080x1080.jpg",
-          "plays": 40565
+          "plays": 40573
         },
         {
           "id": "2404109157",
@@ -177,7 +177,7 @@
           "date": "2026-09-20",
           "durationSec": 273,
           "artwork": "https://i1.sndcdn.com/artworks-71b4KDAWnIcWd7pr-JusIAA-t1080x1080.jpg",
-          "plays": 1033
+          "plays": 1034
         },
         {
           "id": "2411552355",
@@ -243,15 +243,6 @@
           "plays": 240
         },
         {
-          "id": "2360372888",
-          "title": "The Weight of the Unspoken",
-          "url": "https://soundcloud.com/grafenbergmusik/the-weight-of-the-unspoken-8",
-          "date": "2026-07-14",
-          "durationSec": 272,
-          "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 2863
-        },
-        {
           "id": "2411552337",
           "title": "Beautiful things with teeth",
           "url": "https://soundcloud.com/grafenbergmusik/beautiful-things-with-teeth-7",
@@ -259,6 +250,15 @@
           "durationSec": 301,
           "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
           "plays": 238
+        },
+        {
+          "id": "2360372888",
+          "title": "The Weight of the Unspoken",
+          "url": "https://soundcloud.com/grafenbergmusik/the-weight-of-the-unspoken-8",
+          "date": "2026-07-14",
+          "durationSec": 272,
+          "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
+          "plays": 2863
         },
         {
           "id": "2347189916",
@@ -276,7 +276,7 @@
           "date": "2026-07-14",
           "durationSec": 387,
           "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
-          "plays": 2984
+          "plays": 2987
         },
         {
           "id": "2433850746",
@@ -285,7 +285,7 @@
           "date": "2026-11-07",
           "durationSec": 228,
           "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
-          "plays": 216
+          "plays": 217
         },
         {
           "id": "2402962788",
@@ -1778,7 +1778,7 @@
           "date": "2026-10-07",
           "durationSec": 315,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 1399
+          "plays": 1400
         },
         {
           "id": "2394037335",
@@ -1796,7 +1796,7 @@
           "date": "2026-12-04",
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 1136
+          "plays": 1173
         },
         {
           "id": "2449777275",
@@ -1805,7 +1805,7 @@
           "date": "2026-12-04",
           "durationSec": 197,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 1090
+          "plays": 1103
         },
         {
           "id": "2388231858",
@@ -1823,7 +1823,7 @@
           "date": "2026-07-08",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-LdRY8CtFyEDx9sQO-sRqFIg-large.png",
-          "plays": 500
+          "plays": 504
         },
         {
           "id": "2278322270",
@@ -1832,7 +1832,7 @@
           "date": "2026-03-05",
           "durationSec": 263,
           "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3874
+          "plays": 3876
         },
         {
           "id": "2274189833",
@@ -1853,22 +1853,13 @@
           "plays": 2780
         },
         {
-          "id": "2394037341",
-          "title": "Shadow Returns",
-          "url": "https://soundcloud.com/broken_shaman/shadow-returns-1",
-          "date": "2026-09-03",
-          "durationSec": 253,
-          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 369
-        },
-        {
           "id": "2388231864",
           "title": "AI SLOP I Kiss the ring",
           "url": "https://soundcloud.com/broken_shaman/ai-slop-i-kiss-the-ring-1",
           "date": "2026-08-25",
           "durationSec": 222,
           "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
-          "plays": 377
+          "plays": 378
         },
         {
           "id": "2414936640",
@@ -1889,13 +1880,13 @@
           "plays": 199
         },
         {
-          "id": "2394037347",
-          "title": "Fracture Protocol",
-          "url": "https://soundcloud.com/broken_shaman/fracture-protocol-7",
+          "id": "2394037341",
+          "title": "Shadow Returns",
+          "url": "https://soundcloud.com/broken_shaman/shadow-returns-1",
           "date": "2026-09-03",
-          "durationSec": 197,
+          "durationSec": 253,
           "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 371
+          "plays": 369
         },
         {
           "id": "2414936661",
@@ -1907,13 +1898,22 @@
           "plays": 197
         },
         {
+          "id": "2394037347",
+          "title": "Fracture Protocol",
+          "url": "https://soundcloud.com/broken_shaman/fracture-protocol-7",
+          "date": "2026-09-03",
+          "durationSec": 197,
+          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
+          "plays": 371
+        },
+        {
           "id": "2294824532",
           "title": "Afterimage",
           "url": "https://soundcloud.com/broken_shaman/afterimage-6",
           "date": "2026-04-01",
           "durationSec": 226,
           "artwork": "https://i1.sndcdn.com/artworks-EQ3ygBWTzm7E9qzv-vvdTCw-large.png",
-          "plays": 4359
+          "plays": 4360
         },
         {
           "id": "2414936646",
@@ -1967,7 +1967,16 @@
           "date": "2026-08-25",
           "durationSec": 281,
           "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
-          "plays": 332
+          "plays": 333
+        },
+        {
+          "id": "2449777272",
+          "title": "NEON VOODOO",
+          "url": "https://soundcloud.com/broken_shaman/neon-voodoo-9",
+          "date": "2026-12-04",
+          "durationSec": 181,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
+          "plays": 153
         },
         {
           "id": "2278322267",
@@ -1977,15 +1986,6 @@
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
           "plays": 3356
-        },
-        {
-          "id": "2449777272",
-          "title": "NEON VOODOO",
-          "url": "https://soundcloud.com/broken_shaman/neon-voodoo-9",
-          "date": "2026-12-04",
-          "durationSec": 181,
-          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 152
         },
         {
           "id": "2449777263",
@@ -2815,7 +2815,7 @@
           "date": "2026-04-09",
           "durationSec": 325,
           "artwork": "https://i1.sndcdn.com/artworks-TgzNnDt3eLWgDXsi-xH0V3A-large.png",
-          "plays": 238
+          "plays": 241
         },
         {
           "id": "2299293830",
@@ -3122,15 +3122,6 @@
           "plays": 868
         },
         {
-          "id": "2244072179",
-          "title": "Nocturnal charm",
-          "url": "https://soundcloud.com/nosfera_disco_club/nocturnal-charm-6",
-          "date": "2026-01-08",
-          "durationSec": 252,
-          "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
-          "plays": 2213
-        },
-        {
           "id": "2244072176",
           "title": "The last red glow",
           "url": "https://soundcloud.com/nosfera_disco_club/the-last-red-glow-9",
@@ -3138,6 +3129,15 @@
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
           "plays": 2231
+        },
+        {
+          "id": "2244072179",
+          "title": "Nocturnal charm",
+          "url": "https://soundcloud.com/nosfera_disco_club/nocturnal-charm-6",
+          "date": "2026-01-08",
+          "durationSec": 252,
+          "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
+          "plays": 2214
         },
         {
           "id": "2244072158",
@@ -3438,7 +3438,7 @@
           "date": "2026-03-18",
           "durationSec": 298,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 845
+          "plays": 848
         },
         {
           "id": "2285999504",
@@ -3447,7 +3447,7 @@
           "date": "2026-03-18",
           "durationSec": 312,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 1134
+          "plays": 1140
         },
         {
           "id": "2285999480",
