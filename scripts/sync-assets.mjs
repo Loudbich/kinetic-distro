@@ -39,6 +39,7 @@ import {
 import { dirname, extname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { norm, readRoster } from './lib/attribution.mjs';
+import { VIDEO_EXT, encodeClip, hasFfmpeg } from './lib/video.mjs';
 import { emit, kb } from './lib/images.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -416,6 +417,55 @@ async function syncBrand() {
  * accumulates 23 MB PNG masters and upscaler output beside the exported webp,
  * and none of that belongs on a web page.
  */
+/**
+ * Clips that play behind a carousel slide.
+ *
+ *   assets/Caroussel/video/VEIN MIRROR.mp4
+ *
+ * Named after the artist exactly like the stills. A slide with no clip keeps
+ * its still, so this is additive: nothing regresses when a file is missing, and
+ * the still is the poster either way.
+ */
+async function syncCarouselVideo(rosterSlugs) {
+  const dir = join(SRC, 'Caroussel', 'video');
+  const outDir = join(PUBLIC, 'carousel-video');
+  const manifest = {};
+  const unmatched = [];
+  let bytes = 0;
+
+  const files = listFiles(dir).filter(
+    (f) => !f.isDirectory() && VIDEO_EXT.has(extname(f.name).toLowerCase()),
+  );
+  if (!files.length) return { manifest, unmatched, copied: 0, bytes };
+
+  if (!(await hasFfmpeg())) {
+    warn(`${files.length} clip(s) de carrousel ignoré(s) — ffmpeg introuvable`);
+    return { manifest, unmatched, copied: 0, bytes };
+  }
+
+  for (const file of files) {
+    const stem = file.name.slice(0, -extname(file.name).length);
+    const slug = slugify(stem);
+    if (!rosterSlugs.has(slug)) {
+      unmatched.push(`video/${file.name}  (read as "${slug}")`);
+      continue;
+    }
+
+    if (CHECK) {
+      manifest[slug] = { mp4: `/carousel-video/${slug}.mp4`, webm: `/carousel-video/${slug}.webm` };
+      continue;
+    }
+
+    const out = await encodeClip(join(dir, file.name), outDir, slug, { log });
+    if (!out) continue;
+    const { bytes: size, ...entry } = out;
+    manifest[slug] = entry;
+    bytes += size;
+  }
+
+  return { manifest, unmatched, copied: Object.keys(manifest).length, bytes };
+}
+
 async function syncCarousel(rosterSlugs) {
   const outDir = join(PUBLIC, 'carousel');
   const slides = {};
@@ -579,6 +629,7 @@ const rosterSlugs = new Set(readRoster(resolve(root, 'src/content/site.ts')).map
 const covers = await syncCovers(titles);
 const portraits = await syncPortraits(rosterSlugs);
 const carousel = await syncCarousel(rosterSlugs);
+const motion = await syncCarouselVideo(rosterSlugs);
 const brand = await syncBrand();
 
 const totalBytes = covers.bytes + portraits.bytes + carousel.bytes + brand.bytes;
@@ -624,6 +675,8 @@ if (!CHECK) {
         portraits: portraits.manifest,
         brand: brand.manifest,
         carousel: carousel.manifest,
+        /** Clips that play behind a slide, keyed by the same roster slug. */
+        carouselVideo: motion.manifest,
         /** Brand files with no alpha channel — these need the matte dissolved. */
         brandOpaque: brand.opaque,
         /** Intrinsic size per brand file, so the markup declares a real ratio. */

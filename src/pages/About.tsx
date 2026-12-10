@@ -124,6 +124,7 @@ export default function About() {
                 { l: 'Bandcamp', h: site.links.bandcamp, d: 'Full catalogue, direct support' },
                 { l: 'SoundCloud', h: site.links.soundcloud, d: 'Streams, remixes, works in progress' },
                 { l: 'YouTube', h: site.links.youtube, d: 'Records in full, one playlist each' },
+                { l: 'AethrMusik', h: site.links.aethrmusik, d: 'The label on the AI-native platform' },
               ].map((x) => (
                 <li key={x.l} className="bg-ink-800">
                   <a

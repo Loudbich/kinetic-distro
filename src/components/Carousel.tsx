@@ -24,9 +24,19 @@ import Reveal from './Reveal';
  */
 
 type Variant = { url: string; width?: number; height?: number; srcset?: string };
-type Slide = { slug: string; name: string; tagline: string; accent: string; wide: Variant; mobile?: Variant };
+type Clip = { mp4: string; webm: string; width?: number; height?: number };
+type Slide = {
+  slug: string;
+  name: string;
+  tagline: string;
+  accent: string;
+  wide: Variant;
+  mobile?: Variant;
+  clip?: Clip;
+};
 
 const manifest = art.carousel as Record<string, { wide?: Variant; mobile?: Variant }>;
+const clips = (art as { carouselVideo?: Record<string, Clip> }).carouselVideo ?? {};
 
 /** Roster order, not filesystem order, and only artists that actually have art. */
 const slides: Slide[] = artists
@@ -38,6 +48,7 @@ const slides: Slide[] = artists
     accent: a.accent,
     wide: manifest[a.slug]!.wide!,
     mobile: manifest[a.slug]!.mobile,
+    clip: clips[a.slug],
   }));
 
 const INTERVAL = 6500;
@@ -65,6 +76,66 @@ const mobileRatio = hasMobileArt ? 'aspect-[9/16]' : 'aspect-[16/9]';
 // With portrait art the 9:16 box is already tall enough to lead the page, so
 // only the short fallback needs a floor.
 const heroHeight = hasMobileArt ? 'sm:min-h-[74svh]' : 'min-h-[52svh] sm:min-h-[74svh]';
+
+/**
+ * The clip for one slide.
+ *
+ * Plays only while its slide is the one on screen, and only when the visitor
+ * has not asked for less motion. It is paused and rewound the moment the slide
+ * leaves, so thirteen clips never decode at once, and `preload="none"` means a
+ * slide nobody reaches costs nothing — which matters on a phone, where this is
+ * the first thing the page loads.
+ */
+function SlideVideo({ clip, active }: { clip: Clip; active: boolean }) {
+  const ref = useRef<HTMLVideoElement>(null);
+  const [calm, setCalm] = useState(true);
+
+  // Read once, on the client: the prerendered HTML must not bake in an
+  // assumption about a preference it cannot know.
+  useEffect(() => {
+    const q = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const sync = () => setCalm(q.matches);
+    sync();
+    q.addEventListener('change', sync);
+    return () => q.removeEventListener('change', sync);
+  }, []);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+
+    if (!active || calm) {
+      el.pause();
+      // Back to the first frame, so returning to this slide starts the clip
+      // rather than resuming it mid-gesture.
+      if (el.currentTime) el.currentTime = 0;
+      return;
+    }
+
+    // Autoplay can still be refused; the still underneath is the fallback.
+    void el.play().catch(() => {});
+  }, [active, calm]);
+
+  if (calm) return null;
+
+  return (
+    <video
+      ref={ref}
+      muted
+      loop
+      playsInline
+      preload="none"
+      aria-hidden="true"
+      tabIndex={-1}
+      width={clip.width}
+      height={clip.height}
+      className="absolute inset-0 h-full w-full object-cover"
+    >
+      <source src={clip.webm} type="video/webm" />
+      <source src={clip.mp4} type="video/mp4" />
+    </video>
+  );
+}
 
 export default function Carousel({ hero = false }: { hero?: boolean }) {
   const [index, setIndex] = useState(0);
@@ -144,6 +215,10 @@ export default function Carousel({ hero = false }: { hero?: boolean }) {
                   className="h-full w-full object-cover"
                 />
               </picture>
+              {/* Motion sits over the still, which stays underneath as the
+                  poster: if the clip is slow, blocked or unsupported, the slide
+                  looks exactly as it does today rather than going black. */}
+              {slide.clip && <SlideVideo clip={slide.clip} active={i === index} />}
               {/* Keeps the caption legible over whatever the artwork does. */}
               <div
                 className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-transparent"

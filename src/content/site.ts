@@ -30,6 +30,7 @@ export const site = {
     soundcloud: 'https://soundcloud.com/grafenbergmusik',
     instagram: '#',
     youtube: 'https://www.youtube.com/@KineticDistro',
+    aethrmusik: 'https://aethrmusik.com/artist/kinetic-distro',
     spotify: '#',
   },
 } as const;

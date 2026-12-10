@@ -26,3 +26,7 @@ assets/covers/Covers
 
 # Sources Photoshop sans extension (50 Mo) — le pipeline ne lit que les .webp
 assets/Caroussel/mobile/Mobile
+
+# Masters vidéo du carrousel : le pipeline les ré-encode vers public/
+assets/Caroussel/video/*
+!assets/Caroussel/video/.gitkeep

@@ -145,6 +145,9 @@ function Header() {
             <a className="label hover:!text-paper" href={site.links.youtube} target="_blank" rel="noreferrer">
               YouTube
             </a>
+            <a className="label hover:!text-paper" href={site.links.aethrmusik} target="_blank" rel="noreferrer">
+              AethrMusik
+            </a>
             <a className="label hover:!text-paper" href={`mailto:${site.email}`}>
               {site.email}
             </a>
@@ -221,6 +224,16 @@ function Footer() {
                 className="link-underline text-sm text-chrome hover:text-paper"
               >
                 YouTube ↗
+              </a>
+            </li>
+            <li>
+              <a
+                href={site.links.aethrmusik}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="link-underline text-sm text-chrome hover:text-paper"
+              >
+                AethrMusik ↗
               </a>
             </li>
             <li>
