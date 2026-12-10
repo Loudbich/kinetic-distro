@@ -426,6 +426,46 @@ async function syncBrand() {
  * its still, so this is additive: nothing regresses when a file is missing, and
  * the still is the poster either way.
  */
+/**
+ * Stills for the video players, keyed by YouTube id.
+ *
+ * `npm run thumbs` pulls the frames down; this re-encodes them like any other
+ * image, so a clip's still is served from this site and the page still makes no
+ * third-party request before someone presses play.
+ */
+async function syncVideoThumbs() {
+  const dir = join(SRC, 'video-thumbs');
+  const outDir = join(PUBLIC, 'video-thumbs');
+  const manifest = {};
+  let bytes = 0;
+
+  for (const file of listFiles(dir)) {
+    if (file.isDirectory() || !IMAGE_EXT.has(extname(file.name).toLowerCase())) continue;
+
+    const id = file.name.slice(0, -extname(file.name).length);
+    if (CHECK) {
+      manifest[id] = { url: `/video-thumbs/${id}.webp` };
+      continue;
+    }
+
+    const out = await tryEmit(
+      join(dir, file.name),
+      { outDir, publicPath: '/video-thumbs', baseName: id, preset: 'videoThumb' },
+      `video-thumbs/${file.name}`,
+    );
+    if (!out) continue;
+    manifest[id] = {
+      url: out.primary.url,
+      srcset: out.srcset,
+      width: out.primary.width,
+      height: out.primary.height,
+    };
+    bytes += out.bytes;
+  }
+
+  return { manifest, copied: Object.keys(manifest).length, bytes };
+}
+
 async function syncCarouselVideo(rosterSlugs) {
   const dir = join(SRC, 'Caroussel', 'video');
   const outDir = join(PUBLIC, 'carousel-video');
@@ -630,6 +670,7 @@ const covers = await syncCovers(titles);
 const portraits = await syncPortraits(rosterSlugs);
 const carousel = await syncCarousel(rosterSlugs);
 const motion = await syncCarouselVideo(rosterSlugs);
+const videoThumbs = await syncVideoThumbs();
 const brand = await syncBrand();
 
 const totalBytes = covers.bytes + portraits.bytes + carousel.bytes + brand.bytes;
@@ -677,6 +718,8 @@ if (!CHECK) {
         carousel: carousel.manifest,
         /** Clips that play behind a slide, keyed by the same roster slug. */
         carouselVideo: motion.manifest,
+        /** Stills for the video players, keyed by YouTube id. */
+        videoThumbs: videoThumbs.manifest,
         /** Brand files with no alpha channel — these need the matte dissolved. */
         brandOpaque: brand.opaque,
         /** Intrinsic size per brand file, so the markup declares a real ratio. */

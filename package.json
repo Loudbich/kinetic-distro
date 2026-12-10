@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "sync": "node scripts/sync-soundcloud.mjs",
     "assets": "node scripts/sync-assets.mjs",
+    "thumbs": "node scripts/fetch-video-thumbs.mjs",
     "attribution": "node scripts/build-attribution.mjs",
     "resolve": "node scripts/resolve-user-id.mjs",
     "test": "node scripts/test-parsers.mjs",

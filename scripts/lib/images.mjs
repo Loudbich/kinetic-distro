@@ -49,6 +49,8 @@ export const PRESETS = {
   cover: { widths: [700, 1000, 1500], quality: 90 },
   /** A column image, never more than ~400px wide. */
   portrait: { widths: [800], quality: 88 },
+  /** A video still: drawn at most half the width of a wide screen. */
+  videoThumb: { widths: [640, 960, 1280], quality: 86 },
   /** The footer lockup, drawn at 208px. */
   logo: { widths: [640], quality: 92 },
   /** The header mark, drawn at 28px — and the favicon. */

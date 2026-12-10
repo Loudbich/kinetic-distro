@@ -30,3 +30,7 @@ assets/Caroussel/mobile/Mobile
 # Masters vidéo du carrousel : le pipeline les ré-encode vers public/
 assets/Caroussel/video/*
 !assets/Caroussel/video/.gitkeep
+
+# Ré-encodées par le pipeline depuis assets/video-thumbs
+public/video-thumbs/
+public/carousel-video/

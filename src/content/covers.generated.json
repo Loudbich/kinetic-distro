@@ -459,6 +459,74 @@
     }
   },
   "carouselVideo": {},
+  "videoThumbs": {
+    "7llzB1KTUoM": {
+      "url": "/video-thumbs/7llzB1KTUoM-1280.webp",
+      "srcset": "/video-thumbs/7llzB1KTUoM-640.webp 640w, /video-thumbs/7llzB1KTUoM-960.webp 960w, /video-thumbs/7llzB1KTUoM-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "8nL0s51XZGY": {
+      "url": "/video-thumbs/8nL0s51XZGY-1280.webp",
+      "srcset": "/video-thumbs/8nL0s51XZGY-640.webp 640w, /video-thumbs/8nL0s51XZGY-960.webp 960w, /video-thumbs/8nL0s51XZGY-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "e1Fpzptf47w": {
+      "url": "/video-thumbs/e1Fpzptf47w-1280.webp",
+      "srcset": "/video-thumbs/e1Fpzptf47w-640.webp 640w, /video-thumbs/e1Fpzptf47w-960.webp 960w, /video-thumbs/e1Fpzptf47w-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "eRC6QNNEyXo": {
+      "url": "/video-thumbs/eRC6QNNEyXo-1280.webp",
+      "srcset": "/video-thumbs/eRC6QNNEyXo-640.webp 640w, /video-thumbs/eRC6QNNEyXo-960.webp 960w, /video-thumbs/eRC6QNNEyXo-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "HYM1Z6aesHo": {
+      "url": "/video-thumbs/HYM1Z6aesHo-1280.webp",
+      "srcset": "/video-thumbs/HYM1Z6aesHo-640.webp 640w, /video-thumbs/HYM1Z6aesHo-960.webp 960w, /video-thumbs/HYM1Z6aesHo-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "im9B3MGjAfI": {
+      "url": "/video-thumbs/im9B3MGjAfI-1280.webp",
+      "srcset": "/video-thumbs/im9B3MGjAfI-640.webp 640w, /video-thumbs/im9B3MGjAfI-960.webp 960w, /video-thumbs/im9B3MGjAfI-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "MfngCo1Xbsg": {
+      "url": "/video-thumbs/MfngCo1Xbsg-1280.webp",
+      "srcset": "/video-thumbs/MfngCo1Xbsg-640.webp 640w, /video-thumbs/MfngCo1Xbsg-960.webp 960w, /video-thumbs/MfngCo1Xbsg-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "PuxPwWlJG3s": {
+      "url": "/video-thumbs/PuxPwWlJG3s-1280.webp",
+      "srcset": "/video-thumbs/PuxPwWlJG3s-640.webp 640w, /video-thumbs/PuxPwWlJG3s-960.webp 960w, /video-thumbs/PuxPwWlJG3s-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "RJE_z2QA_mk": {
+      "url": "/video-thumbs/RJE_z2QA_mk-1280.webp",
+      "srcset": "/video-thumbs/RJE_z2QA_mk-640.webp 640w, /video-thumbs/RJE_z2QA_mk-960.webp 960w, /video-thumbs/RJE_z2QA_mk-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "slJbbvrGeuM": {
+      "url": "/video-thumbs/slJbbvrGeuM-1280.webp",
+      "srcset": "/video-thumbs/slJbbvrGeuM-640.webp 640w, /video-thumbs/slJbbvrGeuM-960.webp 960w, /video-thumbs/slJbbvrGeuM-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "sybIF4G3ku4": {
+      "url": "/video-thumbs/sybIF4G3ku4-1280.webp",
+      "srcset": "/video-thumbs/sybIF4G3ku4-640.webp 640w, /video-thumbs/sybIF4G3ku4-960.webp 960w, /video-thumbs/sybIF4G3ku4-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    }
+  },
   "brandOpaque": [],
   "brandSize": {
     "logo": {
