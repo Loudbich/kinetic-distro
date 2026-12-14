@@ -571,7 +571,7 @@ export function videosSeo(): RouteSeo {
   return {
     path: '/videos',
     title: 'Videos — official films from the Kinetic Distro roster',
-    description: `${clips.length} official videos from the Kinetic Distro roster, played on the site and hosted on the label's channel.`,
+    description: `${clips.length} official music videos from the Kinetic Distro roster — a film for a song, watch them all in one place.`,
     ogType: 'website',
     lastmod: allReleases[0]?.date,
     graph: [

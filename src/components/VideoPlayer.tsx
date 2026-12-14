@@ -97,9 +97,7 @@ export default function VideoPlayer({
               <path d="M8 5v14l11-7z" />
             </svg>
           </span>
-          <span className="label max-w-[85%] text-center text-balance">
-            {title} · loads YouTube
-          </span>
+          <span className="label max-w-[85%] text-center text-balance">{title}</span>
         </span>
       </button>
     );

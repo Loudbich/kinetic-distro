@@ -40,11 +40,11 @@ export default function Videos() {
             the lot<span className="accent-text">.</span>
           </>
         }
-        intro="Official videos for the records, played here and hosted on the label's channel. Nothing contacts YouTube until you press play."
+        intro="A film for a song. Shot for the records rather than after them — the roster's official videos, gathered in one place."
         meta={[
           { k: 'Videos', v: String(allClips.length) },
           { k: 'Records', v: String(new Set(allClips.map((c) => c.release.slug)).size) },
-          { k: 'Hosted by', v: 'YouTube' },
+          { k: 'Artists', v: String(new Set(allClips.flatMap((c) => c.release.artistSlugs)).size) },
         ]}
       />
 
@@ -111,7 +111,7 @@ export default function Videos() {
               rel="noreferrer noopener"
               className="btn-ghost mt-16 inline-flex"
             >
-              The channel, visualizers included ↗
+              Every video on the channel ↗
             </a>
           </Reveal>
         </div>

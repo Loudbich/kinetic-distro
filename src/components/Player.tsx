@@ -79,9 +79,7 @@ export default function Player({
         </span>
         <span className="min-w-0">
           <span className="label block">Play on this page</span>
-          <span className="mt-1 block truncate text-sm text-chrome-400">
-            {title} · loads the SoundCloud player
-          </span>
+          <span className="mt-1 block truncate text-sm text-chrome-400">{title}</span>
         </span>
       </button>
     );

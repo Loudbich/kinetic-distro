@@ -96,11 +96,11 @@ export default function Shop() {
             home<span className="accent-text">.</span>
           </>
         }
-        intro="Records pressed to vinyl, and the catalogue in full quality. Payment, VAT and delivery are handled by Bandcamp and elasticstage — buying here supports the artist directly."
+        intro="Records pressed to vinyl, and the catalogue in full quality. Every purchase goes to the artist who made it."
         meta={[
           { k: 'On vinyl', v: String(pressings.length) },
           { k: 'Digital', v: String(downloads.length) },
-          { k: 'Pays', v: 'Artist first' },
+          { k: 'Goes to', v: 'The artist' },
         ]}
       />
 
@@ -158,7 +158,7 @@ export default function Shop() {
                   release={r}
                   href={r.bandcampUrl!}
                   action="Buy on Bandcamp"
-                  note="Instant download · DRM-free"
+                  note="Instant download · yours to keep"
                 />
               </Reveal>
             ))}
