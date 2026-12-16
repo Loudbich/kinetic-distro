@@ -957,6 +957,11 @@ export const withheldArtwork = new Set<string>([]);
  */
 export const video: Record<string, { title: string; href: string }[]> = {
   'neon-voodoo': [
+    { title: 'Midnight Mass Bounce', href: 'https://www.youtube.com/watch?v=jKrf2wHx9hw' },
+    { title: 'I-80 Exodus', href: 'https://www.youtube.com/watch?v=dmYnp4FPoBI' },
+    { title: 'Skeleton Key', href: 'https://www.youtube.com/watch?v=mRRt_GQwMI4' },
+    { title: 'Seduce the Machine', href: 'https://www.youtube.com/watch?v=wCVo4RQZdGU' },
+    { title: 'Velvet Hearse', href: 'https://www.youtube.com/watch?v=pKViWsLUcVQ' },
     { title: 'Shake the Spirit Loose', href: 'https://www.youtube.com/watch?v=HYM1Z6aesHo' },
     { title: 'Neon Voodoo', href: 'https://www.youtube.com/watch?v=8nL0s51XZGY' },
     { title: 'Hips of the Dead', href: 'https://www.youtube.com/watch?v=sybIF4G3ku4' },

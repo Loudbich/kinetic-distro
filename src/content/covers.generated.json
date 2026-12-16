@@ -472,6 +472,12 @@
       "width": 1280,
       "height": 720
     },
+    "dmYnp4FPoBI": {
+      "url": "/video-thumbs/dmYnp4FPoBI-1280.webp",
+      "srcset": "/video-thumbs/dmYnp4FPoBI-640.webp 640w, /video-thumbs/dmYnp4FPoBI-960.webp 960w, /video-thumbs/dmYnp4FPoBI-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
     "e1Fpzptf47w": {
       "url": "/video-thumbs/e1Fpzptf47w-1280.webp",
       "srcset": "/video-thumbs/e1Fpzptf47w-640.webp 640w, /video-thumbs/e1Fpzptf47w-960.webp 960w, /video-thumbs/e1Fpzptf47w-1280.webp 1280w",
@@ -496,9 +502,27 @@
       "width": 1280,
       "height": 720
     },
+    "jKrf2wHx9hw": {
+      "url": "/video-thumbs/jKrf2wHx9hw-1280.webp",
+      "srcset": "/video-thumbs/jKrf2wHx9hw-640.webp 640w, /video-thumbs/jKrf2wHx9hw-960.webp 960w, /video-thumbs/jKrf2wHx9hw-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
     "MfngCo1Xbsg": {
       "url": "/video-thumbs/MfngCo1Xbsg-1280.webp",
       "srcset": "/video-thumbs/MfngCo1Xbsg-640.webp 640w, /video-thumbs/MfngCo1Xbsg-960.webp 960w, /video-thumbs/MfngCo1Xbsg-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "mRRt_GQwMI4": {
+      "url": "/video-thumbs/mRRt_GQwMI4-1280.webp",
+      "srcset": "/video-thumbs/mRRt_GQwMI4-640.webp 640w, /video-thumbs/mRRt_GQwMI4-960.webp 960w, /video-thumbs/mRRt_GQwMI4-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "pKViWsLUcVQ": {
+      "url": "/video-thumbs/pKViWsLUcVQ-1280.webp",
+      "srcset": "/video-thumbs/pKViWsLUcVQ-640.webp 640w, /video-thumbs/pKViWsLUcVQ-960.webp 960w, /video-thumbs/pKViWsLUcVQ-1280.webp 1280w",
       "width": 1280,
       "height": 720
     },
@@ -523,6 +547,12 @@
     "sybIF4G3ku4": {
       "url": "/video-thumbs/sybIF4G3ku4-1280.webp",
       "srcset": "/video-thumbs/sybIF4G3ku4-640.webp 640w, /video-thumbs/sybIF4G3ku4-960.webp 960w, /video-thumbs/sybIF4G3ku4-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "wCVo4RQZdGU": {
+      "url": "/video-thumbs/wCVo4RQZdGU-1280.webp",
+      "srcset": "/video-thumbs/wCVo4RQZdGU-640.webp 640w, /video-thumbs/wCVo4RQZdGU-960.webp 960w, /video-thumbs/wCVo4RQZdGU-1280.webp 1280w",
       "width": 1280,
       "height": 720
     }
