@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:12:15.250Z",
+  "generatedAt": "2026-12-16T11:56:27.754Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
   "trackCount": 742,
@@ -294,7 +294,7 @@
           "date": "2026-07-14",
           "durationSec": 387,
           "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
-          "plays": 2993
+          "plays": 2994
         },
         {
           "id": "2411552352",
@@ -357,7 +357,7 @@
           "date": "2026-11-07",
           "durationSec": 148,
           "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
-          "plays": 187
+          "plays": 186
         },
         {
           "id": "2437336989",
@@ -2006,7 +2006,7 @@
           "date": "2026-03-05",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3367
+          "plays": 3366
         },
         {
           "id": "2449777263",
