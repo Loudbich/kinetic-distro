@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T01:03:14.828Z",
+  "generatedAt": "2026-12-16T11:12:15.250Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
-  "trackCount": 729,
-  "playlistCount": 79,
+  "trackCount": 742,
+  "playlistCount": 80,
   "failures": [],
   "artists": {
     "grafenberg": {
@@ -13,106 +13,106 @@
       "profileUrl": "https://soundcloud.com/grafenbergmusik",
       "rssUrl": "https://feeds.soundcloud.com/users/soundcloud:users:50014017/sounds.rss",
       "displayName": "Kinetic Distro",
-      "avatar": "https://i1.sndcdn.com/avatars-e7NRO3IqmK0FiJzS-zTyKnw-t500x500.jpg",
+      "avatar": "https://i1.sndcdn.com/avatars-jDyspBJ7LnOVETzp-YJgNWA-t500x500.jpg",
       "alsoCredits": [],
-      "trackCount": 377,
-      "latestDate": "2026-11-13",
+      "trackCount": 390,
+      "latestDate": "2026-12-16",
       "tracks": [
         {
-          "id": "2437336989",
-          "title": "Hollow saints",
-          "url": "https://soundcloud.com/grafenbergmusik/hollow-saints-11",
-          "date": "2026-11-13",
-          "durationSec": 262,
-          "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t500x500.jpg"
+          "id": "2457934536",
+          "title": "The human frequency",
+          "url": "https://soundcloud.com/grafenbergmusik/the-human-frequency-13",
+          "date": "2026-12-16",
+          "durationSec": 158,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
         },
         {
-          "id": "2437336986",
-          "title": "Mercy engine",
-          "url": "https://soundcloud.com/grafenbergmusik/mercy-engine-5",
-          "date": "2026-11-13",
-          "durationSec": 225,
-          "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t500x500.jpg"
-        },
-        {
-          "id": "2437336983",
-          "title": "We were the weather",
-          "url": "https://soundcloud.com/grafenbergmusik/we-were-the-weather-10",
-          "date": "2026-11-13",
-          "durationSec": 229,
-          "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t500x500.jpg"
-        },
-        {
-          "id": "2437336980",
-          "title": "Red dust where it fell",
-          "url": "https://soundcloud.com/grafenbergmusik/red-dust-where-it-fell-3",
-          "date": "2026-11-13",
-          "durationSec": 225,
-          "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t500x500.jpg"
-        },
-        {
-          "id": "2437336977",
-          "title": "The future has no chorus",
-          "url": "https://soundcloud.com/grafenbergmusik/the-future-has-no-chorus-9",
-          "date": "2026-11-13",
-          "durationSec": 231,
-          "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t500x500.jpg"
-        },
-        {
-          "id": "2437336974",
-          "title": "A crooked king",
-          "url": "https://soundcloud.com/grafenbergmusik/a-crooked-king-7",
-          "date": "2026-11-13",
-          "durationSec": 179,
-          "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t500x500.jpg"
-        },
-        {
-          "id": "2437336971",
-          "title": "Every restless road comes back to you",
-          "url": "https://soundcloud.com/grafenbergmusik/every-restless-road-comes-back-to-you-2",
-          "date": "2026-11-13",
+          "id": "2457934533",
+          "title": "The last dance before tomorrow",
+          "url": "https://soundcloud.com/grafenbergmusik/the-last-dance-before-tomorrow-12",
+          "date": "2026-12-16",
           "durationSec": 212,
-          "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t500x500.jpg"
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
         },
         {
-          "id": "2437336968",
-          "title": "Leave one clear window",
-          "url": "https://soundcloud.com/grafenbergmusik/leave-one-clear-window-4",
-          "date": "2026-11-13",
-          "durationSec": 227,
-          "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t500x500.jpg"
+          "id": "2457934530",
+          "title": "A human thing",
+          "url": "https://soundcloud.com/grafenbergmusik/a-human-thing-11",
+          "date": "2026-12-16",
+          "durationSec": 149,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
         },
         {
-          "id": "2437336965",
-          "title": "No second earth",
-          "url": "https://soundcloud.com/grafenbergmusik/no-second-earth-6",
-          "date": "2026-11-13",
-          "durationSec": 213,
-          "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t500x500.jpg"
+          "id": "2457934527",
+          "title": "Corrupt memory",
+          "url": "https://soundcloud.com/grafenbergmusik/corrupt-memory-2",
+          "date": "2026-12-16",
+          "durationSec": 197,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
         },
         {
-          "id": "2437336962",
-          "title": "Sheba electric",
-          "url": "https://soundcloud.com/grafenbergmusik/sheba-electric-1",
-          "date": "2026-11-13",
-          "durationSec": 304,
-          "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t500x500.jpg"
+          "id": "2457934524",
+          "title": "Chrome sweat",
+          "url": "https://soundcloud.com/grafenbergmusik/chrome-sweat-3",
+          "date": "2026-12-16",
+          "durationSec": 218,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
         },
         {
-          "id": "2437336959",
-          "title": "Gravity has bad manners",
-          "url": "https://soundcloud.com/grafenbergmusik/gravity-has-bad-manners-8",
-          "date": "2026-11-13",
-          "durationSec": 278,
-          "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t500x500.jpg"
+          "id": "2457934521",
+          "title": "No gods in the club",
+          "url": "https://soundcloud.com/grafenbergmusik/no-gods-in-the-club-4",
+          "date": "2026-12-16",
+          "durationSec": 193,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
         },
         {
-          "id": "2433850770",
-          "title": "The house behind my eyes",
-          "url": "https://soundcloud.com/grafenbergmusik/the-house-behind-my-eyes-5",
-          "date": "2026-11-07",
-          "durationSec": 207,
-          "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t500x500.jpg"
+          "id": "2457934518",
+          "title": "The architecture of desire",
+          "url": "https://soundcloud.com/grafenbergmusik/the-architecture-of-desire-5",
+          "date": "2026-12-16",
+          "durationSec": 243,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
+        },
+        {
+          "id": "2457934515",
+          "title": "The signal is alive",
+          "url": "https://soundcloud.com/grafenbergmusik/the-signal-is-alive-1",
+          "date": "2026-12-16",
+          "durationSec": 203,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
+        },
+        {
+          "id": "2457934512",
+          "title": "Anti Algorithm",
+          "url": "https://soundcloud.com/grafenbergmusik/anti-algorithm-10",
+          "date": "2026-12-16",
+          "durationSec": 134,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
+        },
+        {
+          "id": "2457934509",
+          "title": "Ten years in the machine | Part. II",
+          "url": "https://soundcloud.com/grafenbergmusik/ten-years-in-the-machine-part-ii-8",
+          "date": "2026-12-16",
+          "durationSec": 252,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
+        },
+        {
+          "id": "2457934506",
+          "title": "Ten years in the machine | Part. I",
+          "url": "https://soundcloud.com/grafenbergmusik/ten-years-in-the-machine-part-i-7",
+          "date": "2026-12-16",
+          "durationSec": 201,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
+        },
+        {
+          "id": "2457934503",
+          "title": "Black tie at the end of the world",
+          "url": "https://soundcloud.com/grafenbergmusik/black-tie-at-the-end-of-the-world-9",
+          "date": "2026-12-16",
+          "durationSec": 248,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
         }
       ],
       "topTracks": [
@@ -168,7 +168,7 @@
           "date": "2025-09-03",
           "durationSec": 353,
           "artwork": "https://i1.sndcdn.com/artworks-RXUrV4UajAOboePZ-sIl4mA-t1080x1080.jpg",
-          "plays": 40615
+          "plays": 40622
         },
         {
           "id": "2404109157",
@@ -195,7 +195,7 @@
           "date": "2026-07-14",
           "durationSec": 329,
           "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 3183
+          "plays": 3186
         },
         {
           "id": "2411552334",
@@ -279,6 +279,15 @@
           "plays": 2867
         },
         {
+          "id": "2347189916",
+          "title": "When the Gravity Breaks Inside Me",
+          "url": "https://soundcloud.com/grafenbergmusik/when-the-gravity-breaks-inside-me-1",
+          "date": "2026-06-25",
+          "durationSec": 350,
+          "artwork": "https://i1.sndcdn.com/artworks-ax80VKoopVRkcail-PC3p2w-large.png",
+          "plays": 3251
+        },
+        {
           "id": "2360407937",
           "title": "VEIN//MIRROR - Through the Veins of the Dying Sky [Chromabone\"s Terminal Aurora Transmission]",
           "url": "https://soundcloud.com/grafenbergmusik/vein-mirror-through-the-veins",
@@ -286,15 +295,6 @@
           "durationSec": 387,
           "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
           "plays": 2993
-        },
-        {
-          "id": "2347189916",
-          "title": "When the Gravity Breaks Inside Me",
-          "url": "https://soundcloud.com/grafenbergmusik/when-the-gravity-breaks-inside-me-1",
-          "date": "2026-06-25",
-          "durationSec": 350,
-          "artwork": "https://i1.sndcdn.com/artworks-ax80VKoopVRkcail-PC3p2w-large.png",
-          "plays": 3250
         },
         {
           "id": "2411552352",
@@ -342,21 +342,21 @@
           "plays": 188
         },
         {
-          "id": "2433850752",
-          "title": "Your name was never there",
-          "url": "https://soundcloud.com/grafenbergmusik/your-name-was-never-there-8",
-          "date": "2026-11-07",
-          "durationSec": 148,
-          "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
-          "plays": 186
-        },
-        {
           "id": "2411552349",
           "title": "Nothing here was an accident",
           "url": "https://soundcloud.com/grafenbergmusik/nothing-here-was-an-accident-9",
           "date": "2026-10-01",
           "durationSec": 382,
           "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
+          "plays": 187
+        },
+        {
+          "id": "2433850752",
+          "title": "Your name was never there",
+          "url": "https://soundcloud.com/grafenbergmusik/your-name-was-never-there-8",
+          "date": "2026-11-07",
+          "durationSec": 148,
+          "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
           "plays": 187
         },
         {
@@ -388,6 +388,36 @@
         }
       ],
       "playlists": [
+        {
+          "id": "2346161001",
+          "title": "The Human Frequency",
+          "url": "https://soundcloud.com/grafenbergmusik/sets/the-human-frequency",
+          "date": "2026-12-16",
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
+          "trackCount": 13,
+          "isAlbum": true,
+          "setType": "album",
+          "description": "NULL CHURCH | THE HUMAN FREQUENCY\n\nNo faces. No gods. Only frequencies.\n\nSomewhere between the warmth of human imperfection and the cold precision of machines, NULL CHURCH was born.\n\nTwo anonymous architects of sound. One shared obsession. An uncompromising belief that electronic music should be more than something we hear. It should be something we physically, emotionally and instinctively experience.\n\nTHE HUMAN FREQUENCY is a thirteen-track exploration of the invisible territory between flesh and circuitry, desire and memory, mechanical repetition and human transcendence.\n\nRooted in the revolutionary spirit of French Touch, the album dismantles the boundaries between underground house, analog electro, orchestral disco, futuristic funk, experimental ambient and cinematic soul. Distorted drum machines collide with seductive basslines, spectral synthesizers, fractured vocoders and arrangements of extraordinary emotional depth.\n\nFrom the infectious circuitry of *Corrupt Memory* to the spectral melancholy of *404: Heaven Not Found*, from the monumental two-part odyssey of *Ten Years in the Machine* to the euphoric liberation of *The Last Dance Before Tomorrow*, every composition inhabits its own universe while contributing to a greater musical architecture.\n\nThis is not an exercise in nostalgia.\n\nIt is a love letter to an era when electronic music sounded like the future, and a declaration of war against musical predictability.\n\nBehind NULL CHURCH, two familiar creative forces operate in complete anonymity. Their fingerprints are everywhere. Their identities are nowhere.\n\nIn an age of algorithms, instant gratification and disposable sound, THE HUMAN FREQUENCY celebrates the unexpected, the imperfect, the sensual and the profoundly human.\n\nBecause machines can reproduce a frequency.\n\nOnly we can give it meaning.\n\nAn anonymous electronic music project.\nA Kinetic Distro release.\nFrance | 2027\n\nThe future has a heartbeat.\n\n© 2027 Kinetic Distro\n\nwww.kinetic-distro.com",
+          "tracklist": [
+            "The signal is alive",
+            "Corrupt memory",
+            "Chrome sweat",
+            "No gods in the club",
+            "The architecture of desire",
+            "404 - Heaven not found",
+            "Ten years in the machine | Part. I",
+            "Ten years in the machine | Part. II",
+            "Black tie at the end of the world",
+            "Anti Algorithm",
+            "A human thing",
+            "The last dance before tomorrow",
+            "The human frequency"
+          ],
+          "freeDownload": false,
+          "credit": null,
+          "creditSource": "unresolved",
+          "isMirror": false
+        },
         {
           "id": "2328687660",
           "title": "THE SCALE OF EVERYTHING",
@@ -1751,7 +1781,7 @@
           "date": "2026-10-07",
           "durationSec": 196,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 2727
+          "plays": 2728
         },
         {
           "id": "2414936652",
@@ -1769,7 +1799,7 @@
           "date": "2026-09-03",
           "durationSec": 244,
           "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 2666
+          "plays": 2667
         },
         {
           "id": "2414936670",
@@ -1796,7 +1826,7 @@
           "date": "2026-12-04",
           "durationSec": 197,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 1147
+          "plays": 1159
         },
         {
           "id": "2394037335",
@@ -1808,22 +1838,22 @@
           "plays": 1334
         },
         {
-          "id": "2388231858",
-          "title": "AI SLOP VI The cure",
-          "url": "https://soundcloud.com/broken_shaman/ai-slop-vi-the-cure-6",
-          "date": "2026-08-25",
-          "durationSec": 378,
-          "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
-          "plays": 1952
-        },
-        {
           "id": "2355716948",
           "title": "Requiem for a shaman who couldnt cry",
           "url": "https://soundcloud.com/broken_shaman/requiem-for-a-shaman-who-couldnt-cry-9",
           "date": "2026-07-08",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-LdRY8CtFyEDx9sQO-sRqFIg-large.png",
-          "plays": 507
+          "plays": 508
+        },
+        {
+          "id": "2388231858",
+          "title": "AI SLOP VI The cure",
+          "url": "https://soundcloud.com/broken_shaman/ai-slop-vi-the-cure-6",
+          "date": "2026-08-25",
+          "durationSec": 378,
+          "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
+          "plays": 1953
         },
         {
           "id": "2274189833",
@@ -1862,22 +1892,22 @@
           "plays": 200
         },
         {
-          "id": "2414936676",
-          "title": "Sunday soul food",
-          "url": "https://soundcloud.com/broken_shaman/sunday-soul-food-7",
-          "date": "2026-10-07",
-          "durationSec": 204,
-          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 199
-        },
-        {
           "id": "2278322270",
           "title": "Funeral suit",
           "url": "https://soundcloud.com/broken_shaman/funeral-suit-7",
           "date": "2026-03-05",
           "durationSec": 263,
           "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3888
+          "plays": 3890
+        },
+        {
+          "id": "2414936676",
+          "title": "Sunday soul food",
+          "url": "https://soundcloud.com/broken_shaman/sunday-soul-food-7",
+          "date": "2026-10-07",
+          "durationSec": 204,
+          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
+          "plays": 200
         },
         {
           "id": "2414936661",
@@ -1952,15 +1982,6 @@
           "plays": 163
         },
         {
-          "id": "2394037341",
-          "title": "Shadow Returns",
-          "url": "https://soundcloud.com/broken_shaman/shadow-returns-1",
-          "date": "2026-09-03",
-          "durationSec": 253,
-          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 369
-        },
-        {
           "id": "2449777272",
           "title": "NEON VOODOO",
           "url": "https://soundcloud.com/broken_shaman/neon-voodoo-9",
@@ -1970,13 +1991,22 @@
           "plays": 157
         },
         {
-          "id": "2388231879",
-          "title": "AI SLOP V Domination",
-          "url": "https://soundcloud.com/broken_shaman/ai-slop-v-domination-5",
-          "date": "2026-08-25",
-          "durationSec": 281,
-          "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
-          "plays": 333
+          "id": "2394037341",
+          "title": "Shadow Returns",
+          "url": "https://soundcloud.com/broken_shaman/shadow-returns-1",
+          "date": "2026-09-03",
+          "durationSec": 253,
+          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
+          "plays": 369
+        },
+        {
+          "id": "2278322267",
+          "title": "Sunday again",
+          "url": "https://soundcloud.com/broken_shaman/sunday-again-10",
+          "date": "2026-03-05",
+          "durationSec": 267,
+          "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
+          "plays": 3367
         },
         {
           "id": "2449777263",
@@ -1988,13 +2018,13 @@
           "plays": 151
         },
         {
-          "id": "2278322267",
-          "title": "Sunday again",
-          "url": "https://soundcloud.com/broken_shaman/sunday-again-10",
-          "date": "2026-03-05",
-          "durationSec": 267,
-          "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3366
+          "id": "2388231879",
+          "title": "AI SLOP V Domination",
+          "url": "https://soundcloud.com/broken_shaman/ai-slop-v-domination-5",
+          "date": "2026-08-25",
+          "durationSec": 281,
+          "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
+          "plays": 333
         },
         {
           "id": "2449777269",
@@ -2845,15 +2875,6 @@
           "plays": 313
         },
         {
-          "id": "2299293839",
-          "title": "Sixth Saz Dimension",
-          "url": "https://soundcloud.com/anatolian_mirage/sixth-saz-dimension-7",
-          "date": "2026-04-09",
-          "durationSec": 277,
-          "artwork": "https://i1.sndcdn.com/artworks-TgzNnDt3eLWgDXsi-xH0V3A-large.png",
-          "plays": 271
-        },
-        {
           "id": "2277808436",
           "title": "Monolith Ballroom",
           "url": "https://soundcloud.com/anatolian_mirage/monolith-ballroom-4",
@@ -3119,7 +3140,7 @@
           "date": "2026-01-08",
           "durationSec": 259,
           "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
-          "plays": 869
+          "plays": 870
         },
         {
           "id": "2244072179",
@@ -4039,7 +4060,7 @@
           "date": "2026-02-15",
           "durationSec": 269,
           "artwork": "https://i1.sndcdn.com/artworks-EHyXsUtVBuxPva9B-ZK6fFw-large.png",
-          "plays": 242
+          "plays": 243
         },
         {
           "id": "2266921844",
