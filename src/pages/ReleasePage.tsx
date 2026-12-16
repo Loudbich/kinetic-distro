@@ -79,7 +79,7 @@ export default function ReleasePage() {
                   </span>
                 )}
               </p>
-              <h1 className="display text-balance break-words text-[9vw] leading-[0.86] sm:text-[7vw] lg:text-[5rem]">
+              <h1 className="display text-balance break-words text-[9vw] leading-[0.86] sm:text-[7vw] lg:text-[6.2vw] xl:text-[5rem]">
                 {release.title}
               </h1>
             </Reveal>

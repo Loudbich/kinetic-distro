@@ -31,6 +31,13 @@ export type SetAttribution = {
 
 export const setAttributions: SetAttribution[] = [
   {
+    // NULL CHURCH’s debut, hosted on the label account with no showcase
+    // playlist to derive the credit from.
+    id: '2346161001',
+    title: 'The Human Frequency',
+    artistSlugs: ['null-church'],
+  },
+  {
     // The album, filling up on the label account one single at a time, with no
     // showcase playlist to derive the credit from.
     id: '2328687660',

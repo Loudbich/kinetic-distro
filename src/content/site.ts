@@ -70,6 +70,26 @@ export type Artist = {
 
 const roster: Artist[] = [
   {
+    slug: 'null-church',
+    name: 'NULL CHURCH',
+    accent: '#5BE0C8',
+    genre: 'French Touch / Analog electro',
+    since: '2026',
+    origin: 'France',
+    tagline: 'No faces. No gods. Only frequencies.',
+    bio: [
+      'NULL CHURCH is an anonymous French electronic duo fusing underground house, analog funk, orchestral disco and futuristic electro.',
+      'Two hidden identities, one shared obsession: restoring human emotion to the machine.',
+      'Somewhere between the warmth of human imperfection and the cold precision of circuitry, the project works on a single belief: electronic music should be more than something we hear — it should be something we physically, emotionally and instinctively experience.',
+      'Rooted in the revolutionary spirit of French Touch, their music dismantles the boundaries between underground house, analog electro, orchestral disco, futuristic funk, experimental ambient and cinematic soul. Distorted drum machines collide with seductive basslines, spectral synthesizers, fractured vocoders and arrangements of unusual emotional depth.',
+      'Behind NULL CHURCH, two familiar creative forces operate in complete anonymity. Their fingerprints are everywhere. Their identities are nowhere.',
+      'Their debut, The Human Frequency, is a bold manifesto against musical predictability.',
+    ],
+    traits: ['Two hidden identities', 'Emotion returned to the machine', 'French Touch without nostalgia'],
+    links: [{ label: 'Bandcamp', href: 'https://kineticdistro.bandcamp.com/album/the-human-frequency' }],
+    featured: true,
+  },
+  {
     slug: 'amari-vellane',
     name: 'Amari Vellane',
     accent: '#C98A4B',
@@ -655,6 +675,21 @@ export type Release = {
 
 export const releases: Release[] = [
   {
+    slug: 'the-human-frequency',
+    catalog: 'KD-012',
+    title: 'The Human Frequency',
+    artistSlugs: ['null-church'],
+    artistDisplay: 'NULL CHURCH',
+    date: '2026-12-16',
+    format: 'Digital · 13 tracks',
+    type: 'Album',
+    blurb:
+      'The debut NULL CHURCH album — thirteen tracks mapping the territory between flesh and circuitry, and a manifesto against musical predictability.',
+    streamUrl: 'https://soundcloud.com/grafenbergmusik/sets/the-human-frequency',
+    listenUrl: 'https://soundcloud.com/grafenbergmusik/sets/the-human-frequency',
+    featured: true,
+  },
+  {
     slug: 'the-scale-of-everything',
     catalog: 'KD-011',
     title: 'The Scale of Everything',
@@ -1009,6 +1044,7 @@ export const bandcamp: Record<string, string> = {
   'the-last-transmission': 'https://kineticdistro.bandcamp.com/album/the-last-transmission',
   'the-house-beyond-the-water':
     'https://kineticdistro.bandcamp.com/album/the-house-beyond-the-water',
+  'the-human-frequency': 'https://kineticdistro.bandcamp.com/album/the-human-frequency',
 };
 
 export const vinyl: Record<string, string> = {
