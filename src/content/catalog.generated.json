@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T15:55:40.787Z",
+  "generatedAt": "2026-12-17T07:53:02.984Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
   "trackCount": 742,
-  "playlistCount": 80,
+  "playlistCount": 82,
   "failures": [],
   "artists": {
     "grafenberg": {
@@ -13,7 +13,7 @@
       "profileUrl": "https://soundcloud.com/grafenbergmusik",
       "rssUrl": "https://feeds.soundcloud.com/users/soundcloud:users:50014017/sounds.rss",
       "displayName": "Kinetic Distro",
-      "avatar": "https://i1.sndcdn.com/avatars-jDyspBJ7LnOVETzp-YJgNWA-t500x500.jpg",
+      "avatar": "https://i1.sndcdn.com/avatars-BfcadNrk4sQIURwk-0BKUoA-t500x500.jpg",
       "alsoCredits": [],
       "trackCount": 390,
       "latestDate": "2026-12-16",
@@ -132,7 +132,7 @@
           "date": "2026-09-18",
           "durationSec": 278,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1667
+          "plays": 1668
         },
         {
           "id": "2402962797",
@@ -141,7 +141,7 @@
           "date": "2026-09-18",
           "durationSec": 315,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1528
+          "plays": 1529
         },
         {
           "id": "2402962791",
@@ -168,7 +168,7 @@
           "date": "2025-09-03",
           "durationSec": 353,
           "artwork": "https://i1.sndcdn.com/artworks-RXUrV4UajAOboePZ-sIl4mA-t1080x1080.jpg",
-          "plays": 40624
+          "plays": 40628
         },
         {
           "id": "2404109157",
@@ -195,7 +195,7 @@
           "date": "2026-07-14",
           "durationSec": 329,
           "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 3186
+          "plays": 3198
         },
         {
           "id": "2411552334",
@@ -270,6 +270,15 @@
           "plays": 215
         },
         {
+          "id": "2360407937",
+          "title": "VEIN//MIRROR - Through the Veins of the Dying Sky [Chromabone\"s Terminal Aurora Transmission]",
+          "url": "https://soundcloud.com/grafenbergmusik/vein-mirror-through-the-veins",
+          "date": "2026-07-14",
+          "durationSec": 387,
+          "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
+          "plays": 2995
+        },
+        {
           "id": "2360372888",
           "title": "The Weight of the Unspoken",
           "url": "https://soundcloud.com/grafenbergmusik/the-weight-of-the-unspoken-8",
@@ -277,24 +286,6 @@
           "durationSec": 272,
           "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
           "plays": 2867
-        },
-        {
-          "id": "2347189916",
-          "title": "When the Gravity Breaks Inside Me",
-          "url": "https://soundcloud.com/grafenbergmusik/when-the-gravity-breaks-inside-me-1",
-          "date": "2026-06-25",
-          "durationSec": 350,
-          "artwork": "https://i1.sndcdn.com/artworks-ax80VKoopVRkcail-PC3p2w-large.png",
-          "plays": 3251
-        },
-        {
-          "id": "2360407937",
-          "title": "VEIN//MIRROR - Through the Veins of the Dying Sky [Chromabone\"s Terminal Aurora Transmission]",
-          "url": "https://soundcloud.com/grafenbergmusik/vein-mirror-through-the-veins",
-          "date": "2026-07-14",
-          "durationSec": 387,
-          "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
-          "plays": 2994
         },
         {
           "id": "2411552352",
@@ -313,6 +304,15 @@
           "durationSec": 235,
           "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
           "plays": 197
+        },
+        {
+          "id": "2347189916",
+          "title": "When the Gravity Breaks Inside Me",
+          "url": "https://soundcloud.com/grafenbergmusik/when-the-gravity-breaks-inside-me-1",
+          "date": "2026-06-25",
+          "durationSec": 350,
+          "artwork": "https://i1.sndcdn.com/artworks-ax80VKoopVRkcail-PC3p2w-large.png",
+          "plays": 3251
         },
         {
           "id": "2411552346",
@@ -342,21 +342,21 @@
           "plays": 188
         },
         {
-          "id": "2411552349",
-          "title": "Nothing here was an accident",
-          "url": "https://soundcloud.com/grafenbergmusik/nothing-here-was-an-accident-9",
-          "date": "2026-10-01",
-          "durationSec": 382,
-          "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
-          "plays": 187
-        },
-        {
           "id": "2433850752",
           "title": "Your name was never there",
           "url": "https://soundcloud.com/grafenbergmusik/your-name-was-never-there-8",
           "date": "2026-11-07",
           "durationSec": 148,
           "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
+          "plays": 187
+        },
+        {
+          "id": "2411552349",
+          "title": "Nothing here was an accident",
+          "url": "https://soundcloud.com/grafenbergmusik/nothing-here-was-an-accident-9",
+          "date": "2026-10-01",
+          "durationSec": 382,
+          "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
           "plays": 187
         },
         {
@@ -1417,8 +1417,35 @@
           "isMirror": false
         },
         {
+          "id": "2224040123",
+          "title": "Adrian Valanti - Songs for standing back up",
+          "url": "https://soundcloud.com/grafenbergmusik/sets/unmade-scores-songs-for",
+          "date": "2026-04-18",
+          "artwork": "https://i1.sndcdn.com/artworks-iyQnIRUITLuq5vEs-SgGFNA-t1080x1080.jpg",
+          "trackCount": 10,
+          "isAlbum": false,
+          "setType": "playlist",
+          "description": "Songs for Standing Back Up is not about winning.\nIt’s about staying in the fight.\n\nTen cinematic rock songs inspired by the emotional DNA of classic 80s and 90s boxing films — not the glory, but the effort. Not the spotlight, but the sweat.\n\nFrom the first bell to the final round, each track captures a different stage of resilience:\n– doubt\n– discipline\n– pain\n– vulnerability\n– endurance\n– dignity\n\nMelodic guitar solos, analog warmth, male vocals with grit and honesty. No clichés. No victory speeches. Just the sound of someone choosing to stand back up — again and again.\n\nThis is a soundtrack for the underdog in all of us.\n\nIf you fall…\nfall true.\nThen stand back up.",
+          "tracklist": [
+            "The Corner Lights - First bell",
+            "Northbound Runner - Still on My Feet",
+            "Iron Halos - Blood on the Canvas",
+            "Northbound Runner - Eyes Forward",
+            "Broken Corner - No Perfect Champion",
+            "Midnight Ascent - Train in the Dark",
+            "Open count - Hands up heart open",
+            "Southpaw Ritual - Round After Round",
+            "Last Corner - Light If I Fall Tonight",
+            "Final count avenue - Stand Back Up Final Round"
+          ],
+          "freeDownload": false,
+          "credit": null,
+          "creditSource": "unresolved",
+          "isMirror": false
+        },
+        {
           "id": "2224039148",
-          "title": "Die with style VOL.2",
+          "title": "Adrian Valanti - Die with style VOL.2",
           "url": "https://soundcloud.com/grafenbergmusik/sets/unmade-scores-die-with-style-1",
           "date": "2026-04-18",
           "artwork": "https://i1.sndcdn.com/artworks-9KK0H53dd27Pd2Nz-zx5nPg-t1080x1080.jpg",
@@ -1439,10 +1466,36 @@
             "Graves under glass - No clean exit"
           ],
           "freeDownload": false,
-          "credit": [
-            "adrian-valanti"
+          "credit": null,
+          "creditSource": "unresolved",
+          "isMirror": false
+        },
+        {
+          "id": "2224038335",
+          "title": "Adrian Valanti - Die with style",
+          "url": "https://soundcloud.com/grafenbergmusik/sets/unmade-scores-die-with-style",
+          "date": "2026-04-18",
+          "artwork": "https://i1.sndcdn.com/artworks-4jQTlXoYYK1EZ6C3-LlHzVQ-t1080x1080.jpg",
+          "trackCount": 11,
+          "isAlbum": false,
+          "setType": "playlist",
+          "description": "Die With Style is an imaginary collection of original spy themes, a cinematic album inspired by the elegance, danger, and moral cost of espionage.\n\nEach track plays like the theme of a film that never existed : love turning into betrayal, luxury masking violence, silence speaking louder than words, and victory leaving irreversible scars.\n\nThis is not a pastiche, nor a tribute album.\nIt is a parallel mythology, where orchestral tension, dark glamour, and emotional restraint meet modern cinematic storytelling.\n\nDie With Style explores the space between legend and consequence, between impeccable tailoring and damaged souls.\nThese are themes for the spy we loved, not because he was flawless, but because he paid the price.\n\nVolume I is the opening chapter.",
+          "tracklist": [
+            "Vera Blackthorne - Die with style",
+            "Neon crown - A view to betrayal",
+            "Scarlett Vane - Red lips cold trigger",
+            "Elliot Graves - No witness in the mirror",
+            "Aurelia Noire - Gold is a dangerous color",
+            "Marianne Vale - She loved me like an alibi",
+            "Atlas Grey - Midnight in a loaded casino",
+            "Orion Dale - The world ends in a minor key",
+            "The Black Meridian - Elegance is a weapon",
+            "Celeste Blackwood - Bond never apologizes",
+            "Helena Cross - When elegance fails"
           ],
-          "creditSource": "showcase",
+          "freeDownload": false,
+          "credit": null,
+          "creditSource": "unresolved",
           "isMirror": false
         },
         {
@@ -1817,7 +1870,7 @@
           "date": "2026-12-04",
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 1260
+          "plays": 1265
         },
         {
           "id": "2449777275",
@@ -1826,7 +1879,7 @@
           "date": "2026-12-04",
           "durationSec": 197,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 1163
+          "plays": 1167
         },
         {
           "id": "2394037335",
@@ -1844,7 +1897,16 @@
           "date": "2026-07-08",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-LdRY8CtFyEDx9sQO-sRqFIg-large.png",
-          "plays": 508
+          "plays": 509
+        },
+        {
+          "id": "2274189833",
+          "title": "In the same body",
+          "url": "https://soundcloud.com/broken_shaman/in-the-same-body-9",
+          "date": "2026-02-26",
+          "durationSec": 186,
+          "artwork": "https://i1.sndcdn.com/artworks-cjxz7IYxr6opaXc9-D6wvHw-large.png",
+          "plays": 3635
         },
         {
           "id": "2388231858",
@@ -1854,15 +1916,6 @@
           "durationSec": 378,
           "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
           "plays": 1953
-        },
-        {
-          "id": "2274189833",
-          "title": "In the same body",
-          "url": "https://soundcloud.com/broken_shaman/in-the-same-body-9",
-          "date": "2026-02-26",
-          "durationSec": 186,
-          "artwork": "https://i1.sndcdn.com/artworks-cjxz7IYxr6opaXc9-D6wvHw-large.png",
-          "plays": 3633
         },
         {
           "id": "2388231864",
@@ -1880,16 +1933,7 @@
           "date": "2026-07-16",
           "durationSec": 319,
           "artwork": "https://i1.sndcdn.com/artworks-3fkGMNKA1JC7UD3W-oz7oOg-t1080x1080.jpg",
-          "plays": 2789
-        },
-        {
-          "id": "2414936640",
-          "title": "Low rider daydreams",
-          "url": "https://soundcloud.com/broken_shaman/low-rider-daydreams-6",
-          "date": "2026-10-07",
-          "durationSec": 252,
-          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 200
+          "plays": 2790
         },
         {
           "id": "2278322270",
@@ -1898,7 +1942,7 @@
           "date": "2026-03-05",
           "durationSec": 263,
           "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3890
+          "plays": 3892
         },
         {
           "id": "2414936676",
@@ -1906,6 +1950,15 @@
           "url": "https://soundcloud.com/broken_shaman/sunday-soul-food-7",
           "date": "2026-10-07",
           "durationSec": 204,
+          "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
+          "plays": 200
+        },
+        {
+          "id": "2414936640",
+          "title": "Low rider daydreams",
+          "url": "https://soundcloud.com/broken_shaman/low-rider-daydreams-6",
+          "date": "2026-10-07",
+          "durationSec": 252,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
           "plays": 200
         },
@@ -1925,7 +1978,7 @@
           "date": "2026-04-01",
           "durationSec": 226,
           "artwork": "https://i1.sndcdn.com/artworks-EQ3ygBWTzm7E9qzv-vvdTCw-large.png",
-          "plays": 4367
+          "plays": 4368
         },
         {
           "id": "2394037347",
@@ -1964,6 +2017,15 @@
           "plays": 170
         },
         {
+          "id": "2449777278",
+          "title": "MIDNIGHT MASS BOUNCE",
+          "url": "https://soundcloud.com/broken_shaman/midnight-mass-bounce-8",
+          "date": "2026-12-04",
+          "durationSec": 162,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
+          "plays": 166
+        },
+        {
           "id": "2414936658",
           "title": "Golden hour broadcast",
           "url": "https://soundcloud.com/broken_shaman/golden-hour-broadcast-8",
@@ -1971,15 +2033,6 @@
           "durationSec": 277,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
           "plays": 165
-        },
-        {
-          "id": "2449777278",
-          "title": "MIDNIGHT MASS BOUNCE",
-          "url": "https://soundcloud.com/broken_shaman/midnight-mass-bounce-8",
-          "date": "2026-12-04",
-          "durationSec": 162,
-          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 164
         },
         {
           "id": "2449777272",
@@ -1991,6 +2044,15 @@
           "plays": 158
         },
         {
+          "id": "2449777263",
+          "title": "SHAKE THE SPIRIT LOOSE",
+          "url": "https://soundcloud.com/broken_shaman/shake-the-spirit-loose-2",
+          "date": "2026-12-04",
+          "durationSec": 193,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
+          "plays": 152
+        },
+        {
           "id": "2394037341",
           "title": "Shadow Returns",
           "url": "https://soundcloud.com/broken_shaman/shadow-returns-1",
@@ -2000,22 +2062,13 @@
           "plays": 369
         },
         {
-          "id": "2278322267",
-          "title": "Sunday again",
-          "url": "https://soundcloud.com/broken_shaman/sunday-again-10",
-          "date": "2026-03-05",
-          "durationSec": 267,
-          "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3367
-        },
-        {
-          "id": "2449777263",
-          "title": "SHAKE THE SPIRIT LOOSE",
-          "url": "https://soundcloud.com/broken_shaman/shake-the-spirit-loose-2",
+          "id": "2449777260",
+          "title": "SKELETON KEY",
+          "url": "https://soundcloud.com/broken_shaman/skeleton-key-5",
           "date": "2026-12-04",
-          "durationSec": 193,
+          "durationSec": 141,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 152
+          "plays": 150
         },
         {
           "id": "2388231879",
@@ -2027,22 +2080,22 @@
           "plays": 333
         },
         {
+          "id": "2278322267",
+          "title": "Sunday again",
+          "url": "https://soundcloud.com/broken_shaman/sunday-again-10",
+          "date": "2026-03-05",
+          "durationSec": 267,
+          "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
+          "plays": 3367
+        },
+        {
           "id": "2449777269",
           "title": "LAST DANCE AT THE CROSSROADS",
           "url": "https://soundcloud.com/broken_shaman/last-dance-at-the-crossroads-10",
           "date": "2026-12-04",
           "durationSec": 220,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 147
-        },
-        {
-          "id": "2449777257",
-          "title": "I-80 EXODUS",
-          "url": "https://soundcloud.com/broken_shaman/i-80-exodus-1",
-          "date": "2026-12-04",
-          "durationSec": 214,
-          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 146
+          "plays": 148
         }
       ],
       "playlists": [
@@ -3131,7 +3184,7 @@
           "date": "2026-01-08",
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
-          "plays": 2235
+          "plays": 2236
         },
         {
           "id": "2244072161",
@@ -3140,7 +3193,7 @@
           "date": "2026-01-08",
           "durationSec": 259,
           "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
-          "plays": 870
+          "plays": 871
         },
         {
           "id": "2244072179",
@@ -4173,7 +4226,7 @@
           "credit": [
             "adrian-valanti"
           ],
-          "creditSource": "profile+showcase",
+          "creditSource": "profile",
           "isMirror": false
         },
         {
@@ -4203,7 +4256,7 @@
           "credit": [
             "adrian-valanti"
           ],
-          "creditSource": "profile+showcase",
+          "creditSource": "profile",
           "isMirror": false
         }
       ]
