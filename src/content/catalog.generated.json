@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:53:02.984Z",
+  "generatedAt": "2026-12-17T11:36:52.484Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
   "trackCount": 742,
@@ -141,7 +141,7 @@
           "date": "2026-09-18",
           "durationSec": 315,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1529
+          "plays": 1528
         },
         {
           "id": "2402962791",
@@ -168,7 +168,7 @@
           "date": "2025-09-03",
           "durationSec": 353,
           "artwork": "https://i1.sndcdn.com/artworks-RXUrV4UajAOboePZ-sIl4mA-t1080x1080.jpg",
-          "plays": 40628
+          "plays": 40630
         },
         {
           "id": "2404109157",
@@ -276,7 +276,7 @@
           "date": "2026-07-14",
           "durationSec": 387,
           "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
-          "plays": 2995
+          "plays": 2996
         },
         {
           "id": "2360372888",
@@ -312,7 +312,7 @@
           "date": "2026-06-25",
           "durationSec": 350,
           "artwork": "https://i1.sndcdn.com/artworks-ax80VKoopVRkcail-PC3p2w-large.png",
-          "plays": 3251
+          "plays": 3253
         },
         {
           "id": "2411552346",
@@ -1870,7 +1870,7 @@
           "date": "2026-12-04",
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 1265
+          "plays": 1269
         },
         {
           "id": "2449777275",
@@ -1897,7 +1897,7 @@
           "date": "2026-07-08",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-LdRY8CtFyEDx9sQO-sRqFIg-large.png",
-          "plays": 509
+          "plays": 510
         },
         {
           "id": "2274189833",
@@ -3193,7 +3193,7 @@
           "date": "2026-01-08",
           "durationSec": 259,
           "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
-          "plays": 871
+          "plays": 872
         },
         {
           "id": "2244072179",
