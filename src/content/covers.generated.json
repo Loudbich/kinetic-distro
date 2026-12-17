@@ -260,6 +260,7 @@
     }
   },
   "portraits": {
+    "adrian-valanti": "/artists/adrian-valanti.webp",
     "amari-vellane": "/artists/amari-vellane.webp",
     "anatolian-mirage": "/artists/anatolian-mirage.webp",
     "broken-shaman": "/artists/broken-shaman.webp",
@@ -272,7 +273,6 @@
     "nyla-corvey": "/artists/nyla-corvey.webp",
     "residual-bloom": "/artists/residual-bloom.webp",
     "somerval": "/artists/somerval.webp",
-    "unmade-scores": "/artists/unmade-scores.webp",
     "vein-mirror": "/artists/vein-mirror.webp"
   },
   "brand": {
@@ -280,6 +280,20 @@
     "logo-seul": "/logo-seul.webp"
   },
   "carousel": {
+    "adrian-valanti": {
+      "wide": {
+        "url": "/carousel/adrian-valanti-3840.webp",
+        "width": 3840,
+        "height": 1608,
+        "srcset": "/carousel/adrian-valanti-768.webp 768w, /carousel/adrian-valanti-1280.webp 1280w, /carousel/adrian-valanti-1920.webp 1920w, /carousel/adrian-valanti-2560.webp 2560w, /carousel/adrian-valanti-3840.webp 3840w"
+      },
+      "mobile": {
+        "url": "/carousel/adrian-valanti-mobile-1080.webp",
+        "width": 1080,
+        "height": 1920,
+        "srcset": "/carousel/adrian-valanti-mobile-640.webp 640w, /carousel/adrian-valanti-mobile-1080.webp 1080w"
+      }
+    },
     "amari-vellane": {
       "wide": {
         "url": "/carousel/amari-vellane-3840.webp",
@@ -446,20 +460,6 @@
         "width": 941,
         "height": 1672,
         "srcset": "/carousel/somerval-mobile-640.webp 640w, /carousel/somerval-mobile-941.webp 941w"
-      }
-    },
-    "unmade-scores": {
-      "wide": {
-        "url": "/carousel/unmade-scores-3840.webp",
-        "width": 3840,
-        "height": 1608,
-        "srcset": "/carousel/unmade-scores-768.webp 768w, /carousel/unmade-scores-1280.webp 1280w, /carousel/unmade-scores-1920.webp 1920w, /carousel/unmade-scores-2560.webp 2560w, /carousel/unmade-scores-3840.webp 3840w"
-      },
-      "mobile": {
-        "url": "/carousel/unmade-scores-mobile-1080.webp",
-        "width": 1080,
-        "height": 1920,
-        "srcset": "/carousel/unmade-scores-mobile-640.webp 640w, /carousel/unmade-scores-mobile-1080.webp 1080w"
       }
     },
     "vein-mirror": {

@@ -30,7 +30,7 @@ export const soundcloudSources: SoundCloudSource[] = [
   { slug: 'nosfera-disco-club', handle: 'nosfera_disco_club', userId: 1652866139, alsoCredits: ['chromabone'] },
   { slug: 'vein-mirror', handle: 'vein-mirror', userId: 1656504467 },
   { slug: 'lykke', handle: 'lykke-657587232', userId: 1662240176 },
-  { slug: 'unmade-scores', handle: 'unmade_scores', userId: 1662861584 },
+  { slug: 'adrian-valanti', handle: 'unmade_scores', userId: 1662861584 },
 ];
 
 /** The label profile — its playlists are the canonical album list. */

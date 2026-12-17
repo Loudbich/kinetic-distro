@@ -362,7 +362,7 @@ export const setAttributions: SetAttribution[] = [
     // 2026-04-18 · 10 tracks · credited from the showcase
     id: '2224039148',
     title: 'Die with style VOL.2',
-    artistSlugs: ['unmade-scores'],
+    artistSlugs: ['adrian-valanti'],
   },
   {
     // 2026-04-18 · 0 tracks · credited from the showcase
@@ -490,13 +490,13 @@ export const setAttributions: SetAttribution[] = [
     // 2026-02-17 · 10 tracks · credited from the profile
     id: '2193091826',
     title: 'Die with style (volume II)',
-    artistSlugs: ['unmade-scores'],
+    artistSlugs: ['adrian-valanti'],
   },
   {
     // 2026-02-15 · 10 tracks · credited from the profile+showcase
     id: '2191826207',
     title: 'Songs for standing back up',
-    artistSlugs: ['unmade-scores'],
+    artistSlugs: ['adrian-valanti'],
   },
   {
     // 2026-02-14 · 8 tracks · credited from the profile+showcase
@@ -538,7 +538,7 @@ export const setAttributions: SetAttribution[] = [
     // 2026-01-30 · 11 tracks · credited from the profile+showcase
     id: '2183144897',
     title: 'Die with style',
-    artistSlugs: ['unmade-scores'],
+    artistSlugs: ['adrian-valanti'],
   },
   {
     // 2026-01-25 · 11 tracks · credited from the showcase

@@ -433,8 +433,8 @@ const roster: Artist[] = [
     ],
   },
   {
-    slug: 'unmade-scores',
-    name: 'Unmade Scores',
+    slug: 'adrian-valanti',
+    name: 'Adrian Valanti',
     accent: '#C9B896',
     genre: 'Imaginary cinema / Score',
     origin: 'Italy',
@@ -442,10 +442,10 @@ const roster: Artist[] = [
     tagline: 'Music composed for memories that never existed.',
     bio: [
       'Adrian Valanti writes music for films that were never made.',
-      'Italian by origin and unmistakably Italian in temperament, the composer behind Unmade Scores grew from a musical imagination nourished by Ennio Morricone, Nino Rota, Piero Piccioni and Armando Trovajoli.',
+      'Italian by origin and unmistakably Italian in temperament, he grew from a musical imagination nourished by Ennio Morricone, Nino Rota, Piero Piccioni and Armando Trovajoli.',
       'But Valanti does not imitate them.',
       'He inherited something more important: an understanding that film music can possess elegance, sensuality, humour and personality even when separated from the image.',
-      'Unmade Scores therefore does not sound like generic cinematic music.',
+      'His music therefore does not sound like generic cinematic music.',
       'It smells of leather seats warmed by the sun, old film stock, espresso cooling beside an ashtray, Mediterranean evenings, expensive cologne and hotel lobbies in which something important may or may not have happened.',
       'Valanti embodies flegmatic elegance.',
       'Nothing appears hurried.',
@@ -459,15 +459,12 @@ const roster: Artist[] = [
       'The absence of an actual film is the entire point.',
       'The listener becomes the director.',
       'Valanti provides the light, the perfume, the camera movement and occasionally the heartbreak.',
-      'Within Kinetic Distro, Unmade Scores represents imaginary Italian cinema at its most sophisticated: music composed for memories that never existed.',
+      'Within Kinetic Distro, Adrian Valanti represents imaginary Italian cinema at its most sophisticated: music composed for memories that never existed.',
     ],
     traits: [
       'Morricone, Rota, Piccioni, Trovajoli',
       'Restraint over spectacle',
       'The listener becomes the director',
-    ],
-    members: [
-      { name: 'Adrian Valanti', role: 'Composition and arrangement', origin: 'Italy' },
     ],
     links: [
       { label: 'SoundCloud', href: 'https://soundcloud.com/unmade_scores' },

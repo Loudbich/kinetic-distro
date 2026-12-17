@@ -1,7 +1,7 @@
 /**
  * NAMES THE LABEL HAS RETIRED
  * -----------------------------------------------------------------------------
- * Three acts were renamed and one left the roster. SoundCloud still carries the
+ * Four acts were renamed and one left the roster. SoundCloud still carries the
  * old names — in record titles, tracklists ("feat. Nyla Vey" alone is on a
  * dozen tracks) and descriptions — and the sync mirrors SoundCloud every night.
  *
@@ -19,6 +19,7 @@ export const RETIRED_NAMES = [
   [/Nyla Vey/gi, 'Nyla Corvey'],
   [/Hollow Static/gi, 'Residual Bloom'],
   [/Love Cult/gi, 'Somerval'],
+  [/Unmade Scores/gi, 'Adrian Valanti'],
 ];
 
 /** Credits are slugs, and a credit array holding an old one must follow the rename. */
@@ -26,6 +27,7 @@ export const RETIRED_SLUGS = {
   'nyla-vey': 'nyla-corvey',
   'hollow-static': 'residual-bloom',
   'love-cult': 'somerval',
+  'unmade-scores': 'adrian-valanti',
 };
 
 /** "HOLLOW STATIC" in a shouted description becomes "RESIDUAL BLOOM", not "Residual Bloom". */

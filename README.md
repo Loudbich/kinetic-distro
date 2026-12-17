@@ -731,8 +731,9 @@ des artistes — ce sont leurs propres textes. Restent à valider dans `src/cont
   sont reprises du texte de présentation du label, à relire.
 - Les **disques sans crédit automatique** signalés par `npm run sync` attendent une
   décision dans `src/content/attribution.ts` (voir §9). Il n'y en a aucun actuellement.
-- **Unmade Scores** est le seul artiste sans portrait — sa fiche affiche le visuel
-  génératif en attendant.
+- **Unmade Scores** a repris son vrai nom, **Adrian Valanti** (slug `adrian-valanti`).
+  Le visuel du carrousel porte encore l'ancien nom gravé dans l'image : il attend un
+  remplacement.
 - **Une seule adresse : `kinetic-distro@firelovers.fr`.** L'hébergement OVH du domaine ne
   permet pas de créer de boîte mail, donc l'adresse du label vit sur un domaine qui en a
   une. L'ancienne `press@kinetic-distro.com` a été retirée du site et du JSON-LD.

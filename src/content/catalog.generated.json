@@ -1440,7 +1440,7 @@
           ],
           "freeDownload": false,
           "credit": [
-            "unmade-scores"
+            "adrian-valanti"
           ],
           "creditSource": "showcase",
           "isMirror": false
@@ -3925,13 +3925,13 @@
         }
       ]
     },
-    "unmade-scores": {
-      "slug": "unmade-scores",
+    "adrian-valanti": {
+      "slug": "adrian-valanti",
       "handle": "unmade_scores",
       "userId": 1662861584,
       "profileUrl": "https://soundcloud.com/unmade_scores",
       "rssUrl": "https://feeds.soundcloud.com/users/soundcloud:users:1662861584/sounds.rss",
-      "displayName": "Unmade Scores",
+      "displayName": "Adrian Valanti",
       "avatar": "https://i1.sndcdn.com/avatars-v4AvQ68SYviBKrLy-4Jgzlw-t500x500.jpg",
       "alsoCredits": [],
       "trackCount": 31,
@@ -4142,7 +4142,7 @@
           ],
           "freeDownload": false,
           "credit": [
-            "unmade-scores"
+            "adrian-valanti"
           ],
           "creditSource": "profile",
           "isMirror": false
@@ -4171,7 +4171,7 @@
           ],
           "freeDownload": false,
           "credit": [
-            "unmade-scores"
+            "adrian-valanti"
           ],
           "creditSource": "profile+showcase",
           "isMirror": false
@@ -4201,7 +4201,7 @@
           ],
           "freeDownload": false,
           "credit": [
-            "unmade-scores"
+            "adrian-valanti"
           ],
           "creditSource": "profile+showcase",
           "isMirror": false
