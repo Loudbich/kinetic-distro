@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:01:31.719Z",
+  "generatedAt": "2026-12-23T15:04:52.379Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
   "trackCount": 742,
@@ -195,7 +195,7 @@
           "date": "2026-12-16",
           "durationSec": 252,
           "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 566
+          "plays": 567
         },
         {
           "id": "2360372876",
