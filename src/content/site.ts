@@ -70,6 +70,26 @@ export type Artist = {
 
 const roster: Artist[] = [
   {
+    slug: 'ruth-calder',
+    name: 'Ruth Calder',
+    accent: '#C2457E',
+    genre: 'Dark electro / Chanson noire',
+    since: '2026',
+    tagline: 'Melancholy has never felt so alive.',
+    bio: [
+      'Ruth Calder is the voice of LEADGLASS. Spleen Spectral is her first record alone — and Kinetic Distro’s first release sung entirely in French.',
+      'Eleven compositions bridging dark electro, EBM, darkwave and French chanson: magnetic vocals, organic basslines and nocturnal poetry exploring desire, decadence, absence and the fragile beauty of existence.',
+      'The instrument is the one LEADGLASS is built around — an unusually low contralto that moves between intimate spoken phrasing and controlled, powerful melodic performance, and that draws its force from restraint rather than from spectacular delivery.',
+      'What changes is the language. Sung in French, the writing turns to the vocabulary the title announces: electric bodies, hungry ghosts, the violence of flowers, the politeness of vice.',
+      'Melancholy has never felt so alive.',
+    ],
+    traits: ['A contralto close to speech', 'Sung entirely in French', 'Desire, decadence, absence'],
+    links: [
+      { label: 'Bandcamp', href: 'https://kineticdistro.bandcamp.com/album/spleen-spectral' },
+    ],
+    featured: true,
+  },
+  {
     slug: 'null-church',
     name: 'NULL CHURCH',
     accent: '#5BE0C8',
@@ -672,6 +692,21 @@ export type Release = {
 
 export const releases: Release[] = [
   {
+    slug: 'spleen-spectral',
+    catalog: 'KD-013',
+    title: 'Spleen Spectral',
+    artistSlugs: ['ruth-calder'],
+    artistDisplay: 'Ruth Calder',
+    date: '2026-12-23',
+    format: 'Digital · 11 tracks',
+    type: 'Album',
+    blurb:
+      'The LEADGLASS vocalist’s first record alone, and the label’s first sung entirely in French: dark electro, EBM and darkwave meeting chanson.',
+    streamUrl: 'https://soundcloud.com/grafenbergmusik/sets/spleen-spectral',
+    listenUrl: 'https://soundcloud.com/grafenbergmusik/sets/spleen-spectral',
+    featured: true,
+  },
+  {
     slug: 'the-human-frequency',
     catalog: 'KD-012',
     title: 'The Human Frequency',
@@ -1042,6 +1077,7 @@ export const bandcamp: Record<string, string> = {
   'the-house-beyond-the-water':
     'https://kineticdistro.bandcamp.com/album/the-house-beyond-the-water',
   'the-human-frequency': 'https://kineticdistro.bandcamp.com/album/the-human-frequency',
+  'spleen-spectral': 'https://kineticdistro.bandcamp.com/album/spleen-spectral',
 };
 
 export const vinyl: Record<string, string> = {

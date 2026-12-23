@@ -193,15 +193,30 @@ export default function ArtistPage() {
               <>
                 <p className="label mb-5">Line-up</p>
                 <ul className="mb-10 space-y-3">
-                  {artist.members.map((m) => (
-                    <li key={m.name} className="text-sm leading-snug">
-                      <span className="block text-paper">{m.name}</span>
-                      <span className="block text-chrome-400">
-                        {m.role}
-                        {m.origin ? ` · ${m.origin}` : ''}
-                      </span>
-                    </li>
-                  ))}
+                  {artist.members.map((m) => {
+                    // A member who also records under their own name has a page
+                    // of their own; the line-up is where someone arriving by the
+                    // band looks for it.
+                    const own = artists.find((a) => a.name === m.name && a.slug !== artist.slug);
+                    return (
+                      <li key={m.name} className="text-sm leading-snug">
+                        {own ? (
+                          <Link
+                            to={`/roster/${own.slug}/`}
+                            className="block text-paper underline decoration-chrome-700 underline-offset-4 transition-colors hover:decoration-[var(--accent)]"
+                          >
+                            {m.name}
+                          </Link>
+                        ) : (
+                          <span className="block text-paper">{m.name}</span>
+                        )}
+                        <span className="block text-chrome-400">
+                          {m.role}
+                          {m.origin ? ` · ${m.origin}` : ''}
+                        </span>
+                      </li>
+                    );
+                  })}
                 </ul>
               </>
             )}

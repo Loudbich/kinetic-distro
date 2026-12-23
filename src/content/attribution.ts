@@ -31,6 +31,13 @@ export type SetAttribution = {
 
 export const setAttributions: SetAttribution[] = [
   {
+    // Her debut, hosted on the label account with no showcase playlist to
+    // derive the credit from.
+    id: '2350168422',
+    title: 'Spleen Spectral',
+    artistSlugs: ['ruth-calder'],
+  },
+  {
     // NULL CHURCH’s debut, hosted on the label account with no showcase
     // playlist to derive the credit from.
     id: '2346161001',

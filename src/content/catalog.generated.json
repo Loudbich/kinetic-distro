@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T15:04:52.379Z",
+  "generatedAt": "2026-12-23T16:17:41.611Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
-  "trackCount": 742,
-  "playlistCount": 80,
+  "trackCount": 753,
+  "playlistCount": 81,
   "failures": [],
   "artists": {
     "grafenberg": {
@@ -13,105 +13,105 @@
       "profileUrl": "https://soundcloud.com/grafenbergmusik",
       "rssUrl": "https://feeds.soundcloud.com/users/soundcloud:users:50014017/sounds.rss",
       "displayName": "Kinetic Distro",
-      "avatar": "https://i1.sndcdn.com/avatars-BfcadNrk4sQIURwk-0BKUoA-t500x500.jpg",
+      "avatar": "https://i1.sndcdn.com/avatars-mJ46IMmsyYLpFkib-QcVWkA-t500x500.jpg",
       "alsoCredits": [],
-      "trackCount": 390,
-      "latestDate": "2026-12-16",
+      "trackCount": 401,
+      "latestDate": "2026-12-24",
       "tracks": [
+        {
+          "id": "2463038421",
+          "title": "Parade de velours",
+          "url": "https://soundcloud.com/grafenbergmusik/parade-de-velours-11",
+          "date": "2026-12-24",
+          "durationSec": 241,
+          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+        },
+        {
+          "id": "2463038418",
+          "title": "L'art de disparaître",
+          "url": "https://soundcloud.com/grafenbergmusik/lart-de-disparaitre-9",
+          "date": "2026-12-24",
+          "durationSec": 304,
+          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+        },
+        {
+          "id": "2463038415",
+          "title": "Les fantômes ont faim",
+          "url": "https://soundcloud.com/grafenbergmusik/les-fantomes-ont-faim-2",
+          "date": "2026-12-24",
+          "durationSec": 271,
+          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+        },
+        {
+          "id": "2463038412",
+          "title": "L’ivresse des ruines",
+          "url": "https://soundcloud.com/grafenbergmusik/livresse-des-ruines-4",
+          "date": "2026-12-24",
+          "durationSec": 297,
+          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+        },
+        {
+          "id": "2463038409",
+          "title": "Le venin des anges",
+          "url": "https://soundcloud.com/grafenbergmusik/le-venin-des-anges-6",
+          "date": "2026-12-24",
+          "durationSec": 284,
+          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+        },
+        {
+          "id": "2463038406",
+          "title": "La politesse du vice",
+          "url": "https://soundcloud.com/grafenbergmusik/la-politesse-du-vice-8",
+          "date": "2026-12-24",
+          "durationSec": 274,
+          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+        },
+        {
+          "id": "2463038403",
+          "title": "La violence des fleurs",
+          "url": "https://soundcloud.com/grafenbergmusik/la-violence-des-fleurs-7",
+          "date": "2026-12-24",
+          "durationSec": 286,
+          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+        },
+        {
+          "id": "2463038400",
+          "title": "La chair et le vide",
+          "url": "https://soundcloud.com/grafenbergmusik/la-chair-et-le-vide-3",
+          "date": "2026-12-24",
+          "durationSec": 262,
+          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+        },
+        {
+          "id": "2463038397",
+          "title": "Éclipse de chambre",
+          "url": "https://soundcloud.com/grafenbergmusik/eclipse-de-chambre-10",
+          "date": "2026-12-24",
+          "durationSec": 273,
+          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+        },
+        {
+          "id": "2463038394",
+          "title": "La beauté de satan",
+          "url": "https://soundcloud.com/grafenbergmusik/la-beaute-de-satan-5",
+          "date": "2026-12-24",
+          "durationSec": 287,
+          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+        },
+        {
+          "id": "2463038391",
+          "title": "Les corps électriques",
+          "url": "https://soundcloud.com/grafenbergmusik/les-corps-electriques-1",
+          "date": "2026-12-24",
+          "durationSec": 204,
+          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+        },
         {
           "id": "2457934536",
           "title": "The human frequency",
           "url": "https://soundcloud.com/grafenbergmusik/the-human-frequency-13",
           "date": "2026-12-16",
           "durationSec": 158,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
-        },
-        {
-          "id": "2457934533",
-          "title": "The last dance before tomorrow",
-          "url": "https://soundcloud.com/grafenbergmusik/the-last-dance-before-tomorrow-12",
-          "date": "2026-12-16",
-          "durationSec": 212,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
-        },
-        {
-          "id": "2457934530",
-          "title": "A human thing",
-          "url": "https://soundcloud.com/grafenbergmusik/a-human-thing-11",
-          "date": "2026-12-16",
-          "durationSec": 149,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
-        },
-        {
-          "id": "2457934527",
-          "title": "Corrupt memory",
-          "url": "https://soundcloud.com/grafenbergmusik/corrupt-memory-2",
-          "date": "2026-12-16",
-          "durationSec": 197,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
-        },
-        {
-          "id": "2457934524",
-          "title": "Chrome sweat",
-          "url": "https://soundcloud.com/grafenbergmusik/chrome-sweat-3",
-          "date": "2026-12-16",
-          "durationSec": 218,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
-        },
-        {
-          "id": "2457934521",
-          "title": "No gods in the club",
-          "url": "https://soundcloud.com/grafenbergmusik/no-gods-in-the-club-4",
-          "date": "2026-12-16",
-          "durationSec": 193,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
-        },
-        {
-          "id": "2457934518",
-          "title": "The architecture of desire",
-          "url": "https://soundcloud.com/grafenbergmusik/the-architecture-of-desire-5",
-          "date": "2026-12-16",
-          "durationSec": 243,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
-        },
-        {
-          "id": "2457934515",
-          "title": "The signal is alive",
-          "url": "https://soundcloud.com/grafenbergmusik/the-signal-is-alive-1",
-          "date": "2026-12-16",
-          "durationSec": 203,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
-        },
-        {
-          "id": "2457934512",
-          "title": "Anti Algorithm",
-          "url": "https://soundcloud.com/grafenbergmusik/anti-algorithm-10",
-          "date": "2026-12-16",
-          "durationSec": 134,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
-        },
-        {
-          "id": "2457934509",
-          "title": "Ten years in the machine | Part. II",
-          "url": "https://soundcloud.com/grafenbergmusik/ten-years-in-the-machine-part-ii-8",
-          "date": "2026-12-16",
-          "durationSec": 252,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
-        },
-        {
-          "id": "2457934506",
-          "title": "Ten years in the machine | Part. I",
-          "url": "https://soundcloud.com/grafenbergmusik/ten-years-in-the-machine-part-i-7",
-          "date": "2026-12-16",
-          "durationSec": 201,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
-        },
-        {
-          "id": "2457934503",
-          "title": "Black tie at the end of the world",
-          "url": "https://soundcloud.com/grafenbergmusik/black-tie-at-the-end-of-the-world-9",
-          "date": "2026-12-16",
-          "durationSec": 248,
           "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
         }
       ],
@@ -195,7 +195,7 @@
           "date": "2026-12-16",
           "durationSec": 252,
           "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 567
+          "plays": 571
         },
         {
           "id": "2360372876",
@@ -388,6 +388,34 @@
         }
       ],
       "playlists": [
+        {
+          "id": "2350168422",
+          "title": "Spleen Spectral",
+          "url": "https://soundcloud.com/grafenbergmusik/sets/spleen-spectral",
+          "date": "2026-12-23",
+          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t1080x1080.jpg",
+          "trackCount": 11,
+          "isAlbum": true,
+          "setType": "album",
+          "description": "Leadglass vocalist Ruth Calder presents *Spleen Spectral*, her debut solo album and Kinetic Distro's first entirely French-language release.\n\nEleven compositions bridging dark electro, EBM, darkwave and French chanson. Magnetic vocals, organic basslines and nocturnal poetry exploring desire, decadence, absence and the fragile beauty of existence.\n\nMelancholy has never felt so alive.\n\nwww.kinetic-distro.com",
+          "tracklist": [
+            "Les corps électriques",
+            "Les fantômes ont faim",
+            "La chair et le vide",
+            "L’ivresse des ruines",
+            "La beauté de satan",
+            "Le venin des anges",
+            "La violence des fleurs",
+            "La politesse du vice",
+            "L'art de disparaître",
+            "Éclipse de chambre",
+            "Parade de velours"
+          ],
+          "freeDownload": false,
+          "credit": null,
+          "creditSource": "unresolved",
+          "isMirror": false
+        },
         {
           "id": "2346161001",
           "title": "The Human Frequency",
@@ -1799,7 +1827,7 @@
           "date": "2026-12-04",
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 2016
+          "plays": 2031
         },
         {
           "id": "2449777275",
@@ -1808,7 +1836,7 @@
           "date": "2026-12-04",
           "durationSec": 197,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 1992
+          "plays": 2011
         },
         {
           "id": "2414936670",
@@ -1898,7 +1926,7 @@
           "date": "2026-07-16",
           "durationSec": 319,
           "artwork": "https://i1.sndcdn.com/artworks-3fkGMNKA1JC7UD3W-oz7oOg-t1080x1080.jpg",
-          "plays": 2796
+          "plays": 2797
         },
         {
           "id": "2388231858",

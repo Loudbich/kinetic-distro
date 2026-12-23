@@ -212,6 +212,10 @@
       "url": "/covers/memory-flowers-1500.webp",
       "srcset": "/covers/memory-flowers-700.webp 700w, /covers/memory-flowers-1000.webp 1000w, /covers/memory-flowers-1500.webp 1500w"
     },
+    "spleenspectral": {
+      "url": "/covers/spleen-spectral-1500.webp",
+      "srcset": "/covers/spleen-spectral-700.webp 700w, /covers/spleen-spectral-1000.webp 1000w, /covers/spleen-spectral-1500.webp 1500w"
+    },
     "gildedrituals": {
       "url": "/covers/gilded-rituals-1500.webp",
       "srcset": "/covers/gilded-rituals-700.webp 700w, /covers/gilded-rituals-1000.webp 1000w, /covers/gilded-rituals-1500.webp 1500w"
@@ -272,6 +276,7 @@
     "null-church": "/artists/null-church.webp",
     "nyla-corvey": "/artists/nyla-corvey.webp",
     "residual-bloom": "/artists/residual-bloom.webp",
+    "ruth-calder": "/artists/ruth-calder.webp",
     "somerval": "/artists/somerval.webp",
     "vein-mirror": "/artists/vein-mirror.webp"
   },
@@ -446,6 +451,20 @@
         "width": 941,
         "height": 1672,
         "srcset": "/carousel/residual-bloom-mobile-640.webp 640w, /carousel/residual-bloom-mobile-941.webp 941w"
+      }
+    },
+    "ruth-calder": {
+      "wide": {
+        "url": "/carousel/ruth-calder-3840.webp",
+        "width": 3840,
+        "height": 1608,
+        "srcset": "/carousel/ruth-calder-768.webp 768w, /carousel/ruth-calder-1280.webp 1280w, /carousel/ruth-calder-1920.webp 1920w, /carousel/ruth-calder-2560.webp 2560w, /carousel/ruth-calder-3840.webp 3840w"
+      },
+      "mobile": {
+        "url": "/carousel/ruth-calder-mobile-941.webp",
+        "width": 941,
+        "height": 1672,
+        "srcset": "/carousel/ruth-calder-mobile-640.webp 640w, /carousel/ruth-calder-mobile-941.webp 941w"
       }
     },
     "somerval": {

@@ -601,6 +601,8 @@ async function syncPortraits(rosterSlugs) {
   const outDir = join(PUBLIC, 'artists');
   const manifest = {};
   const unmatched = [];
+  const collisions = [];
+  const seen = new Map();
   let copied = 0;
   let bytes = 0;
 
@@ -614,6 +616,17 @@ async function syncPortraits(rosterSlugs) {
       unmatched.push(`${file.name}  (read as "${slug}")`);
       continue;
     }
+
+    // Two files naming the same artist — `LEADGLASS.webp` beside an older
+    // `Leadglass.png` — both write /artists/<slug>.webp, and which one
+    // survives is whatever order the filesystem happened to hand back. A new
+    // portrait can lose to the one it was meant to replace without a sound,
+    // so say so and keep the first, rather than pick a winner at random.
+    if (seen.has(slug)) {
+      collisions.push(`${file.name}  (same artist as ${seen.get(slug)} — not used)`);
+      continue;
+    }
+    seen.set(slug, file.name);
 
     if (CHECK) {
       manifest[slug] = `/artists/${slug}.webp`;
@@ -630,7 +643,7 @@ async function syncPortraits(rosterSlugs) {
     copied++;
   }
 
-  return { manifest, unmatched, copied, bytes };
+  return { manifest, unmatched, collisions, copied, bytes };
 }
 
 /* -------------------------------------------------------------------------- */
@@ -697,6 +710,11 @@ if (carousel.unmatched.length) {
 if (portraits.unmatched.length) {
   warn(`${portraits.unmatched.length} portrait(s) match no artist in the roster — not copied:`);
   portraits.unmatched.forEach((f) => console.warn(`      ${f}`));
+}
+
+if (portraits.collisions.length) {
+  warn(`${portraits.collisions.length} portrait(s) name an artist another file already named:`);
+  portraits.collisions.forEach((f) => console.warn(`      ${f}`));
 }
 
 if (covers.unmatched.length) {
