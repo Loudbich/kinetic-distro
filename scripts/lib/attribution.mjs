@@ -17,6 +17,8 @@
 
 import { readFileSync } from 'node:fs';
 
+import { retireNames } from './retired.mjs';
+
 /** The roster slug whose SoundCloud profile is really the label account. */
 export const LABEL_PROFILE_SLUG = 'grafenberg';
 
@@ -119,7 +121,16 @@ export function resolveCredit(who, roster) {
     .map((part) => {
       const key = norm(part);
       if (key in ALIASES) return ALIASES[key];
-      return bySlug.get(key) ?? roster.find((a) => norm(a.slug) === key)?.slug ?? null;
+      const hit = bySlug.get(key) ?? roster.find((a) => norm(a.slug) === key)?.slug ?? null;
+      if (hit) return hit;
+
+      // A name the label has retired still fronts the showcase playlists
+      // SoundCloud already holds, and those titles are what the credit is
+      // read from. Without this the rename turns every one of that artist's
+      // label-hosted records into an uncredited stranger — and stops them
+      // being recognised as mirrors of the records they duplicate.
+      const renamed = norm(retireNames(part));
+      return renamed === key ? null : (bySlug.get(renamed) ?? null);
     })
     .filter(Boolean);
 

@@ -14,6 +14,7 @@ import { parseSoundCloudRss, upsizeArtwork } from './lib/rss.mjs';
 import { parsePlaylistsFromProfile } from './lib/playlists.mjs';
 import { resolveClientId, fetchUserSets, mapSet, hydrateTracklists } from './lib/scapi.mjs';
 import { retireNames } from './lib/retired.mjs';
+import { resolveCredit, creditOfKnown } from './lib/attribution.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const fixture = (name) => readFileSync(resolve(__dirname, '__fixtures__', name), 'utf8');
@@ -396,6 +397,28 @@ test('renames a credit slug only when it is the whole value', () => {
 test('walks nested records without touching numbers or nulls', () => {
   const out = retireNames({ a: [{ title: 'Hollow Static - X', plays: 12, date: null }] });
   assert.deepEqual(out, { a: [{ title: 'Residual Bloom - X', plays: 12, date: null }] });
+});
+
+// The label's showcase playlists on SoundCloud still carry the name the
+// roster has dropped, and those titles are where a label-hosted record's
+// credit comes from. A rename that does not reach here leaves the artist's
+// own records uncredited — and unrecognised as mirrors, so they double.
+test('credits a showcase still fronted by a retired name', () => {
+  const roster = [
+    { slug: 'adrian-valanti', name: 'Adrian Valanti' },
+    { slug: 'grafenberg', name: 'Grafenberg' },
+  ];
+  assert.deepEqual(resolveCredit('Unmade Scores', roster), ['adrian-valanti']);
+  assert.deepEqual(resolveCredit('Adrian Valanti', roster), ['adrian-valanti']);
+  assert.equal(resolveCredit('Someone Else', roster), null);
+});
+
+test('a retired prefix is still split off the title it fronts', () => {
+  const roster = [{ slug: 'adrian-valanti', name: 'Adrian Valanti' }];
+  assert.deepEqual(creditOfKnown('Unmade Scores - Die with style [FULL ALBUM]', roster), {
+    who: 'Unmade Scores',
+    title: 'Die with style',
+  });
 });
 
 console.log(`\n${passed} passed${process.exitCode ? ' — with failures' : ''}\n`);

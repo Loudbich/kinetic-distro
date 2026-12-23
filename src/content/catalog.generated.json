@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T12:11:39.474Z",
+  "generatedAt": "2026-12-23T15:01:31.719Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
   "trackCount": 742,
-  "playlistCount": 82,
+  "playlistCount": 80,
   "failures": [],
   "artists": {
     "grafenberg": {
@@ -168,7 +168,7 @@
           "date": "2025-09-03",
           "durationSec": 353,
           "artwork": "https://i1.sndcdn.com/artworks-RXUrV4UajAOboePZ-sIl4mA-t1080x1080.jpg",
-          "plays": 40685
+          "plays": 40686
         },
         {
           "id": "2404109157",
@@ -177,7 +177,7 @@
           "date": "2026-09-20",
           "durationSec": 273,
           "artwork": "https://i1.sndcdn.com/artworks-71b4KDAWnIcWd7pr-JusIAA-t1080x1080.jpg",
-          "plays": 1041
+          "plays": 1042
         },
         {
           "id": "2411552355",
@@ -195,7 +195,7 @@
           "date": "2026-12-16",
           "durationSec": 252,
           "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 545
+          "plays": 566
         },
         {
           "id": "2360372876",
@@ -204,7 +204,7 @@
           "date": "2026-07-14",
           "durationSec": 329,
           "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 3245
+          "plays": 3246
         },
         {
           "id": "2411552334",
@@ -1417,35 +1417,8 @@
           "isMirror": false
         },
         {
-          "id": "2224040123",
-          "title": "Adrian Valanti - Songs for standing back up",
-          "url": "https://soundcloud.com/grafenbergmusik/sets/unmade-scores-songs-for",
-          "date": "2026-04-18",
-          "artwork": "https://i1.sndcdn.com/artworks-iyQnIRUITLuq5vEs-SgGFNA-t1080x1080.jpg",
-          "trackCount": 10,
-          "isAlbum": false,
-          "setType": "playlist",
-          "description": "Songs for Standing Back Up is not about winning.\nIt’s about staying in the fight.\n\nTen cinematic rock songs inspired by the emotional DNA of classic 80s and 90s boxing films — not the glory, but the effort. Not the spotlight, but the sweat.\n\nFrom the first bell to the final round, each track captures a different stage of resilience:\n– doubt\n– discipline\n– pain\n– vulnerability\n– endurance\n– dignity\n\nMelodic guitar solos, analog warmth, male vocals with grit and honesty. No clichés. No victory speeches. Just the sound of someone choosing to stand back up — again and again.\n\nThis is a soundtrack for the underdog in all of us.\n\nIf you fall…\nfall true.\nThen stand back up.",
-          "tracklist": [
-            "The Corner Lights - First bell",
-            "Northbound Runner - Still on My Feet",
-            "Iron Halos - Blood on the Canvas",
-            "Northbound Runner - Eyes Forward",
-            "Broken Corner - No Perfect Champion",
-            "Midnight Ascent - Train in the Dark",
-            "Open count - Hands up heart open",
-            "Southpaw Ritual - Round After Round",
-            "Last Corner - Light If I Fall Tonight",
-            "Final count avenue - Stand Back Up Final Round"
-          ],
-          "freeDownload": false,
-          "credit": null,
-          "creditSource": "unresolved",
-          "isMirror": false
-        },
-        {
           "id": "2224039148",
-          "title": "Adrian Valanti - Die with style VOL.2",
+          "title": "Die with style VOL.2",
           "url": "https://soundcloud.com/grafenbergmusik/sets/unmade-scores-die-with-style-1",
           "date": "2026-04-18",
           "artwork": "https://i1.sndcdn.com/artworks-9KK0H53dd27Pd2Nz-zx5nPg-t1080x1080.jpg",
@@ -1466,36 +1439,10 @@
             "Graves under glass - No clean exit"
           ],
           "freeDownload": false,
-          "credit": null,
-          "creditSource": "unresolved",
-          "isMirror": false
-        },
-        {
-          "id": "2224038335",
-          "title": "Adrian Valanti - Die with style",
-          "url": "https://soundcloud.com/grafenbergmusik/sets/unmade-scores-die-with-style",
-          "date": "2026-04-18",
-          "artwork": "https://i1.sndcdn.com/artworks-4jQTlXoYYK1EZ6C3-LlHzVQ-t1080x1080.jpg",
-          "trackCount": 11,
-          "isAlbum": false,
-          "setType": "playlist",
-          "description": "Die With Style is an imaginary collection of original spy themes, a cinematic album inspired by the elegance, danger, and moral cost of espionage.\n\nEach track plays like the theme of a film that never existed : love turning into betrayal, luxury masking violence, silence speaking louder than words, and victory leaving irreversible scars.\n\nThis is not a pastiche, nor a tribute album.\nIt is a parallel mythology, where orchestral tension, dark glamour, and emotional restraint meet modern cinematic storytelling.\n\nDie With Style explores the space between legend and consequence, between impeccable tailoring and damaged souls.\nThese are themes for the spy we loved, not because he was flawless, but because he paid the price.\n\nVolume I is the opening chapter.",
-          "tracklist": [
-            "Vera Blackthorne - Die with style",
-            "Neon crown - A view to betrayal",
-            "Scarlett Vane - Red lips cold trigger",
-            "Elliot Graves - No witness in the mirror",
-            "Aurelia Noire - Gold is a dangerous color",
-            "Marianne Vale - She loved me like an alibi",
-            "Atlas Grey - Midnight in a loaded casino",
-            "Orion Dale - The world ends in a minor key",
-            "The Black Meridian - Elegance is a weapon",
-            "Celeste Blackwood - Bond never apologizes",
-            "Helena Cross - When elegance fails"
+          "credit": [
+            "adrian-valanti"
           ],
-          "freeDownload": false,
-          "credit": null,
-          "creditSource": "unresolved",
+          "creditSource": "showcase",
           "isMirror": false
         },
         {
@@ -1834,7 +1781,7 @@
           "date": "2026-10-07",
           "durationSec": 196,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 2738
+          "plays": 2739
         },
         {
           "id": "2414936652",
@@ -1852,7 +1799,7 @@
           "date": "2026-12-04",
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 1989
+          "plays": 2016
         },
         {
           "id": "2449777275",
@@ -1861,7 +1808,7 @@
           "date": "2026-12-04",
           "durationSec": 197,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 1936
+          "plays": 1992
         },
         {
           "id": "2414936670",
@@ -1870,7 +1817,7 @@
           "date": "2026-10-07",
           "durationSec": 315,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 1405
+          "plays": 1406
         },
         {
           "id": "2394037353",
@@ -4244,7 +4191,7 @@
           "credit": [
             "adrian-valanti"
           ],
-          "creditSource": "profile",
+          "creditSource": "profile+showcase",
           "isMirror": false
         },
         {
@@ -4274,7 +4221,7 @@
           "credit": [
             "adrian-valanti"
           ],
-          "creditSource": "profile",
+          "creditSource": "profile+showcase",
           "isMirror": false
         }
       ]
