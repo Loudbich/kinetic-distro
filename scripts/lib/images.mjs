@@ -9,10 +9,12 @@
  * enlarged — a small source stays small rather than being blown up into a
  * bigger, blurrier file.
  *
- * At its own full width a WebP source is copied untouched — re-encoding it is a
- * second lossy pass over an image that has been through one already: visible
- * softening for no gain, and in one measured case a 202 kB cover came out at
- * 227 kB, larger AND worse. Smaller variants beside it are genuinely resized.
+ * At its own full width a WebP source is kept untouched when re-encoding it
+ * would not pay: that is a second lossy pass over an image already through
+ * one, and in a measured case a 202 kB cover came out at 227 kB, larger AND
+ * worse. It only keeps the source when the source is genuinely the smaller of
+ * the two, because a near-lossless export is not — one arrived at 6 MB and was
+ * being served whole as the home page hero.
  *
  * The widths go up to what the source can supply, not to what seems enough. A
  * full-bleed 3840px visual capped at 1920 was being upscaled twofold on any
@@ -88,21 +90,22 @@ export async function emit(source, { outDir, publicPath, baseName, preset }) {
     const file = `${baseName}${multi ? `-${width}` : ''}.webp`;
     const out = join(outDir, file);
 
-    // At full size a WebP source is its own best variant: re-encoding it is a
-    // second lossy pass over an image that has been through one already, and on
-    // an efficient file it can even come out heavier. Below full size there is
-    // real work to do, so it is encoded.
-    if (sourceIsWebp && width === sourceWidth) {
+    const info = await sharp(source)
+      .resize({ width, withoutEnlargement: true })
+      .webp({ quality, effort: 5 })
+      .toFile(out);
+
+    // At its own full width a WebP source is often its own best variant, and
+    // re-encoding it is a second lossy pass for nothing. But only often: a
+    // near-lossless export is not, and copying one shipped a 6 MB file as the
+    // home page hero. Encode either way and keep whichever is smaller, so the
+    // shortcut applies where it earns its place instead of on faith.
+    if (sourceIsWebp && width === sourceWidth && statSync(source).size < info.size) {
       copyFileSync(source, out);
       bytes += statSync(source).size;
       variants.push({ url: `${publicPath}/${file}`, width, height: meta.height });
       continue;
     }
-
-    const info = await sharp(source)
-      .resize({ width, withoutEnlargement: true })
-      .webp({ quality, effort: 5 })
-      .toFile(out);
 
     bytes += info.size;
     variants.push({ url: `${publicPath}/${file}`, width: info.width, height: info.height });
