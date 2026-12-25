@@ -1081,6 +1081,7 @@ export const bandcamp: Record<string, string> = {
 };
 
 export const vinyl: Record<string, string> = {
+  'spleen-spectral': 'https://elasticstage.com/soundcloud/releases/ruth-calder-spleen-spectral-album',
   'the-human-frequency':
     'https://elasticstage.com/soundcloud/releases/null-church-the-human-frequency-album',
   'neon-voodoo': 'https://elasticstage.com/soundcloud/releases/broken-shaman-neon-voodoo-album',
