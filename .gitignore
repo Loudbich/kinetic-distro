@@ -11,6 +11,7 @@ dist-ssr
 public/covers
 public/artists
 public/carousel
+public/film
 public/logo*
 
 # Carousel masters and upscaler output — PNGs the site never serves. The slides

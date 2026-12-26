@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { artists, getArtist } from '../content/site';
-import { allReleases, findRelease } from '../content/catalog';
+import { allReleases, filmFor, findRelease } from '../content/catalog';
 import Cover from '../components/Cover';
 import Player from '../components/Player';
 import VideoPlayer from '../components/VideoPlayer';
@@ -11,11 +11,17 @@ import { releaseSeo } from '../lib/seo';
 import NotFound from './NotFound';
 import { fmtDate } from '../lib/format';
 
+/** The film numbers its chapters I to XII, and so does the gallery. */
+const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
+const roman = (n: number) => ROMAN[n] ?? String(n);
+
 export default function ReleasePage() {
   const { slug = '' } = useParams();
   const release = findRelease(slug);
   const primary = release ? getArtist(release.artistSlugs[0]) : undefined;
   const accent = primary?.accent ?? '#FF4D12';
+  const film = filmFor(slug);
+  const frameCount = film?.reduce((n, c) => n + c.frames.length, 0) ?? 0;
 
   useEffect(() => {
     const root = document.documentElement;
@@ -250,6 +256,67 @@ export default function ReleasePage() {
                 </Reveal>
               ))}
             </ol>
+          </div>
+        </section>
+      )}
+
+      {film && film.length > 0 && (
+        <section className="border-b border-white/10">
+          <div className="shell py-20 lg:py-24">
+            <Reveal>
+              <div className="mb-14 max-w-2xl">
+                <p className="label mb-6">The film</p>
+                <p className="text-balance text-xl leading-snug sm:text-2xl">
+                  {film.length} chapters, one per track, and {frameCount} frames from the
+                  finished film.
+                </p>
+              </div>
+            </Reveal>
+
+            <div className="space-y-16">
+              {film.map((chapter) => (
+                <div key={chapter.n}>
+                  <div className="mb-6 flex items-baseline gap-5 border-b border-white/10 pb-4">
+                    <span className="label shrink-0" style={{ color: accent }}>
+                      {roman(chapter.n)}
+                    </span>
+                    <h3 className="display-tight text-xl sm:text-2xl">{chapter.title}</h3>
+                  </div>
+
+                  <ul className="grid grid-cols-2 gap-px bg-white/10 sm:grid-cols-3 lg:grid-cols-5">
+                    {chapter.frames.map((frame) => (
+                      <li key={frame.n} className="bg-ink">
+                        <figure>
+                          {/* 120 frames on one page: each waits until it is
+                              scrolled to, and declares its ratio so nothing
+                              jumps around while they arrive. */}
+                          <img
+                            src={frame.url}
+                            srcSet={frame.srcset}
+                            sizes="(min-width: 1024px) 20vw, (min-width: 640px) 33vw, 50vw"
+                            width={frame.width}
+                            height={frame.height}
+                            loading="lazy"
+                            decoding="async"
+                            alt={
+                              frame.title
+                                ? `${chapter.title} — ${frame.title}`
+                                : `${chapter.title} — frame ${frame.n}`
+                            }
+                            className="aspect-video w-full object-cover"
+                          />
+                          {frame.title && (
+                            <figcaption className="px-3 py-2.5 font-mono text-[11px] leading-snug text-chrome-400">
+                              {frame.title}
+                            </figcaption>
+                          )}
+                        </figure>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
           </div>
         </section>
       )}

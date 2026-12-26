@@ -649,6 +649,87 @@ async function syncPortraits(rosterSlugs) {
 /* -------------------------------------------------------------------------- */
 
 /**
+ * Keyframes from a film the label is releasing with a record.
+ *
+ *   assets/film/<release-slug>/<NN - Chapter>/<NN[ - Scene]>.webp
+ *
+ * The 4K masters stay on the label's own drive — 120 of them run to 2.2 GB.
+ * What the repo keeps is one 1280px frame apiece, and the gallery is served
+ * narrower still, because it draws them three to a row.
+ *
+ * Both halves of the path carry meaning: the chapter directory names the track
+ * it belongs to, and the file names the scene. A frame with no scene name is
+ * shown by its number rather than given one.
+ */
+async function syncFilm() {
+  const outRoot = join(PUBLIC, 'film');
+  const manifest = {};
+  let copied = 0;
+  let bytes = 0;
+
+  for (const release of listFiles(join(SRC, 'film'))) {
+    if (!release.isDirectory()) continue;
+    const chapters = [];
+
+    for (const chapter of listFiles(join(SRC, 'film', release.name))) {
+      if (!chapter.isDirectory()) continue;
+      // "07 - No Heaven for the Damned" -> number and title.
+      const m = chapter.name.match(/^(\d+)\s*-\s*(.+)$/);
+      if (!m) continue;
+      const frames = [];
+
+      for (const file of listFiles(join(SRC, 'film', release.name, chapter.name))) {
+        if (file.isDirectory() || !IMAGE_EXT.has(extname(file.name).toLowerCase())) continue;
+        const stem = file.name.slice(0, -extname(file.name).length);
+        const f = stem.match(/^(\d+)(?:\s*-\s*(.+))?$/);
+        if (!f) continue;
+
+        const baseName = `${m[1]}-${f[1]}`;
+        const outDir = join(outRoot, release.name);
+        const publicPath = `/film/${release.name}`;
+
+        if (CHECK) {
+          frames.push({ n: Number(f[1]), title: f[2], url: `${publicPath}/${baseName}-960.webp` });
+          copied++;
+          continue;
+        }
+
+        const out = await tryEmit(
+          join(SRC, 'film', release.name, chapter.name, file.name),
+          { outDir, publicPath, baseName, preset: 'filmFrame' },
+          `film/${release.name}/${chapter.name}/${file.name}`,
+        );
+        if (!out) continue;
+        frames.push({
+          n: Number(f[1]),
+          title: f[2],
+          url: out.primary.url,
+          srcset: out.srcset,
+          width: out.primary.width,
+          height: out.primary.height,
+        });
+        bytes += out.bytes;
+        copied++;
+      }
+
+      if (frames.length) {
+        frames.sort((a, b) => a.n - b.n);
+        chapters.push({ n: Number(m[1]), title: m[2], frames });
+      }
+    }
+
+    if (chapters.length) {
+      chapters.sort((a, b) => a.n - b.n);
+      manifest[release.name] = chapters;
+    }
+  }
+
+  return { manifest, copied, bytes };
+}
+
+/* -------------------------------------------------------------------------- */
+
+/**
  * Clears what a previous run wrote, so a renamed or deleted source file does
  * not leave its old copy behind to be deployed forever. `covers/` and
  * `artists/` are wholly generated and can go as a whole; brand files sit at the
@@ -661,6 +742,7 @@ function clearPrevious() {
   rmSync(join(PUBLIC, 'covers'), { recursive: true, force: true });
   rmSync(join(PUBLIC, 'artists'), { recursive: true, force: true });
   rmSync(join(PUBLIC, 'carousel'), { recursive: true, force: true });
+  rmSync(join(PUBLIC, 'film'), { recursive: true, force: true });
 
   if (!existsSync(MANIFEST)) return;
   try {
@@ -684,12 +766,13 @@ const portraits = await syncPortraits(rosterSlugs);
 const carousel = await syncCarousel(rosterSlugs);
 const motion = await syncCarouselVideo(rosterSlugs);
 const videoThumbs = await syncVideoThumbs();
+const film = await syncFilm();
 const brand = await syncBrand();
 
-const totalBytes = covers.bytes + portraits.bytes + carousel.bytes + brand.bytes;
+const totalBytes = covers.bytes + portraits.bytes + carousel.bytes + film.bytes + brand.bytes;
 
 log(
-  `${covers.copied} cover(s), ${portraits.copied} portrait(s), ${carousel.copied} carousel slide(s), ${brand.copied} brand file(s)` +
+  `${covers.copied} cover(s), ${portraits.copied} portrait(s), ${carousel.copied} carousel slide(s), ${film.copied} film frame(s), ${brand.copied} brand file(s)` +
     `${CHECK ? ' — check only' : ` encoded into public/ — ${kb(totalBytes)} total`}`,
 );
 
@@ -734,6 +817,8 @@ if (!CHECK) {
         portraits: portraits.manifest,
         brand: brand.manifest,
         carousel: carousel.manifest,
+        /** Keyframes from a film, by release slug then chapter. */
+        film: film.manifest,
         /** Clips that play behind a slide, keyed by the same roster slug. */
         carouselVideo: motion.manifest,
         /** Stills for the video players, keyed by YouTube id. */

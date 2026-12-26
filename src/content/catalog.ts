@@ -182,6 +182,27 @@ const coverFor = (title: string): CoverAsset | undefined =>
 const trackCoverFor = (title: string): CoverAsset | undefined =>
   (art as { trackCovers?: Record<string, CoverAsset> }).trackCovers?.[artKey(title)];
 
+export type FilmFrame = {
+  n: number;
+  /** The scene's own name, where the film gave the frame one. */
+  title?: string;
+  url: string;
+  srcset?: string;
+  width?: number;
+  height?: number;
+};
+
+export type FilmChapter = { n: number; title: string; frames: FilmFrame[] };
+
+/**
+ * Keyframes from the film a record is released with, by release slug.
+ *
+ * One chapter per track, in the film's own order. Written by the asset
+ * pipeline from assets/film/, so a new chapter is a directory, not an edit.
+ */
+export const filmFor = (slug: string): FilmChapter[] | undefined =>
+  (art as { film?: Record<string, FilmChapter[]> }).film?.[slug];
+
 export const portraitFor = (slug: string): string | undefined =>
   (art.portraits as Record<string, string>)[slug];
 

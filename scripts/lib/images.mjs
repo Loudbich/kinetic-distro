@@ -53,6 +53,8 @@ export const PRESETS = {
   portrait: { widths: [800], quality: 88 },
   /** A video still: drawn at most half the width of a wide screen. */
   videoThumb: { widths: [640, 960, 1280], quality: 86 },
+  /** A frame from a film, drawn three to a row at most — ~400px, 960 at 2x. */
+  filmFrame: { widths: [480, 960], quality: 80 },
   /** The footer lockup, drawn at 208px. */
   logo: { widths: [640], quality: 92 },
   /** The header mark, drawn at 28px — and the favicon. */
