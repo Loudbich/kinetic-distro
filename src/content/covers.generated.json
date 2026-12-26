@@ -276,9 +276,11 @@
     "grafenberg": "/artists/grafenberg.webp",
     "leadglass": "/artists/leadglass.webp",
     "lykke": "/artists/lykke.webp",
+    "magnetose": "/artists/magnetose.webp",
     "nosfera-disco-club": "/artists/nosfera-disco-club.webp",
     "null-church": "/artists/null-church.webp",
     "nyla-corvey": "/artists/nyla-corvey.webp",
+    "nyxara-vaudreaux": "/artists/nyxara-vaudreaux.webp",
     "residual-bloom": "/artists/residual-bloom.webp",
     "ruth-calder": "/artists/ruth-calder.webp",
     "somerval": "/artists/somerval.webp",
@@ -401,6 +403,20 @@
         "srcset": "/carousel/lykke-mobile-640.webp 640w, /carousel/lykke-mobile-1080.webp 1080w"
       }
     },
+    "magnetose": {
+      "wide": {
+        "url": "/carousel/magnetose-3840.webp",
+        "width": 3840,
+        "height": 1608,
+        "srcset": "/carousel/magnetose-768.webp 768w, /carousel/magnetose-1280.webp 1280w, /carousel/magnetose-1920.webp 1920w, /carousel/magnetose-2560.webp 2560w, /carousel/magnetose-3840.webp 3840w"
+      },
+      "mobile": {
+        "url": "/carousel/magnetose-mobile-1080.webp",
+        "width": 1080,
+        "height": 1920,
+        "srcset": "/carousel/magnetose-mobile-640.webp 640w, /carousel/magnetose-mobile-1080.webp 1080w"
+      }
+    },
     "nosfera-disco-club": {
       "wide": {
         "url": "/carousel/nosfera-disco-club-3840.webp",
@@ -441,6 +457,20 @@
         "width": 941,
         "height": 1672,
         "srcset": "/carousel/nyla-corvey-mobile-640.webp 640w, /carousel/nyla-corvey-mobile-941.webp 941w"
+      }
+    },
+    "nyxara-vaudreaux": {
+      "wide": {
+        "url": "/carousel/nyxara-vaudreaux-3840.webp",
+        "width": 3840,
+        "height": 1608,
+        "srcset": "/carousel/nyxara-vaudreaux-768.webp 768w, /carousel/nyxara-vaudreaux-1280.webp 1280w, /carousel/nyxara-vaudreaux-1920.webp 1920w, /carousel/nyxara-vaudreaux-2560.webp 2560w, /carousel/nyxara-vaudreaux-3840.webp 3840w"
+      },
+      "mobile": {
+        "url": "/carousel/nyxara-vaudreaux-mobile-1080.webp",
+        "width": 1080,
+        "height": 1920,
+        "srcset": "/carousel/nyxara-vaudreaux-mobile-640.webp 640w, /carousel/nyxara-vaudreaux-mobile-1080.webp 1080w"
       }
     },
     "residual-bloom": {

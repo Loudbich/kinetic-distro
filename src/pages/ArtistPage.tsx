@@ -231,21 +231,28 @@ export default function ArtistPage() {
               ))}
             </ul>
 
-            <p className="label mb-5 mt-10">Links</p>
-            <ul className="space-y-3">
-              {artist.links.map((l) => (
-                <li key={l.label}>
-                  <a
-                    href={l.href}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    className="link-underline text-sm text-chrome hover:text-paper"
-                  >
-                    {l.label} ↗
-                  </a>
-                </li>
-              ))}
-            </ul>
+            {/* An act whose first record is announced but not out has
+                nowhere to send anyone yet, and a Links heading over an empty
+                list reads as something that failed to load. */}
+            {artist.links.length > 0 && (
+              <>
+                <p className="label mb-5 mt-10">Links</p>
+                <ul className="space-y-3">
+                  {artist.links.map((l) => (
+                    <li key={l.label}>
+                      <a
+                        href={l.href}
+                        target="_blank"
+                        rel="noreferrer noopener"
+                        className="link-underline text-sm text-chrome hover:text-paper"
+                      >
+                        {l.label} ↗
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
           </Reveal>
         </div>
       </section>
