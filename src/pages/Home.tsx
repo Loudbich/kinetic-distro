@@ -13,12 +13,16 @@ const fmtDate = (iso: string) =>
   new Date(iso).toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
 
 export default function Home() {
-  // The section shows the newest record by date. That can be one that has been
-  // announced but is not out yet, so the heading and the date line both say so
-  // rather than presenting a release date as a thing that already happened.
-  // It used to take the first entry flagged `featured` in site.ts, which meant a
-  // flag set once in March kept a new album off the home page.
-  const featured = allReleases[0];
+  // Announced but not out, soonest first. These lead the page: what the label
+  // is about to put out is the news, and until this section existed the only
+  // way to learn of it was for it to take over the Latest transmission slot —
+  // which then hid the record people can actually hear today.
+  const upcoming = allReleases.filter((r) => r.upcoming).sort((a, b) => (a.date < b.date ? -1 : 1));
+
+  // The newest record that is actually out. It used to take the first entry
+  // flagged `featured` in site.ts, which meant a flag set once in March kept a
+  // new album off the home page.
+  const featured = allReleases.find((r) => !r.upcoming) ?? allReleases[0];
   const featuredArtist = artists.find((a) => a.slug === featured.artistSlugs[0]);
   const latest = allReleases.slice(0, 10);
   const feed = popularTracks(8);
@@ -89,6 +93,61 @@ export default function Home() {
         />
       </section>
 
+      {/* ------------------------------------------------------ UPCOMING */}
+      {upcoming.length > 0 && (
+        <section className="border-b border-white/10">
+          <div className="shell py-16 lg:py-20">
+            <Reveal>
+              <p className="label mb-10 flex items-center gap-2.5">
+                <span className="h-2 w-2 animate-flicker accent-bg" />
+                Coming next
+              </p>
+            </Reveal>
+
+            <ul className="space-y-px bg-white/10">
+              {upcoming.map((r, i) => {
+                const artist = artists.find((a) => a.slug === r.artistSlugs[0]);
+                return (
+                  <Reveal as="li" key={r.slug} delay={i * 80} className="bg-ink">
+                    <Link
+                      to={`/releases/${r.slug}/`}
+                      className="group grid grid-cols-1 gap-8 p-6 transition-colors duration-500 hover:bg-ink-800 sm:grid-cols-12 sm:items-center sm:gap-10 lg:p-8"
+                      style={{ ['--accent' as string]: artist?.accent ?? '#FF4D12' }}
+                    >
+                      <div className="sm:col-span-4 lg:col-span-3">
+                        <Cover
+                          seed={r.slug}
+                          accent={artist?.accent ?? '#FF4D12'}
+                          label={`${r.artistDisplay} — ${r.title}`}
+                          image={r.image}
+                          srcset={r.imageSrcset}
+                          className="aspect-square w-full border border-white/10"
+                        />
+                      </div>
+
+                      <div className="sm:col-span-8 lg:col-span-9">
+                        <p className="label mb-4">
+                          <span className="accent-text">Out {fmtDate(r.date)}</span>
+                          <span className="mx-2.5 text-chrome-400">·</span>
+                          {r.catalog} · {r.type} · {r.format}
+                        </p>
+                        <h2 className="display text-balance break-words text-3xl leading-[0.95] sm:text-4xl lg:text-5xl">
+                          {r.title}
+                        </h2>
+                        <p className="mt-4 font-mono text-sm text-chrome">{r.artistDisplay}</p>
+                        <p className="mt-5 max-w-2xl leading-relaxed text-chrome">{r.blurb}</p>
+                        <span className="label mt-7 inline-block link-underline group-hover:!text-paper">
+                          What it is →
+                        </span>
+                      </div>
+                    </Link>
+                  </Reveal>
+                );
+              })}
+            </ul>
+          </div>
+        </section>
+      )}
       {/* ------------------------------------------------- FEATURED RELEASE */}
       <section className="border-b border-white/10 bg-ink-800">
         <div className="shell py-20 lg:py-28">
@@ -144,9 +203,16 @@ export default function Home() {
               )}
 
               <div className="mt-10 flex flex-wrap gap-3">
-                <a href={featured.listenUrl} target="_blank" rel="noreferrer noopener" className="btn-signal">
-                  Listen now ↗
-                </a>
+                {featured.listenUrl && (
+                  <a
+                    href={featured.listenUrl}
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    className="btn-signal"
+                  >
+                    Listen now ↗
+                  </a>
+                )}
                 <Link to={`/releases/${featured.slug}/`} className="btn-ghost">
                   Release details
                 </Link>

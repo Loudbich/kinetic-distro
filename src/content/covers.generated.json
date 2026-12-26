@@ -1,5 +1,9 @@
 {
   "covers": {
+    "ilprincipedelletenebre": {
+      "url": "/covers/il-principe-delle-tenebre-1500.webp",
+      "srcset": "/covers/il-principe-delle-tenebre-700.webp 700w, /covers/il-principe-delle-tenebre-1000.webp 1000w, /covers/il-principe-delle-tenebre-1500.webp 1500w"
+    },
     "thescaleofeverything": {
       "url": "/covers/the-scale-of-everything-1500.webp",
       "srcset": "/covers/the-scale-of-everything-700.webp 700w, /covers/the-scale-of-everything-1000.webp 1000w, /covers/the-scale-of-everything-1500.webp 1500w"

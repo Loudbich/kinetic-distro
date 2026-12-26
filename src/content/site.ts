@@ -677,7 +677,12 @@ export type Release = {
   videos?: { title: string; href: string }[];
   /** Streaming pages for this exact record — see the `streaming` table below. */
   streamingLinks?: { label: string; href: string }[];
-  listenUrl: string;
+  /**
+   * Where the buttons send people. Absent on a record that is announced but
+   * not out: there is nothing to open yet, and a button pointing at the label
+   * front page in its place is a dead end dressed up as a destination.
+   */
+  listenUrl?: string;
   featured?: boolean;
   /** Optional: drop a file in /public/covers and reference it, e.g. "/covers/kd-006.jpg".
    *  If omitted, a generative cover is rendered from the catalogue number. */
@@ -691,6 +696,39 @@ export type Release = {
 };
 
 export const releases: Release[] = [
+  {
+    slug: 'il-principe-delle-tenebre',
+    catalog: 'KD-014',
+    title: 'Il Principe Delle Tenebre',
+    artistSlugs: ['adrian-valanti'],
+    artistDisplay: 'Adrian Valanti',
+    date: '2027-01-01',
+    format: 'Digital · 12 tracks',
+    type: 'Album',
+    blurb:
+      'Progressive orchestral doom for a Dracula that was finally filmed: twelve chapters of detuned guitar, tragic orchestra and bare fingerpicked acoustic, released with the film they score.',
+    tracklist: [
+      'The Last Prayer',
+      'Born of the Dragon',
+      'God Has Left the Throne',
+      'The Crimson Cathedral',
+      'The Devil Wears a Crown',
+      'Communion of Shadows',
+      'No Heaven for the Damned',
+      'The Black Eucharist',
+      'Even Angels Bleed',
+      'A Kingdom Without Dawn',
+      'The Death of Eternity',
+      'Songs of Sorrow',
+    ],
+    notes: [
+      'Adrian Valanti writes music for films that were never made. This time there is a film.',
+      'Il Principe Delle Tenebre is a Dracula score in twelve chapters — progressive orchestral doom, where devastating detuned guitars and a tragic orchestra are set against exposed fingerpicked acoustic guitar.',
+      'It is the furthest he has moved from the sunlit Italian cinema of his first records, and the closest he has come to the thing those records only implied: not music suggesting a film, but music with one.',
+      'The film runs 49 minutes, one chapter per track, from The Last Prayer to Songs of Sorrow. Album and film arrive together.',
+    ],
+    featured: true,
+  },
   {
     slug: 'spleen-spectral',
     catalog: 'KD-013',

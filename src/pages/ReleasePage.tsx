@@ -143,35 +143,44 @@ export default function ReleasePage() {
                 />
               ))}
 
-              <div className="mt-6 flex flex-wrap gap-3">
-                <a
-                  href={release.listenUrl}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  className="btn-signal"
-                >
-                  Open on SoundCloud ↗
-                </a>
-                <a
-                  href={release.bandcampUrl ?? 'https://kineticdistro.bandcamp.com'}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  className="btn-ghost"
-                >
-                  Buy on Bandcamp ↗
-                </a>
-                {release.vinylUrl && (
-                  <a
-                    href={release.vinylUrl}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    className="btn-ghost"
-                  >
-                    Vinyl ↗
-                  </a>
-                )}
-
-              </div>
+              {/* A record that is announced but not out has nowhere to send
+                  anyone. The buttons used to appear regardless — "Buy on
+                  Bandcamp" fell back to the label front page, which is a dead
+                  end dressed up as a destination. Nothing is better. */}
+              {(release.listenUrl || release.bandcampUrl || release.vinylUrl) && (
+                <div className="mt-6 flex flex-wrap gap-3">
+                  {release.listenUrl && (
+                    <a
+                      href={release.listenUrl}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="btn-signal"
+                    >
+                      Open on SoundCloud ↗
+                    </a>
+                  )}
+                  {(release.bandcampUrl || !release.upcoming) && (
+                    <a
+                      href={release.bandcampUrl ?? 'https://kineticdistro.bandcamp.com'}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="btn-ghost"
+                    >
+                      Buy on Bandcamp ↗
+                    </a>
+                  )}
+                  {release.vinylUrl && (
+                    <a
+                      href={release.vinylUrl}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="btn-ghost"
+                    >
+                      Vinyl ↗
+                    </a>
+                  )}
+                </div>
+              )}
 
               {/* Links to this exact record, not to the artist's profile —
                   sending someone from an album page to a profile makes them
