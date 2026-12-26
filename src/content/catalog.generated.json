@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:57:54.195Z",
+  "generatedAt": "2026-12-26T11:37:11.780Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
   "trackCount": 753,
@@ -123,7 +123,7 @@
           "date": "2026-11-07",
           "durationSec": 231,
           "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
-          "plays": 2146
+          "plays": 2147
         },
         {
           "id": "2402962785",
@@ -132,7 +132,7 @@
           "date": "2026-09-18",
           "durationSec": 278,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1694
+          "plays": 1697
         },
         {
           "id": "2402962797",
@@ -144,15 +144,6 @@
           "plays": 1536
         },
         {
-          "id": "2402962791",
-          "title": "Some thresholds opened without being touched",
-          "url": "https://soundcloud.com/grafenbergmusik/some-thresholds-opened-without-being-touched-3",
-          "date": "2026-09-18",
-          "durationSec": 280,
-          "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1433
-        },
-        {
           "id": "2433850764",
           "title": "Borrowed weather",
           "url": "https://soundcloud.com/grafenbergmusik/borrowed-weather-2",
@@ -162,13 +153,22 @@
           "plays": 1230
         },
         {
+          "id": "2402962791",
+          "title": "Some thresholds opened without being touched",
+          "url": "https://soundcloud.com/grafenbergmusik/some-thresholds-opened-without-being-touched-3",
+          "date": "2026-09-18",
+          "durationSec": 280,
+          "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
+          "plays": 1433
+        },
+        {
           "id": "2164031784",
           "title": "Order Eats the Sun",
           "url": "https://soundcloud.com/grafenbergmusik/order-eats-the-sun-3",
           "date": "2025-09-03",
           "durationSec": 353,
           "artwork": "https://i1.sndcdn.com/artworks-RXUrV4UajAOboePZ-sIl4mA-t1080x1080.jpg",
-          "plays": 40699
+          "plays": 40704
         },
         {
           "id": "2404109157",
@@ -186,7 +186,7 @@
           "date": "2026-12-16",
           "durationSec": 252,
           "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 814
+          "plays": 892
         },
         {
           "id": "2411552355",
@@ -195,7 +195,7 @@
           "date": "2026-10-01",
           "durationSec": 314,
           "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
-          "plays": 606
+          "plays": 607
         },
         {
           "id": "2360372876",
@@ -204,7 +204,7 @@
           "date": "2026-07-14",
           "durationSec": 329,
           "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 3250
+          "plays": 3254
         },
         {
           "id": "2411552334",
@@ -297,15 +297,6 @@
           "plays": 187
         },
         {
-          "id": "2360407937",
-          "title": "VEIN//MIRROR - Through the Veins of the Dying Sky [Chromabone\"s Terminal Aurora Transmission]",
-          "url": "https://soundcloud.com/grafenbergmusik/vein-mirror-through-the-veins",
-          "date": "2026-07-14",
-          "durationSec": 387,
-          "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
-          "plays": 3011
-        },
-        {
           "id": "2463038409",
           "title": "Le venin des anges",
           "url": "https://soundcloud.com/grafenbergmusik/le-venin-des-anges-6",
@@ -313,6 +304,15 @@
           "durationSec": 284,
           "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t1080x1080.jpg",
           "plays": 185
+        },
+        {
+          "id": "2360407937",
+          "title": "VEIN//MIRROR - Through the Veins of the Dying Sky [Chromabone\"s Terminal Aurora Transmission]",
+          "url": "https://soundcloud.com/grafenbergmusik/vein-mirror-through-the-veins",
+          "date": "2026-07-14",
+          "durationSec": 387,
+          "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
+          "plays": 3011
         },
         {
           "id": "2411552343",
@@ -339,7 +339,16 @@
           "date": "2026-12-16",
           "durationSec": 244,
           "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 175
+          "plays": 180
+        },
+        {
+          "id": "2437336965",
+          "title": "No second earth",
+          "url": "https://soundcloud.com/grafenbergmusik/no-second-earth-6",
+          "date": "2026-11-13",
+          "durationSec": 214,
+          "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t1080x1080.jpg",
+          "plays": 173
         },
         {
           "id": "2433850767",
@@ -360,24 +369,6 @@
           "plays": 173
         },
         {
-          "id": "2437336965",
-          "title": "No second earth",
-          "url": "https://soundcloud.com/grafenbergmusik/no-second-earth-6",
-          "date": "2026-11-13",
-          "durationSec": 214,
-          "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t1080x1080.jpg",
-          "plays": 173
-        },
-        {
-          "id": "2360372888",
-          "title": "The Weight of the Unspoken",
-          "url": "https://soundcloud.com/grafenbergmusik/the-weight-of-the-unspoken-8",
-          "date": "2026-07-14",
-          "durationSec": 272,
-          "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 2872
-        },
-        {
           "id": "2411552328",
           "title": "Mercy engine",
           "url": "https://soundcloud.com/grafenbergmusik/mercy-engine-3",
@@ -385,6 +376,15 @@
           "durationSec": 219,
           "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
           "plays": 170
+        },
+        {
+          "id": "2433850770",
+          "title": "The house behind my eyes",
+          "url": "https://soundcloud.com/grafenbergmusik/the-house-behind-my-eyes-5",
+          "date": "2026-11-07",
+          "durationSec": 208,
+          "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
+          "plays": 169
         }
       ],
       "playlists": [
@@ -1818,7 +1818,7 @@
           "date": "2026-10-07",
           "durationSec": 280,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 2511
+          "plays": 2512
         },
         {
           "id": "2449777281",
@@ -1827,7 +1827,7 @@
           "date": "2026-12-04",
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 2329
+          "plays": 2340
         },
         {
           "id": "2449777275",
@@ -1836,7 +1836,7 @@
           "date": "2026-12-04",
           "durationSec": 197,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 2256
+          "plays": 2260
         },
         {
           "id": "2414936670",
@@ -1917,7 +1917,7 @@
           "date": "2026-07-16",
           "durationSec": 319,
           "artwork": "https://i1.sndcdn.com/artworks-3fkGMNKA1JC7UD3W-oz7oOg-t1080x1080.jpg",
-          "plays": 2797
+          "plays": 2798
         },
         {
           "id": "2278322270",
@@ -1992,13 +1992,13 @@
           "plays": 163
         },
         {
-          "id": "2388231858",
-          "title": "AI SLOP VI The cure",
-          "url": "https://soundcloud.com/broken_shaman/ai-slop-vi-the-cure-6",
+          "id": "2388231864",
+          "title": "AI SLOP I Kiss the ring",
+          "url": "https://soundcloud.com/broken_shaman/ai-slop-i-kiss-the-ring-1",
           "date": "2026-08-25",
-          "durationSec": 378,
+          "durationSec": 222,
           "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
-          "plays": 1957
+          "plays": 388
         },
         {
           "id": "2294824532",
@@ -2007,16 +2007,7 @@
           "date": "2026-04-01",
           "durationSec": 226,
           "artwork": "https://i1.sndcdn.com/artworks-EQ3ygBWTzm7E9qzv-vvdTCw-large.png",
-          "plays": 4384
-        },
-        {
-          "id": "2388231864",
-          "title": "AI SLOP I Kiss the ring",
-          "url": "https://soundcloud.com/broken_shaman/ai-slop-i-kiss-the-ring-1",
-          "date": "2026-08-25",
-          "durationSec": 222,
-          "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
-          "plays": 388
+          "plays": 4385
         },
         {
           "id": "2449777263",
@@ -2028,13 +2019,22 @@
           "plays": 159
         },
         {
+          "id": "2388231858",
+          "title": "AI SLOP VI The cure",
+          "url": "https://soundcloud.com/broken_shaman/ai-slop-vi-the-cure-6",
+          "date": "2026-08-25",
+          "durationSec": 378,
+          "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
+          "plays": 1957
+        },
+        {
           "id": "2449777254",
           "title": "BURN THE BOULEVARD",
           "url": "https://soundcloud.com/broken_shaman/burn-the-boulevard-4",
           "date": "2026-12-04",
           "durationSec": 215,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 157
+          "plays": 158
         },
         {
           "id": "2449777269",
@@ -2864,7 +2864,7 @@
           "date": "2026-03-05",
           "durationSec": 303,
           "artwork": "https://i1.sndcdn.com/artworks-OkyvE4OrP8RGOC4D-leK2fQ-large.png",
-          "plays": 2280
+          "plays": 2281
         },
         {
           "id": "2299293827",
@@ -3505,7 +3505,7 @@
           "date": "2026-03-18",
           "durationSec": 328,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 1598
+          "plays": 1600
         },
         {
           "id": "2285999492",
@@ -3514,7 +3514,7 @@
           "date": "2026-03-18",
           "durationSec": 354,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 1095
+          "plays": 1096
         },
         {
           "id": "2285999495",
@@ -3577,7 +3577,7 @@
           "date": "2026-03-18",
           "durationSec": 348,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 422
+          "plays": 425
         },
         {
           "id": "2285999483",
