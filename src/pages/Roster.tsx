@@ -82,8 +82,14 @@ export default function Roster() {
 
                     <span className="min-w-0 flex-1 sm:col-span-5 sm:flex sm:items-center sm:gap-4 lg:col-span-5">
                       <span className="label hidden sm:block">{String(i + 1).padStart(2, '0')}</span>
+                      {/* A name is the one thing on this row that has to be
+                          readable in full. 5xl wanted 432px for CHROMABONE in a
+                          373px column, so the longest names were being cut with
+                          an ellipsis; between lg and 2xl the size now tracks the
+                          column, and break-words keeps anything longer inside
+                          its own box instead of over the genre beside it. */}
                       <span
-                        className="display block truncate text-2xl leading-none transition-colors duration-300 sm:whitespace-normal sm:text-4xl lg:text-5xl"
+                        className="display block truncate text-2xl leading-none transition-colors duration-300 sm:whitespace-normal sm:text-clip sm:break-words sm:text-4xl lg:text-[3.2vw] 2xl:text-5xl"
                         style={{ color: isActive ? a.accent : undefined }}
                       >
                         {a.name}

@@ -84,7 +84,7 @@ export default function VideoPlayer({
           className="aspect-video w-full"
         />
         <span
-          className="pointer-events-none absolute inset-0 bg-ink/45 transition-colors duration-300 group-hover/video:bg-ink/30"
+          className={`pointer-events-none absolute inset-0 transition-colors duration-300 ${thumb ? 'bg-ink/25 group-hover/video:bg-ink/10' : 'bg-ink/45 group-hover/video:bg-ink/30'}`}
           aria-hidden="true"
         />
         <span className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-3">
@@ -97,7 +97,12 @@ export default function VideoPlayer({
               <path d="M8 5v14l11-7z" />
             </svg>
           </span>
-          <span className="label max-w-[85%] text-center text-balance">{title}</span>
+          {/* Every frame the label publishes already carries the song title,
+              so printing it again over the top collided with it word for word.
+              The title is written here only when the facade falls back to the
+              record's sleeve, which identifies the record and not the clip.
+              The button keeps its accessible name either way. */}
+          {!thumb && <span className="label max-w-[85%] text-center text-balance">{title}</span>}
         </span>
       </button>
     );
