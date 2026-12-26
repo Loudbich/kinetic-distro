@@ -184,6 +184,10 @@
       "url": "/covers/nothing-here-was-an-accident-1500.webp",
       "srcset": "/covers/nothing-here-was-an-accident-700.webp 700w, /covers/nothing-here-was-an-accident-1000.webp 1000w, /covers/nothing-here-was-an-accident-1500.webp 1500w"
     },
+    "bisrepetita": {
+      "url": "/covers/bis-repetita-1500.webp",
+      "srcset": "/covers/bis-repetita-700.webp 700w, /covers/bis-repetita-1000.webp 1000w, /covers/bis-repetita-1500.webp 1500w"
+    },
     "redveinsonthedancefloor": {
       "url": "/covers/red-veins-on-the-dancefloor-1000.webp",
       "srcset": "/covers/red-veins-on-the-dancefloor-700.webp 700w, /covers/red-veins-on-the-dancefloor-1000.webp 1000w"
@@ -211,6 +215,10 @@
     "thehousebeyondthewater": {
       "url": "/covers/the-house-beyond-the-water-1500.webp",
       "srcset": "/covers/the-house-beyond-the-water-700.webp 700w, /covers/the-house-beyond-the-water-1000.webp 1000w, /covers/the-house-beyond-the-water-1500.webp 1500w"
+    },
+    "honeyontheblade": {
+      "url": "/covers/honey-on-the-blade-1500.webp",
+      "srcset": "/covers/honey-on-the-blade-700.webp 700w, /covers/honey-on-the-blade-1000.webp 1000w, /covers/honey-on-the-blade-1500.webp 1500w"
     },
     "memoryflowers": {
       "url": "/covers/memory-flowers-1500.webp",

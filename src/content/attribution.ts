@@ -31,6 +31,15 @@ export type SetAttribution = {
 
 export const setAttributions: SetAttribution[] = [
   {
+    // The record is billed "Broken Shaman feat. Nyxara Vaudreaux" on SoundCloud
+    // and every one of its films is titled "Broken Shaman x Nyxara Vaudreaux".
+    // She was not on the roster when it came out, so the credit fell to him
+    // alone; now that she is, the record is filed under both.
+    id: '2339413446',
+    title: 'NEON VOODOO',
+    artistSlugs: ['broken-shaman', 'nyxara-vaudreaux'],
+  },
+  {
     // Her debut, hosted on the label account with no showcase playlist to
     // derive the credit from.
     id: '2350168422',
