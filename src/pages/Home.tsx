@@ -18,6 +18,11 @@ export default function Home() {
   // way to learn of it was for it to take over the Latest transmission slot —
   // which then hid the record people can actually hear today.
   const upcoming = allReleases.filter((r) => r.upcoming).sort((a, b) => (a.date < b.date ? -1 : 1));
+  // Only the soonest gets the sleeve and the blurb. Five of those ran two and
+  // a half screens tall and pushed the record people can hear today most of
+  // the way down the page, which is the opposite of what an announcement is
+  // for. The rest are one line each.
+  const [next, ...alsoAnnounced] = upcoming;
 
   // The newest record that is actually out. It used to take the first entry
   // flagged `featured` in site.ts, which meant a flag set once in March kept a
@@ -105,7 +110,7 @@ export default function Home() {
             </Reveal>
 
             <ul className="space-y-px bg-white/10">
-              {upcoming.map((r, i) => {
+              {[next].map((r, i) => {
                 const artist = artists.find((a) => a.slug === r.artistSlugs[0]);
                 return (
                   <Reveal as="li" key={r.slug} delay={i * 80} className="bg-ink">
@@ -145,6 +150,29 @@ export default function Home() {
                 );
               })}
             </ul>
+
+            {alsoAnnounced.length > 0 && (
+              <ul className="mt-12">
+                {alsoAnnounced.map((r, i) => {
+                  const artist = artists.find((a) => a.slug === r.artistSlugs[0]);
+                  return (
+                    <Reveal as="li" key={r.slug} delay={i * 60}>
+                      <Link
+                        to={`/releases/${r.slug}/`}
+                        className="group flex flex-wrap items-baseline gap-x-6 gap-y-1 border-b border-white/10 py-4 transition-colors hover:bg-white/[0.03]"
+                        style={{ ['--accent' as string]: artist?.accent ?? '#FF4D12' }}
+                      >
+                        <span className="label w-32 shrink-0 accent-text">{fmtDate(r.date)}</span>
+                        <span className="display-tight flex-1 text-balance text-lg transition-colors group-hover:text-[color:var(--accent)] sm:text-xl">
+                          {r.title}
+                        </span>
+                        <span className="font-mono text-xs text-chrome-400">{r.artistDisplay}</span>
+                      </Link>
+                    </Reveal>
+                  );
+                })}
+              </ul>
+            )}
           </div>
         </section>
       )}
@@ -181,8 +209,12 @@ export default function Home() {
               </p>
               {/* `break-words` is a safety net: a release title is data, and this one
                   runs to sixty characters. At 5xl with no break opportunity it
-                  scrolled the whole page sideways on a phone. */}
-              <h2 className="display text-balance break-words text-4xl leading-[0.9] sm:text-5xl lg:text-7xl">
+                  scrolled the whole page sideways on a phone.
+                  7xl is too big for this column below 1536px: SPECTRAL needed
+                  462px in a 427px column at 1024 and broke as SPECTRA/L, and
+                  FREQUENCY is longer still. Between lg and 2xl the size tracks
+                  the viewport so the longest word in the catalogue fits. */}
+              <h2 className="display text-balance break-words text-4xl leading-[0.9] sm:text-5xl lg:text-[5.4vw] 2xl:text-7xl">
                 {featured.title}
               </h2>
               <p className="mt-5 font-mono text-sm text-chrome">{featured.artistDisplay}</p>

@@ -70,6 +70,42 @@ export type Artist = {
 
 const roster: Artist[] = [
   {
+    slug: 'aevoryn',
+    name: 'ÆVORYN',
+    accent: '#6E5BF2',
+    genre: 'Cosmic ambient / Cinematic electronica',
+    since: '2027',
+    tagline: 'The architect of eternity.',
+    bio: [
+      'One of the two entities behind NULL CHURCH, ÆVORYN is an anonymous electronic project devoted to eternity, consciousness and the sublime.',
+      'Concealed beneath an elaborate celestial cloak and a mask of reflective obsidian, ÆVORYN is a presence suspended between the sacred and the futuristic — neither entirely human nor entirely machine, and existing inside a mythology where sound becomes matter, emotion becomes gravity and silence becomes infinite.',
+      'The music sits at the intersection of cinematic electronica, cosmic ambient, progressive electronics, gothic futurism and experimental sound design. Hypnotic analog sequences, monumental harmonies, spectral textures and intricate rhythmic architectures converge into compositions of haunting beauty — cold as interstellar space and profoundly emotional at the same time, reconciling the immensity of the cosmos with the fragility of being alive inside it.',
+      'Where NULL CHURCH works on the relationship between humanity and technology, ÆVORYN goes past the edge of both, into territory where time dissolves and music becomes an experience of transcendence.',
+      'No face. No earthly identity. No temporal boundaries. Only the infinite architecture of sound.',
+    ],
+    traits: ['Half of NULL CHURCH, alone', 'A mask of reflective obsidian', 'Cold as space, and not cold at all'],
+    links: [],
+    featured: true,
+  },
+  {
+    slug: 'elias-varen',
+    name: 'Elias Varen',
+    accent: '#C0684E',
+    genre: 'Cinematic soul / Persian modal',
+    since: '2027',
+    tagline: 'The poetry of a world coming undone.',
+    bio: [
+      'Elias Varen inhabits the fragile territory between ancient memory and an uncertain future.',
+      'Of British and Persian heritage, he brings together the emotional intimacy of soul, the modal richness of Persian music, monumental cinematic orchestration and the restless pulse of analog electronics.',
+      'His voice is his most extraordinary instrument: a luminous, expressive falsetto that moves without effort between vulnerability and transcendence, carrying an almost impossible sense of grace.',
+      'On his debut, The Weight of Silence, bowed strings, hypnotic percussion and evolving synthesizers form vast landscapes inhabited by grief, tenderness, desire and the quiet resilience of the human spirit.',
+      'His music does not seek to escape the darkness. It looks for the beauty that survives inside it.',
+    ],
+    traits: ['A falsetto that carries grace', 'Persian modes under cinematic soul', 'Beauty found inside the dark, not past it'],
+    links: [],
+    featured: true,
+  },
+  {
     slug: 'nyxara-vaudreaux',
     name: 'Nyxara Vaudreaux',
     accent: '#D97A33',
@@ -139,10 +175,14 @@ const roster: Artist[] = [
       'Two hidden identities, one shared obsession: restoring human emotion to the machine.',
       'Somewhere between the warmth of human imperfection and the cold precision of circuitry, the project works on a single belief: electronic music should be more than something we hear — it should be something we physically, emotionally and instinctively experience.',
       'Rooted in the revolutionary spirit of French Touch, their music dismantles the boundaries between underground house, analog electro, orchestral disco, futuristic funk, experimental ambient and cinematic soul. Distorted drum machines collide with seductive basslines, spectral synthesizers, fractured vocoders and arrangements of unusual emotional depth.',
-      'Behind NULL CHURCH, two familiar creative forces operate in complete anonymity. Their fingerprints are everywhere. Their identities are nowhere.',
+      'Behind NULL CHURCH are ÆVORYN and KENON. The names are public now; the faces are not, and are not going to be.',
       'Their debut, The Human Frequency, is a bold manifesto against musical predictability.',
     ],
-    traits: ['Two hidden identities', 'Emotion returned to the machine', 'French Touch without nostalgia'],
+    traits: ['ÆVORYN and KENON, masked', 'Emotion returned to the machine', 'French Touch without nostalgia'],
+    members: [
+      { name: 'ÆVORYN', role: 'Production, synthesis' },
+      { name: 'KENON', role: 'Production, arrangement' },
+    ],
     links: [{ label: 'Bandcamp', href: 'https://kineticdistro.bandcamp.com/album/the-human-frequency' }],
     featured: true,
   },
@@ -733,6 +773,44 @@ export type Release = {
 };
 
 export const releases: Release[] = [
+  {
+    slug: 'a-human-was-required',
+    catalog: 'KD-018',
+    title: 'A Human Was Required',
+    artistSlugs: ['aevoryn'],
+    artistDisplay: 'ÆVORYN',
+    date: '2027-01-22',
+    format: 'Digital',
+    type: 'Album',
+    blurb:
+      'The first record from one half of NULL CHURCH alone: cosmic ambient and cinematic electronica built from analog sequences, spectral texture and monumental harmony.',
+    notes: [
+      'NULL CHURCH works on what happens between people and machines. This record steps past that question entirely.',
+      'Hypnotic analog sequences, monumental harmonies, spectral textures and rhythmic architectures that take their time to assemble — music written at the scale of eternity rather than of a night out, and which stays emotional at that scale rather than becoming merely large.',
+      'The title is not decoration. For all the machinery, something had to be in the room.',
+      'No face, no earthly identity, no temporal boundaries. Only the infinite architecture of sound.',
+    ],
+    featured: true,
+  },
+  {
+    slug: 'the-weight-of-silence',
+    catalog: 'KD-017',
+    title: 'The Weight of Silence',
+    artistSlugs: ['elias-varen'],
+    artistDisplay: 'Elias Varen',
+    date: '2027-01-15',
+    format: 'Digital',
+    type: 'Album',
+    blurb:
+      'A debut built from bowed strings, hypnotic percussion and evolving synthesizers, carried by a falsetto that moves between vulnerability and transcendence.',
+    notes: [
+      'Elias Varen writes from the fragile territory between ancient memory and an uncertain future, and this record is the first full account of it.',
+      'Soul at its most intimate, the modal richness of Persian music, orchestration at cinematic scale, and the restless pulse of analog electronics — held together by a luminous falsetto that never raises its voice to prove a point.',
+      'Bowed strings, hypnotic percussion and evolving synthesizers form landscapes inhabited by grief, tenderness, desire and the quiet resilience of the human spirit.',
+      'It does not try to escape the darkness. It looks for the beauty that survives inside it.',
+    ],
+    featured: true,
+  },
   {
     slug: 'honey-on-the-blade',
     catalog: 'KD-015',
