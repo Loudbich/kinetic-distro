@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:37:11.780Z",
+  "generatedAt": "2026-12-26T12:59:07.168Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
   "trackCount": 753,
@@ -123,7 +123,7 @@
           "date": "2026-11-07",
           "durationSec": 231,
           "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
-          "plays": 2147
+          "plays": 2148
         },
         {
           "id": "2402962785",
@@ -132,7 +132,7 @@
           "date": "2026-09-18",
           "durationSec": 278,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1697
+          "plays": 1699
         },
         {
           "id": "2402962797",
@@ -186,7 +186,7 @@
           "date": "2026-12-16",
           "durationSec": 252,
           "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 892
+          "plays": 900
         },
         {
           "id": "2411552355",
@@ -1827,7 +1827,7 @@
           "date": "2026-12-04",
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 2340
+          "plays": 2342
         },
         {
           "id": "2449777275",
@@ -1863,7 +1863,7 @@
           "date": "2026-07-08",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-LdRY8CtFyEDx9sQO-sRqFIg-large.png",
-          "plays": 533
+          "plays": 534
         },
         {
           "id": "2394037335",
