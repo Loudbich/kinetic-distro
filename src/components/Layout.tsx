@@ -61,7 +61,7 @@ function Header() {
             <Logo className="transition-opacity group-hover:opacity-70" />
           </Link>
 
-          <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
+          <nav className="hidden items-center gap-5 lg:flex xl:gap-8" aria-label="Primary">
             {nav.map((item) => (
               <NavLink
                 key={item.to}
@@ -78,14 +78,16 @@ function Header() {
           </nav>
 
           <div className="flex items-center gap-3">
-            <a
-              href={site.links.bandcamp}
-              target="_blank"
-              rel="noreferrer noopener"
+            {/* Listen used to leave the site for Bandcamp on the first click.
+                It now opens the label's own radio, which is the thing the word
+                promises; Bandcamp keeps its place in the footer and on every
+                record, where someone who wants to buy is actually looking. */}
+            <Link
+              to="/radio/"
               className="hidden btn-signal !px-5 !py-3 sm:inline-flex"
             >
               Listen
-            </a>
+            </Link>
 
             <button
               type="button"

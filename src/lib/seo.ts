@@ -19,7 +19,7 @@
 
 import { artists, site, type Artist, type Release } from '../content/site';
 import brandAssets from '../content/covers.generated.json';
-import { allReleases, releasesForArtist } from '../content/catalog';
+import { allReleases, radioQueue, releasesForArtist } from '../content/catalog';
 
 /**
  * The public origin, from VITE_SITE_URL in .env — the single place to change it.
@@ -605,6 +605,43 @@ export function videosSeo(): RouteSeo {
   };
 }
 
+/**
+ * The radio. A RadioChannel rather than a CollectionPage: it is not a list of
+ * things to browse, it is one continuous broadcast of the catalogue, and that
+ * is the only schema.org type that says so.
+ */
+export function radioSeo(): RouteSeo {
+  const queue = radioQueue();
+
+  return {
+    path: '/radio',
+    title: 'Radio — the whole Kinetic Distro catalogue on shuffle',
+    description: `Kinetic Distro Radio: ${queue.length} tracks from the label's ${new Set(queue.map((t) => t.artistSlug)).size} artists, shuffled and played one after another, with a generative visual drawn for each track.`,
+    ogType: 'website',
+    lastmod: allReleases[0]?.date,
+    graph: [
+      organizationEntity(),
+      websiteEntity(),
+      webPage('/radio', 'Radio', "The label's catalogue on shuffle."),
+      breadcrumb([HOME, { name: 'Radio', path: '/radio' }]),
+      {
+        '@type': 'RadioChannel',
+        '@id': `${abs('/radio')}#channel`,
+        name: 'Kinetic Distro Radio',
+        url: abs('/radio'),
+        broadcastDisplayName: 'Kinetic Distro Radio',
+        providesBroadcastService: {
+          '@type': 'BroadcastService',
+          name: 'Kinetic Distro Radio',
+          broadcastDisplayName: 'Kinetic Distro Radio',
+          inLanguage: 'en',
+          provider: { '@id': ID.organization },
+        },
+      },
+    ],
+  };
+}
+
 export function shopSeo(): RouteSeo {
   const forSale = allReleases.filter((r) => r.vinylUrl || r.bandcampUrl);
   const pressings = allReleases.filter((r) => r.vinylUrl);
@@ -685,6 +722,7 @@ export function allRoutes(): RouteSeo[] {
     rosterSeo(),
     releasesSeo(),
     shopSeo(),
+    radioSeo(),
     videosSeo(),
     aboutSeo(),
     contactSeo(),

@@ -1352,6 +1352,7 @@ export const nav = [
   { label: 'Roster', to: '/roster/' },
   { label: 'Releases', to: '/releases/' },
   { label: 'Videos', to: '/videos/' },
+  { label: 'Radio', to: '/radio/' },
   { label: 'Shop', to: '/shop/' },
   { label: 'About', to: '/about/' },
   { label: 'Contact', to: '/contact/' },

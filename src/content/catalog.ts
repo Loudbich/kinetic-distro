@@ -452,6 +452,8 @@ export type FeedTrack = Omit<SyncedTrack, 'artwork'> & {
   /** The record this track is taken from, when it belongs to one. */
   releaseTitle?: string;
   releaseSlug?: string;
+  /** That record's own Bandcamp page, where it has one. */
+  bandcampUrl?: string;
   /** Candidate widths for the artwork, when it comes from a supplied cover. */
   artworkSrcset?: string;
 };
@@ -545,6 +547,55 @@ export const popularTracks = (limit = 8): FeedTrack[] => {
   }
 
   return [...best.values()].sort((a, b) => (b.plays ?? 0) - (a.plays ?? 0)).slice(0, limit);
+};
+
+/**
+ * Everything the radio can play.
+ *
+ * Every track on every synced profile, credited through the record that
+ * contains it — the same rule the feeds use, so the radio never announces a
+ * Chromabone remix as a Grafenberg track. A track nobody can be credited for
+ * is left out: the radio has to be able to say whose it is.
+ *
+ * Returned in catalogue order and shuffled in the browser, not here. The
+ * server renders this page too, and a queue shuffled during render would come
+ * out in a different order on the client and tear the markup in half.
+ */
+export const radioQueue = (): FeedTrack[] => {
+  const seen = new Set<string>();
+  const queue: FeedTrack[] = [];
+
+  for (const profile of Object.values(data.artists ?? {})) {
+    for (const track of profile.tracks ?? []) {
+      if (seen.has(track.id)) continue;
+
+      const release = releaseByTrack.get(artKey(track.title));
+      const slugs =
+        release?.artistSlugs ?? (profile.slug === LABEL_PROFILE ? [] : [profile.slug]);
+      const credited = slugs
+        .map((x) => artists.find((a) => a.slug === x))
+        .filter((a): a is NonNullable<typeof a> => Boolean(a));
+      if (!credited.length) continue;
+
+      seen.add(track.id);
+      queue.push({
+        ...track,
+        artistSlug: credited[0].slug,
+        artistName: credited.map((a) => a.name).join(String.fromCharCode(32, 215, 32)),
+        accent: credited[0].accent,
+        releaseTitle: release?.title,
+        releaseSlug: release?.slug,
+        bandcampUrl: release?.bandcampUrl,
+        artwork:
+          trackCoverFor(track.title)?.url ??
+          release?.image ??
+          (release && withheldArtwork.has(release.slug) ? undefined : track.artwork),
+        artworkSrcset: trackCoverFor(track.title)?.srcset ?? release?.imageSrcset,
+      });
+    }
+  }
+
+  return queue;
 };
 
 export const tracksForArtist = (slug: string, limit = 10): SyncedTrack[] =>
