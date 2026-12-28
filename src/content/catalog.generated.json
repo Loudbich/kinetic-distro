@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:44:02.857Z",
+  "generatedAt": "2026-12-28T14:06:33.892Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
   "trackCount": 753,
@@ -123,7 +123,7 @@
           "date": "2026-11-07",
           "durationSec": 231,
           "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
-          "plays": 2148
+          "plays": 2149
         },
         {
           "id": "2402962785",
@@ -132,7 +132,7 @@
           "date": "2026-09-18",
           "durationSec": 278,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1699
+          "plays": 1700
         },
         {
           "id": "2402962797",
@@ -141,7 +141,7 @@
           "date": "2026-09-18",
           "durationSec": 315,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1536
+          "plays": 1537
         },
         {
           "id": "2433850764",
@@ -168,7 +168,7 @@
           "date": "2025-09-03",
           "durationSec": 353,
           "artwork": "https://i1.sndcdn.com/artworks-RXUrV4UajAOboePZ-sIl4mA-t1080x1080.jpg",
-          "plays": 40708
+          "plays": 40715
         },
         {
           "id": "2457934509",
@@ -177,7 +177,7 @@
           "date": "2026-12-16",
           "durationSec": 252,
           "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 1009
+          "plays": 1050
         },
         {
           "id": "2404109157",
@@ -186,7 +186,7 @@
           "date": "2026-09-20",
           "durationSec": 273,
           "artwork": "https://i1.sndcdn.com/artworks-71b4KDAWnIcWd7pr-JusIAA-t1080x1080.jpg",
-          "plays": 1045
+          "plays": 1048
         },
         {
           "id": "2411552355",
@@ -204,7 +204,7 @@
           "date": "2026-07-14",
           "durationSec": 329,
           "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 3256
+          "plays": 3257
         },
         {
           "id": "2411552334",
@@ -240,7 +240,7 @@
           "date": "2026-10-01",
           "durationSec": 235,
           "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
-          "plays": 204
+          "plays": 206
         },
         {
           "id": "2411552352",
@@ -252,22 +252,13 @@
           "plays": 200
         },
         {
-          "id": "2433850752",
-          "title": "Your name was never there",
-          "url": "https://soundcloud.com/grafenbergmusik/your-name-was-never-there-8",
-          "date": "2026-11-07",
-          "durationSec": 148,
-          "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
-          "plays": 193
-        },
-        {
           "id": "2463038409",
           "title": "Le venin des anges",
           "url": "https://soundcloud.com/grafenbergmusik/le-venin-des-anges-6",
           "date": "2026-12-23",
           "durationSec": 284,
           "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t1080x1080.jpg",
-          "plays": 193
+          "plays": 195
         },
         {
           "id": "2437336989",
@@ -276,7 +267,16 @@
           "date": "2026-11-13",
           "durationSec": 263,
           "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t1080x1080.jpg",
-          "plays": 192
+          "plays": 193
+        },
+        {
+          "id": "2433850752",
+          "title": "Your name was never there",
+          "url": "https://soundcloud.com/grafenbergmusik/your-name-was-never-there-8",
+          "date": "2026-11-07",
+          "durationSec": 148,
+          "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
+          "plays": 193
         },
         {
           "id": "2411552346",
@@ -303,7 +303,7 @@
           "date": "2026-10-01",
           "durationSec": 382,
           "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
-          "plays": 188
+          "plays": 189
         },
         {
           "id": "2457934518",
@@ -312,7 +312,25 @@
           "date": "2026-12-16",
           "durationSec": 244,
           "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 182
+          "plays": 189
+        },
+        {
+          "id": "2457934515",
+          "title": "The signal is alive",
+          "url": "https://soundcloud.com/grafenbergmusik/the-signal-is-alive-1",
+          "date": "2026-12-16",
+          "durationSec": 204,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
+          "plays": 187
+        },
+        {
+          "id": "2457934524",
+          "title": "Chrome sweat",
+          "url": "https://soundcloud.com/grafenbergmusik/chrome-sweat-3",
+          "date": "2026-12-16",
+          "durationSec": 218,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
+          "plays": 186
         },
         {
           "id": "2411552343",
@@ -330,7 +348,7 @@
           "date": "2026-11-13",
           "durationSec": 229,
           "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t1080x1080.jpg",
-          "plays": 179
+          "plays": 180
         },
         {
           "id": "2360407937",
@@ -339,7 +357,7 @@
           "date": "2026-07-14",
           "durationSec": 387,
           "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
-          "plays": 3012
+          "plays": 3014
         },
         {
           "id": "2437336965",
@@ -349,15 +367,6 @@
           "durationSec": 214,
           "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t1080x1080.jpg",
           "plays": 176
-        },
-        {
-          "id": "2457934515",
-          "title": "The signal is alive",
-          "url": "https://soundcloud.com/grafenbergmusik/the-signal-is-alive-1",
-          "date": "2026-12-16",
-          "durationSec": 204,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 177
         },
         {
           "id": "2433850767",
@@ -376,15 +385,6 @@
           "durationSec": 182,
           "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
           "plays": 173
-        },
-        {
-          "id": "2457934524",
-          "title": "Chrome sweat",
-          "url": "https://soundcloud.com/grafenbergmusik/chrome-sweat-3",
-          "date": "2026-12-16",
-          "durationSec": 218,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 175
         }
       ],
       "playlists": [
@@ -1809,7 +1809,7 @@
           "date": "2026-10-07",
           "durationSec": 196,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 2742
+          "plays": 2743
         },
         {
           "id": "2414936652",
@@ -1818,7 +1818,7 @@
           "date": "2026-10-07",
           "durationSec": 280,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 2512
+          "plays": 2513
         },
         {
           "id": "2449777281",
@@ -1827,7 +1827,7 @@
           "date": "2026-12-04",
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 2347
+          "plays": 2354
         },
         {
           "id": "2449777275",
@@ -1836,7 +1836,7 @@
           "date": "2026-12-04",
           "durationSec": 197,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 2264
+          "plays": 2270
         },
         {
           "id": "2414936670",
@@ -1848,31 +1848,22 @@
           "plays": 1407
         },
         {
-          "id": "2394037353",
-          "title": "Ghosts in the System",
-          "url": "https://soundcloud.com/broken_shaman/ghosts-in-the-system-9",
-          "date": "2026-09-03",
-          "durationSec": 244,
-          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 2680
-        },
-        {
           "id": "2355716948",
           "title": "Requiem for a shaman who couldnt cry",
           "url": "https://soundcloud.com/broken_shaman/requiem-for-a-shaman-who-couldnt-cry-9",
           "date": "2026-07-08",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-LdRY8CtFyEDx9sQO-sRqFIg-large.png",
-          "plays": 534
+          "plays": 535
         },
         {
-          "id": "2394037335",
-          "title": "Eerie Gospel",
-          "url": "https://soundcloud.com/broken_shaman/eerie-gospel-2",
+          "id": "2394037353",
+          "title": "Ghosts in the System",
+          "url": "https://soundcloud.com/broken_shaman/ghosts-in-the-system-9",
           "date": "2026-09-03",
-          "durationSec": 204,
+          "durationSec": 244,
           "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 1339
+          "plays": 2684
         },
         {
           "id": "2274189833",
@@ -1881,7 +1872,16 @@
           "date": "2026-02-26",
           "durationSec": 186,
           "artwork": "https://i1.sndcdn.com/artworks-cjxz7IYxr6opaXc9-D6wvHw-large.png",
-          "plays": 3656
+          "plays": 3660
+        },
+        {
+          "id": "2394037335",
+          "title": "Eerie Gospel",
+          "url": "https://soundcloud.com/broken_shaman/eerie-gospel-2",
+          "date": "2026-09-03",
+          "durationSec": 204,
+          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
+          "plays": 1340
         },
         {
           "id": "2414936676",
@@ -1908,7 +1908,7 @@
           "date": "2026-10-07",
           "durationSec": 292,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 197
+          "plays": 198
         },
         {
           "id": "2278322270",
@@ -1917,7 +1917,7 @@
           "date": "2026-03-05",
           "durationSec": 263,
           "artwork": "https://i1.sndcdn.com/artworks-6zngeXazXaEPNP7q-LUKvxg-large.png",
-          "plays": 3906
+          "plays": 3908
         },
         {
           "id": "2361904949",
@@ -1926,7 +1926,7 @@
           "date": "2026-07-16",
           "durationSec": 319,
           "artwork": "https://i1.sndcdn.com/artworks-3fkGMNKA1JC7UD3W-oz7oOg-t1080x1080.jpg",
-          "plays": 2801
+          "plays": 2804
         },
         {
           "id": "2414936646",
@@ -1953,7 +1953,7 @@
           "date": "2026-10-07",
           "durationSec": 243,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 171
+          "plays": 172
         },
         {
           "id": "2414936649",
@@ -1992,22 +1992,22 @@
           "plays": 163
         },
         {
-          "id": "2388231864",
-          "title": "AI SLOP I Kiss the ring",
-          "url": "https://soundcloud.com/broken_shaman/ai-slop-i-kiss-the-ring-1",
-          "date": "2026-08-25",
-          "durationSec": 222,
-          "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
-          "plays": 388
-        },
-        {
           "id": "2449777254",
           "title": "BURN THE BOULEVARD",
           "url": "https://soundcloud.com/broken_shaman/burn-the-boulevard-4",
           "date": "2026-12-04",
           "durationSec": 215,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 162
+          "plays": 165
+        },
+        {
+          "id": "2388231864",
+          "title": "AI SLOP I Kiss the ring",
+          "url": "https://soundcloud.com/broken_shaman/ai-slop-i-kiss-the-ring-1",
+          "date": "2026-08-25",
+          "durationSec": 222,
+          "artwork": "https://i1.sndcdn.com/artworks-PafASYVU3Uqfqj7G-Z2gD4w-t1080x1080.jpg",
+          "plays": 389
         },
         {
           "id": "2449777263",
@@ -2025,7 +2025,7 @@
           "date": "2026-04-01",
           "durationSec": 226,
           "artwork": "https://i1.sndcdn.com/artworks-EQ3ygBWTzm7E9qzv-vvdTCw-large.png",
-          "plays": 4387
+          "plays": 4388
         },
         {
           "id": "2449777269",
@@ -2864,7 +2864,7 @@
           "date": "2026-03-05",
           "durationSec": 303,
           "artwork": "https://i1.sndcdn.com/artworks-OkyvE4OrP8RGOC4D-leK2fQ-large.png",
-          "plays": 2282
+          "plays": 2283
         },
         {
           "id": "2299293827",
@@ -2873,7 +2873,7 @@
           "date": "2026-04-09",
           "durationSec": 325,
           "artwork": "https://i1.sndcdn.com/artworks-TgzNnDt3eLWgDXsi-xH0V3A-large.png",
-          "plays": 263
+          "plays": 267
         },
         {
           "id": "2299293830",
@@ -3195,7 +3195,7 @@
           "date": "2026-01-08",
           "durationSec": 252,
           "artwork": "https://i1.sndcdn.com/artworks-z9wXlSyf9e1bU1fA-ucl18g-t1080x1080.jpg",
-          "plays": 2218
+          "plays": 2219
         },
         {
           "id": "2244072158",
@@ -3577,7 +3577,7 @@
           "date": "2026-03-18",
           "durationSec": 348,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 427
+          "plays": 429
         },
         {
           "id": "2285999483",
