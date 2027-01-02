@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T13:33:27.554Z",
+  "generatedAt": "2027-01-02T12:06:15.827Z",
   "source": "soundcloud-rss + api-v2",
   "artistCount": 7,
-  "trackCount": 753,
-  "playlistCount": 81,
+  "trackCount": 765,
+  "playlistCount": 82,
   "failures": [],
   "artists": {
     "grafenberg": {
@@ -13,106 +13,106 @@
       "profileUrl": "https://soundcloud.com/grafenbergmusik",
       "rssUrl": "https://feeds.soundcloud.com/users/soundcloud:users:50014017/sounds.rss",
       "displayName": "Kinetic Distro",
-      "avatar": "https://i1.sndcdn.com/avatars-hMEONByfKEM5Zneh-k07eNw-t500x500.jpg",
+      "avatar": "https://i1.sndcdn.com/avatars-VN8BAzZ68uKdIJzL-qy8RbA-t500x500.jpg",
       "alsoCredits": [],
-      "trackCount": 401,
-      "latestDate": "2026-12-24",
+      "trackCount": 413,
+      "latestDate": "2027-01-02",
       "tracks": [
         {
-          "id": "2463038421",
-          "title": "Parade de velours",
-          "url": "https://soundcloud.com/grafenbergmusik/parade-de-velours-11",
-          "date": "2026-12-24",
-          "durationSec": 241,
-          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+          "id": "2468677290",
+          "title": "Songs of Sorrow",
+          "url": "https://soundcloud.com/grafenbergmusik/songs-of-sorrow-12",
+          "date": "2027-01-02",
+          "durationSec": 257,
+          "artwork": "https://i1.sndcdn.com/artworks-ZGwFauy3il5gdzBa-plld3g-t500x500.jpg"
         },
         {
-          "id": "2463038418",
-          "title": "L'art de disparaître",
-          "url": "https://soundcloud.com/grafenbergmusik/lart-de-disparaitre-9",
-          "date": "2026-12-24",
-          "durationSec": 304,
-          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+          "id": "2468677287",
+          "title": "The Death of Eternity",
+          "url": "https://soundcloud.com/grafenbergmusik/the-death-of-eternity-11",
+          "date": "2027-01-02",
+          "durationSec": 315,
+          "artwork": "https://i1.sndcdn.com/artworks-ZGwFauy3il5gdzBa-plld3g-t500x500.jpg"
         },
         {
-          "id": "2463038415",
-          "title": "Les fantômes ont faim",
-          "url": "https://soundcloud.com/grafenbergmusik/les-fantomes-ont-faim-2",
-          "date": "2026-12-24",
-          "durationSec": 271,
-          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+          "id": "2468677284",
+          "title": "No Heaven for the Damned",
+          "url": "https://soundcloud.com/grafenbergmusik/no-heaven-for-the-damned-7",
+          "date": "2027-01-02",
+          "durationSec": 243,
+          "artwork": "https://i1.sndcdn.com/artworks-ZGwFauy3il5gdzBa-plld3g-t500x500.jpg"
         },
         {
-          "id": "2463038412",
-          "title": "L’ivresse des ruines",
-          "url": "https://soundcloud.com/grafenbergmusik/livresse-des-ruines-4",
-          "date": "2026-12-24",
-          "durationSec": 297,
-          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+          "id": "2468677281",
+          "title": "A Kingdom Without Dawn",
+          "url": "https://soundcloud.com/grafenbergmusik/a-kingdom-without-dawn-10",
+          "date": "2027-01-02",
+          "durationSec": 220,
+          "artwork": "https://i1.sndcdn.com/artworks-ZGwFauy3il5gdzBa-plld3g-t500x500.jpg"
         },
         {
-          "id": "2463038409",
-          "title": "Le venin des anges",
-          "url": "https://soundcloud.com/grafenbergmusik/le-venin-des-anges-6",
-          "date": "2026-12-24",
+          "id": "2468677278",
+          "title": "Communion of Shadows",
+          "url": "https://soundcloud.com/grafenbergmusik/communion-of-shadows-6",
+          "date": "2027-01-02",
+          "durationSec": 220,
+          "artwork": "https://i1.sndcdn.com/artworks-ZGwFauy3il5gdzBa-plld3g-t500x500.jpg"
+        },
+        {
+          "id": "2468677275",
+          "title": "Born of the Dragon",
+          "url": "https://soundcloud.com/grafenbergmusik/born-of-the-dragon-2",
+          "date": "2027-01-02",
+          "durationSec": 225,
+          "artwork": "https://i1.sndcdn.com/artworks-ZGwFauy3il5gdzBa-plld3g-t500x500.jpg"
+        },
+        {
+          "id": "2468677272",
+          "title": "The Devil Wears a Crown",
+          "url": "https://soundcloud.com/grafenbergmusik/the-devil-wears-a-crown-5",
+          "date": "2027-01-02",
           "durationSec": 284,
-          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+          "artwork": "https://i1.sndcdn.com/artworks-ZGwFauy3il5gdzBa-plld3g-t500x500.jpg"
         },
         {
-          "id": "2463038406",
-          "title": "La politesse du vice",
-          "url": "https://soundcloud.com/grafenbergmusik/la-politesse-du-vice-8",
-          "date": "2026-12-24",
-          "durationSec": 274,
-          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+          "id": "2468677269",
+          "title": "The Crimson Cathedral",
+          "url": "https://soundcloud.com/grafenbergmusik/the-crimson-cathedral-4",
+          "date": "2027-01-02",
+          "durationSec": 172,
+          "artwork": "https://i1.sndcdn.com/artworks-ZGwFauy3il5gdzBa-plld3g-t500x500.jpg"
         },
         {
-          "id": "2463038403",
-          "title": "La violence des fleurs",
-          "url": "https://soundcloud.com/grafenbergmusik/la-violence-des-fleurs-7",
-          "date": "2026-12-24",
-          "durationSec": 286,
-          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+          "id": "2468677266",
+          "title": "The Black Eucharist",
+          "url": "https://soundcloud.com/grafenbergmusik/the-black-eucharist-8",
+          "date": "2027-01-02",
+          "durationSec": 306,
+          "artwork": "https://i1.sndcdn.com/artworks-ZGwFauy3il5gdzBa-plld3g-t500x500.jpg"
         },
         {
-          "id": "2463038400",
-          "title": "La chair et le vide",
-          "url": "https://soundcloud.com/grafenbergmusik/la-chair-et-le-vide-3",
-          "date": "2026-12-24",
-          "durationSec": 262,
-          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+          "id": "2468677263",
+          "title": "God Has Left the Throne",
+          "url": "https://soundcloud.com/grafenbergmusik/god-has-left-the-throne-3",
+          "date": "2027-01-02",
+          "durationSec": 284,
+          "artwork": "https://i1.sndcdn.com/artworks-ZGwFauy3il5gdzBa-plld3g-t500x500.jpg"
         },
         {
-          "id": "2463038397",
-          "title": "Éclipse de chambre",
-          "url": "https://soundcloud.com/grafenbergmusik/eclipse-de-chambre-10",
-          "date": "2026-12-24",
-          "durationSec": 273,
-          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
+          "id": "2468677260",
+          "title": "Even Angels Bleed",
+          "url": "https://soundcloud.com/grafenbergmusik/even-angels-bleed-9",
+          "date": "2027-01-02",
+          "durationSec": 268,
+          "artwork": "https://i1.sndcdn.com/artworks-ZGwFauy3il5gdzBa-plld3g-t500x500.jpg"
         },
         {
-          "id": "2463038394",
-          "title": "La beauté de satan",
-          "url": "https://soundcloud.com/grafenbergmusik/la-beaute-de-satan-5",
-          "date": "2026-12-24",
-          "durationSec": 287,
-          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
-        },
-        {
-          "id": "2463038391",
-          "title": "Les corps électriques",
-          "url": "https://soundcloud.com/grafenbergmusik/les-corps-electriques-1",
-          "date": "2026-12-24",
-          "durationSec": 204,
-          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t500x500.jpg"
-        },
-        {
-          "id": "2457934536",
-          "title": "The human frequency",
-          "url": "https://soundcloud.com/grafenbergmusik/the-human-frequency-13",
-          "date": "2026-12-16",
-          "durationSec": 158,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t500x500.jpg"
+          "id": "2468677257",
+          "title": "The Last Prayer",
+          "url": "https://soundcloud.com/grafenbergmusik/the-last-prayer-1",
+          "date": "2027-01-02",
+          "durationSec": 150,
+          "artwork": "https://i1.sndcdn.com/artworks-ZGwFauy3il5gdzBa-plld3g-t500x500.jpg"
         }
       ],
       "topTracks": [
@@ -132,7 +132,7 @@
           "date": "2026-09-18",
           "durationSec": 315,
           "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1539
+          "plays": 1540
         },
         {
           "id": "2433850764",
@@ -150,7 +150,7 @@
           "date": "2026-12-16",
           "durationSec": 252,
           "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 1199
+          "plays": 1226
         },
         {
           "id": "2164031784",
@@ -159,7 +159,7 @@
           "date": "2025-09-03",
           "durationSec": 353,
           "artwork": "https://i1.sndcdn.com/artworks-RXUrV4UajAOboePZ-sIl4mA-t1080x1080.jpg",
-          "plays": 40737
+          "plays": 40743
         },
         {
           "id": "2404109157",
@@ -168,7 +168,7 @@
           "date": "2026-09-20",
           "durationSec": 273,
           "artwork": "https://i1.sndcdn.com/artworks-71b4KDAWnIcWd7pr-JusIAA-t1080x1080.jpg",
-          "plays": 1050
+          "plays": 1051
         },
         {
           "id": "2402962785",
@@ -180,15 +180,6 @@
           "plays": 1706
         },
         {
-          "id": "2402962791",
-          "title": "Some thresholds opened without being touched",
-          "url": "https://soundcloud.com/grafenbergmusik/some-thresholds-opened-without-being-touched-3",
-          "date": "2026-09-18",
-          "durationSec": 280,
-          "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
-          "plays": 1435
-        },
-        {
           "id": "2411552355",
           "title": "All the Teeth in Heaven",
           "url": "https://soundcloud.com/grafenbergmusik/all-the-teeth-in-heaven-1",
@@ -198,22 +189,22 @@
           "plays": 613
         },
         {
+          "id": "2402962791",
+          "title": "Some thresholds opened without being touched",
+          "url": "https://soundcloud.com/grafenbergmusik/some-thresholds-opened-without-being-touched-3",
+          "date": "2026-09-18",
+          "durationSec": 280,
+          "artwork": "https://i1.sndcdn.com/artworks-dMC5glPEUe4WmyUj-fbOoLg-t1080x1080.jpg",
+          "plays": 1435
+        },
+        {
           "id": "2360372876",
           "title": "The Breath Behind the Broken Light",
           "url": "https://soundcloud.com/grafenbergmusik/the-breath-behind-the-broken-light-3",
           "date": "2026-07-14",
           "durationSec": 329,
           "artwork": "https://i1.sndcdn.com/artworks-n2KEctpveL1H1Cqz-RZy0zA-t1080x1080.jpg",
-          "plays": 3264
-        },
-        {
-          "id": "2411552334",
-          "title": "Everybody looks good leaving",
-          "url": "https://soundcloud.com/grafenbergmusik/everybody-looks-good-leaving-4",
-          "date": "2026-10-01",
-          "durationSec": 259,
-          "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
-          "plays": 266
+          "plays": 3266
         },
         {
           "id": "2457934524",
@@ -222,7 +213,7 @@
           "date": "2026-12-16",
           "durationSec": 218,
           "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 234
+          "plays": 239
         },
         {
           "id": "2433850746",
@@ -240,7 +231,7 @@
           "date": "2026-12-16",
           "durationSec": 204,
           "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 223
+          "plays": 228
         },
         {
           "id": "2457934518",
@@ -249,7 +240,7 @@
           "date": "2026-12-16",
           "durationSec": 244,
           "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 224
+          "plays": 228
         },
         {
           "id": "2463038409",
@@ -258,7 +249,7 @@
           "date": "2026-12-23",
           "durationSec": 284,
           "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t1080x1080.jpg",
-          "plays": 204
+          "plays": 206
         },
         {
           "id": "2437336989",
@@ -279,15 +270,6 @@
           "plays": 195
         },
         {
-          "id": "2411552337",
-          "title": "Beautiful things with teeth",
-          "url": "https://soundcloud.com/grafenbergmusik/beautiful-things-with-teeth-7",
-          "date": "2026-10-01",
-          "durationSec": 301,
-          "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
-          "plays": 245
-        },
-        {
           "id": "2437336983",
           "title": "We were the weather",
           "url": "https://soundcloud.com/grafenbergmusik/we-were-the-weather-10",
@@ -306,22 +288,13 @@
           "plays": 179
         },
         {
-          "id": "2411552352",
-          "title": "The weight of open doors",
-          "url": "https://soundcloud.com/grafenbergmusik/the-weight-of-open-doors-6",
-          "date": "2026-10-01",
-          "durationSec": 317,
-          "artwork": "https://i1.sndcdn.com/artworks-qSzzXgIzmsGuCWLG-e2iEKA-t1080x1080.jpg",
-          "plays": 201
-        },
-        {
-          "id": "2360407937",
-          "title": "VEIN//MIRROR - Through the Veins of the Dying Sky [Chromabone\"s Terminal Aurora Transmission]",
-          "url": "https://soundcloud.com/grafenbergmusik/vein-mirror-through-the-veins",
-          "date": "2026-07-14",
-          "durationSec": 387,
-          "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
-          "plays": 3023
+          "id": "2457934521",
+          "title": "No gods in the club",
+          "url": "https://soundcloud.com/grafenbergmusik/no-gods-in-the-club-4",
+          "date": "2026-12-16",
+          "durationSec": 193,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
+          "plays": 176
         },
         {
           "id": "2463038403",
@@ -331,15 +304,6 @@
           "durationSec": 287,
           "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t1080x1080.jpg",
           "plays": 173
-        },
-        {
-          "id": "2457934521",
-          "title": "No gods in the club",
-          "url": "https://soundcloud.com/grafenbergmusik/no-gods-in-the-club-4",
-          "date": "2026-12-16",
-          "durationSec": 193,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 175
         },
         {
           "id": "2433850767",
@@ -360,6 +324,24 @@
           "plays": 173
         },
         {
+          "id": "2360407937",
+          "title": "VEIN//MIRROR - Through the Veins of the Dying Sky [Chromabone\"s Terminal Aurora Transmission]",
+          "url": "https://soundcloud.com/grafenbergmusik/vein-mirror-through-the-veins",
+          "date": "2026-07-14",
+          "durationSec": 387,
+          "artwork": "https://i1.sndcdn.com/artworks-ExASzKQ9eQECQY48-vMSqHg-t1080x1080.jpg",
+          "plays": 3023
+        },
+        {
+          "id": "2457934503",
+          "title": "Black tie at the end of the world",
+          "url": "https://soundcloud.com/grafenbergmusik/black-tie-at-the-end-of-the-world-9",
+          "date": "2026-12-16",
+          "durationSec": 249,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
+          "plays": 174
+        },
+        {
           "id": "2437336968",
           "title": "Leave one clear window",
           "url": "https://soundcloud.com/grafenbergmusik/leave-one-clear-window-4",
@@ -369,15 +351,6 @@
           "plays": 170
         },
         {
-          "id": "2457934503",
-          "title": "Black tie at the end of the world",
-          "url": "https://soundcloud.com/grafenbergmusik/black-tie-at-the-end-of-the-world-9",
-          "date": "2026-12-16",
-          "durationSec": 249,
-          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
-          "plays": 169
-        },
-        {
           "id": "2437336962",
           "title": "Sheba electric",
           "url": "https://soundcloud.com/grafenbergmusik/sheba-electric-1",
@@ -385,9 +358,65 @@
           "durationSec": 305,
           "artwork": "https://i1.sndcdn.com/artworks-72znZyeQhrnzqnSL-3SNYCw-t1080x1080.jpg",
           "plays": 169
+        },
+        {
+          "id": "2433850770",
+          "title": "The house behind my eyes",
+          "url": "https://soundcloud.com/grafenbergmusik/the-house-behind-my-eyes-5",
+          "date": "2026-11-07",
+          "durationSec": 208,
+          "artwork": "https://i1.sndcdn.com/artworks-Wfez12Ilkn6DzkBO-xzPGUA-t1080x1080.jpg",
+          "plays": 169
+        },
+        {
+          "id": "2457934506",
+          "title": "Ten years in the machine | Part. I",
+          "url": "https://soundcloud.com/grafenbergmusik/ten-years-in-the-machine-part-i-7",
+          "date": "2026-12-16",
+          "durationSec": 201,
+          "artwork": "https://i1.sndcdn.com/artworks-UbHUIRZGkoRxQ7jQ-bGEvhw-t1080x1080.jpg",
+          "plays": 167
+        },
+        {
+          "id": "2463038394",
+          "title": "La beauté de satan",
+          "url": "https://soundcloud.com/grafenbergmusik/la-beaute-de-satan-5",
+          "date": "2026-12-23",
+          "durationSec": 288,
+          "artwork": "https://i1.sndcdn.com/artworks-yRIt3QNZyiC5xvJz-1APcKw-t1080x1080.jpg",
+          "plays": 167
         }
       ],
       "playlists": [
+        {
+          "id": "2355290241",
+          "title": "Il principe delle tenebre",
+          "url": "https://soundcloud.com/grafenbergmusik/sets/il-principe-delle-tenebre",
+          "date": "2027-01-02",
+          "artwork": "https://i1.sndcdn.com/artworks-ZGwFauy3il5gdzBa-plld3g-t1080x1080.jpg",
+          "trackCount": 12,
+          "isAlbum": true,
+          "setType": "album",
+          "description": "ADRIAN VALANTI | IL PRINCIPE DELLE TENEBRE\n\nDarkness has never sounded so beautiful.\n\nInspired by the myth of Dracula, Il Principe Delle Tenebre is a twelve-chapter musical descent into immortality, devotion, damnation and sorrow.\n\nDevastating guitars and tragic orchestral arrangements collide with delicate acoustic passages, vintage Mellotron textures, haunting piano, expressive bass lines, lyrical flute and ethereal female voices.\n\nBetween progressive metal, orchestral doom and gothic film music, Adrian Valanti constructs a deeply cinematic experience in which brutality and tenderness constantly transform one another.\n\nThis is not merely an album. It is a dark requiem for a kingdom condemned to eternal night.\n\nTHE OFFICIAL ALBUM FILM\n\nExperience Il Principe Delle Tenebre through its accompanying cinematic film on YouTube:\n\nhttps://www.youtube.com/playlist?list=PLCqeDsqeSR6g\n\nReleased by Kinetic Distro.\nwww.kinetic-distro.com",
+          "tracklist": [
+            "The Last Prayer",
+            "Born of the Dragon",
+            "God Has Left the Throne",
+            "The Crimson Cathedral",
+            "The Devil Wears a Crown",
+            "Communion of Shadows",
+            "No Heaven for the Damned",
+            "The Black Eucharist",
+            "Even Angels Bleed",
+            "A Kingdom Without Dawn",
+            "The Death of Eternity",
+            "Songs of Sorrow"
+          ],
+          "freeDownload": false,
+          "credit": null,
+          "creditSource": "unresolved",
+          "isMirror": false
+        },
         {
           "id": "2350168422",
           "title": "Spleen Spectral",
@@ -1809,7 +1838,7 @@
           "date": "2026-10-07",
           "durationSec": 196,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 2745
+          "plays": 2746
         },
         {
           "id": "2414936652",
@@ -1827,7 +1856,7 @@
           "date": "2026-12-04",
           "durationSec": 187,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 2386
+          "plays": 2389
         },
         {
           "id": "2449777275",
@@ -1845,7 +1874,7 @@
           "date": "2026-10-07",
           "durationSec": 315,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
-          "plays": 1413
+          "plays": 1414
         },
         {
           "id": "2355716948",
@@ -1854,7 +1883,7 @@
           "date": "2026-07-08",
           "durationSec": 267,
           "artwork": "https://i1.sndcdn.com/artworks-LdRY8CtFyEDx9sQO-sRqFIg-large.png",
-          "plays": 546
+          "plays": 548
         },
         {
           "id": "2394037353",
@@ -1884,15 +1913,6 @@
           "plays": 202
         },
         {
-          "id": "2274189833",
-          "title": "In the same body",
-          "url": "https://soundcloud.com/broken_shaman/in-the-same-body-9",
-          "date": "2026-02-26",
-          "durationSec": 186,
-          "artwork": "https://i1.sndcdn.com/artworks-cjxz7IYxr6opaXc9-D6wvHw-large.png",
-          "plays": 3665
-        },
-        {
           "id": "2414936661",
           "title": "Sunlight on the asphalt",
           "url": "https://soundcloud.com/broken_shaman/sunlight-on-the-asphalt-1",
@@ -1900,6 +1920,15 @@
           "durationSec": 292,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
           "plays": 198
+        },
+        {
+          "id": "2274189833",
+          "title": "In the same body",
+          "url": "https://soundcloud.com/broken_shaman/in-the-same-body-9",
+          "date": "2026-02-26",
+          "durationSec": 186,
+          "artwork": "https://i1.sndcdn.com/artworks-cjxz7IYxr6opaXc9-D6wvHw-large.png",
+          "plays": 3665
         },
         {
           "id": "2278322270",
@@ -1911,31 +1940,13 @@
           "plays": 3916
         },
         {
-          "id": "2394037335",
-          "title": "Eerie Gospel",
-          "url": "https://soundcloud.com/broken_shaman/eerie-gospel-2",
-          "date": "2026-09-03",
-          "durationSec": 204,
-          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
-          "plays": 1343
-        },
-        {
-          "id": "2361904949",
-          "title": "Silent voltage",
-          "url": "https://soundcloud.com/broken_shaman/silent-voltage-9",
-          "date": "2026-07-16",
-          "durationSec": 319,
-          "artwork": "https://i1.sndcdn.com/artworks-3fkGMNKA1JC7UD3W-oz7oOg-t1080x1080.jpg",
-          "plays": 2809
-        },
-        {
           "id": "2449777254",
           "title": "BURN THE BOULEVARD",
           "url": "https://soundcloud.com/broken_shaman/burn-the-boulevard-4",
           "date": "2026-12-04",
           "durationSec": 215,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 178
+          "plays": 180
         },
         {
           "id": "2414936646",
@@ -1945,6 +1956,24 @@
           "durationSec": 307,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
           "plays": 176
+        },
+        {
+          "id": "2361904949",
+          "title": "Silent voltage",
+          "url": "https://soundcloud.com/broken_shaman/silent-voltage-9",
+          "date": "2026-07-16",
+          "durationSec": 319,
+          "artwork": "https://i1.sndcdn.com/artworks-3fkGMNKA1JC7UD3W-oz7oOg-t1080x1080.jpg",
+          "plays": 2810
+        },
+        {
+          "id": "2394037335",
+          "title": "Eerie Gospel",
+          "url": "https://soundcloud.com/broken_shaman/eerie-gospel-2",
+          "date": "2026-09-03",
+          "durationSec": 204,
+          "artwork": "https://i1.sndcdn.com/artworks-YAboBzod0fTYBr5Z-qnUtkg-t1080x1080.jpg",
+          "plays": 1343
         },
         {
           "id": "2449777278",
@@ -1974,21 +2003,21 @@
           "plays": 170
         },
         {
-          "id": "2449777272",
-          "title": "NEON VOODOO",
-          "url": "https://soundcloud.com/broken_shaman/neon-voodoo-9",
-          "date": "2026-12-04",
-          "durationSec": 181,
-          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
-          "plays": 165
-        },
-        {
           "id": "2414936658",
           "title": "Golden hour broadcast",
           "url": "https://soundcloud.com/broken_shaman/golden-hour-broadcast-8",
           "date": "2026-10-07",
           "durationSec": 277,
           "artwork": "https://i1.sndcdn.com/artworks-l6LyuvUr9Acrt4Ol-jmBLxQ-t1080x1080.jpg",
+          "plays": 166
+        },
+        {
+          "id": "2449777272",
+          "title": "NEON VOODOO",
+          "url": "https://soundcloud.com/broken_shaman/neon-voodoo-9",
+          "date": "2026-12-04",
+          "durationSec": 181,
+          "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
           "plays": 165
         },
         {
@@ -2001,15 +2030,6 @@
           "plays": 164
         },
         {
-          "id": "2294824532",
-          "title": "Afterimage",
-          "url": "https://soundcloud.com/broken_shaman/afterimage-6",
-          "date": "2026-04-01",
-          "durationSec": 226,
-          "artwork": "https://i1.sndcdn.com/artworks-EQ3ygBWTzm7E9qzv-vvdTCw-large.png",
-          "plays": 4397
-        },
-        {
           "id": "2449777263",
           "title": "SHAKE THE SPIRIT LOOSE",
           "url": "https://soundcloud.com/broken_shaman/shake-the-spirit-loose-2",
@@ -2017,6 +2037,15 @@
           "durationSec": 193,
           "artwork": "https://i1.sndcdn.com/artworks-OUOocKyHXep2drY2-VY33nw-t1080x1080.jpg",
           "plays": 159
+        },
+        {
+          "id": "2294824532",
+          "title": "Afterimage",
+          "url": "https://soundcloud.com/broken_shaman/afterimage-6",
+          "date": "2026-04-01",
+          "durationSec": 226,
+          "artwork": "https://i1.sndcdn.com/artworks-EQ3ygBWTzm7E9qzv-vvdTCw-large.png",
+          "plays": 4397
         },
         {
           "id": "2388231864",
@@ -3544,6 +3573,15 @@
           "plays": 541
         },
         {
+          "id": "2285999477",
+          "title": "Light That Bleeds So Softly",
+          "url": "https://soundcloud.com/vein-mirror/light-that-bleeds-so-softly-8",
+          "date": "2026-03-18",
+          "durationSec": 409,
+          "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
+          "plays": 1224
+        },
+        {
           "id": "2299826693",
           "title": "The Glow That Learns Your Silence",
           "url": "https://soundcloud.com/vein-mirror/the-glow-that-learns-your-silence-5",
@@ -3560,15 +3598,6 @@
           "durationSec": 348,
           "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
           "plays": 430
-        },
-        {
-          "id": "2285999477",
-          "title": "Light That Bleeds So Softly",
-          "url": "https://soundcloud.com/vein-mirror/light-that-bleeds-so-softly-8",
-          "date": "2026-03-18",
-          "durationSec": 409,
-          "artwork": "https://i1.sndcdn.com/artworks-0vpXooSpeHub8E3h-b2QhYw-large.png",
-          "plays": 1224
         },
         {
           "id": "2299826675",
@@ -4118,15 +4147,6 @@
           "plays": 57
         },
         {
-          "id": "2268429089",
-          "title": "Daniel Achcroft - No one leaves clean",
-          "url": "https://soundcloud.com/unmade_scores/daniel-achcroft-no-one-leaves-clean-3",
-          "date": "2026-02-17",
-          "durationSec": 195,
-          "artwork": "https://i1.sndcdn.com/artworks-mcT0EJVZP9nUWmoe-Pk3kyg-large.png",
-          "plays": 10
-        },
-        {
           "id": "2266921835",
           "title": "Northbound Runner - Still on My Feet",
           "url": "https://soundcloud.com/unmade_scores/northbound-runner-still-on-my-feet-2",
@@ -4152,6 +4172,15 @@
           "durationSec": 238,
           "artwork": "https://i1.sndcdn.com/artworks-mcT0EJVZP9nUWmoe-Pk3kyg-large.png",
           "plays": 15
+        },
+        {
+          "id": "2268429089",
+          "title": "Daniel Achcroft - No one leaves clean",
+          "url": "https://soundcloud.com/unmade_scores/daniel-achcroft-no-one-leaves-clean-3",
+          "date": "2026-02-17",
+          "durationSec": 195,
+          "artwork": "https://i1.sndcdn.com/artworks-mcT0EJVZP9nUWmoe-Pk3kyg-large.png",
+          "plays": 10
         }
       ],
       "playlists": [
